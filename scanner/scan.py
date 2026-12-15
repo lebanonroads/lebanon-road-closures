@@ -22,6 +22,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data.json"
 GAZ = ROOT / "scanner" / "gazetteer.json"
+PLACES = ROOT / "scanner" / "places.json"  # built from OpenStreetMap by build_places.py
 SEEN = ROOT / "state" / "seen.json"
 UNMATCHED = ROOT / "state" / "unmatched.json"  # road posts with no known spot, for the hourly Claude review
 
@@ -136,24 +137,158 @@ CONFIRM_RE = re.compile(
     r"التحكم المروري|غرفة التحكم|الجيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
 
-def build_aliases(gaz: dict) -> list[tuple[str, str]]:
-    pairs = [(a.lower(), key) for key, v in gaz.items() if not key.startswith("_")
-             for a in v.get("aliases", [])]
-    return sorted(pairs, key=lambda p: -len(p[0]))  # longest first, so "old airport road" beats "airport road"
+ROAD_CTX_RE = re.compile(
+    r"طريق|طرق|اوتوستراد|اتوستراد|اوتستراد|جسر|نفق|مستديره|مفرق|ساحه|مدخل|دوار|تقاطع|اتجاه|خط|"
+    r"\broad|\bhighway|bridge|tunnel|roundabout|junction|square|entrance|intersection")
+# Common words that are also village names somewhere in Lebanon; never match them on their own.
+STOP = {
+    "الطريق", "طريق", "الجسر", "النفق", "المدخل", "الساحه", "الجيش", "الدوله", "الحكومه", "الشارع", "شارع",
+    "الوسط", "المنطقه", "البلده", "الضيعه", "القريه", "المدينه", "العين", "عين", "الحي", "النهر", "نهر", "الجبل",
+    "البحر", "السوق", "الكنيسه", "الجامع", "المسجد", "المدرسه", "الجامعه", "المستشفي", "السراي", "البلديه",
+    "الاتجاهين", "الاتجاه", "باتجاه", "محتجون", "محتجين", "المحتجين", "مناصرون", "حزب الله", "الامن", "قوي الامن",
+    "road", "street", "highway", "bridge", "tunnel", "square", "center", "centre", "main road", "old road",
+    "new road", "army", "beirut road", "the road",
+}
+SPECIFIC = {"road", "bridge", "tunnel", "junction", "building"}
 
 
-def spots_in(line: str, aliases: list) -> list[str]:
-    low, found, taken = line.lower(), [], []
-    for alias, key in aliases:
-        i = low.find(alias)
-        while i != -1:
-            span = (i, i + len(alias))
-            if not any(s < span[1] and span[0] < e for s, e in taken):
-                taken.append(span)
-                if key not in found:
-                    found.append(key)
-            i = low.find(alias, i + 1)
-    return found
+def norm(s: str) -> str:
+    s = s.lower()
+    s = re.sub(r"[ً-ْـ]", "", s)  # diacritics, tatweel
+    s = s.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ة": "ه", "ى": "ي", "ؤ": "و", "ئ": "ي",
+                                   "–": " ", "—": " ", "-": " ", "’": "'", "`": "'"}))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def dist(p, q) -> float:
+    return ((p[0] - q[0]) ** 2 + ((p[1] - q[1]) * 0.83) ** 2) ** 0.5  # degrees, ~111 km each
+
+
+def center(r: dict) -> list:
+    if "pt" in r:
+        return r["pt"]
+    pts = r.get("line") or r.get("path")
+    return [sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)]
+
+
+def extent(r: dict) -> float:
+    pts = r.get("line") or r.get("path") or [r["pt"]]
+    return max(dist(p, q) for p in pts for q in pts) if len(pts) > 1 else 0.0
+
+
+def tiny(pt: list) -> list:
+    return [[round(pt[0] + 0.0012, 5), round(pt[1] - 0.0012, 5)], [round(pt[0] - 0.0012, 5), round(pt[1] + 0.0012, 5)]]
+
+
+class Matcher:
+    """Finds known places in a line of text: first the hand-made protest spots, then OpenStreetMap places."""
+
+    def __init__(self, gaz: dict, places: list):
+        self.recs, index = [], {}
+        for key, v in gaz.items():
+            if key.startswith("_"):
+                continue
+            self.recs.append({"key": key, "name": key, "area": v.get("area", ""), "kind": "spot",
+                              "path": v["path"], "name_ar": next((a for a in v.get("aliases", []) if re.search(r"[؀-ۿ]", a)), ""),
+                              "aliases": v.get("aliases", [])})
+        for p in places:
+            p = dict(p, key=f"{p['name']}|{p['kind']}", area="")
+            self.recs.append(p)
+        for i, r in enumerate(self.recs):
+            for a in r["aliases"]:
+                n = norm(a)
+                if len(n.replace(" ", "")) < 3 or n in STOP:
+                    continue
+                index.setdefault(n, []).append(i)
+        self.index = index
+        self.town_index = {a: [i for i in ids if self.recs[i]["kind"] == "place"] for a, ids in index.items()}
+        self.town_index = {a: ids for a, ids in self.town_index.items() if ids}
+        self.rx, self.town_rx = self._regex(index), self._regex(self.town_index)
+
+    @staticmethod
+    def _regex(index: dict):
+        alts = "|".join(re.escape(a) for a in sorted(index, key=len, reverse=True))
+        # optional Arabic prefixes (و ب ل ف ك) glued to the name; no letters right before or after
+        return re.compile(r"(?<!\w)(?:[وبلفك]{1,2})?(" + alts + r")(?!\w)") if alts else None
+
+    def find(self, line: str) -> list[dict]:
+        """Return placements: dicts with key, name, name_ar, area, path, precision."""
+        if not self.rx:
+            return []
+        hits = [self.index[m.group(1)] for m in self.rx.finditer(norm(line))]
+        recs = [[self.recs[i] for i in ids] for ids in hits]
+        spots = [r for group in recs for r in group if r["kind"] == "spot"]
+        if spots:
+            out, seen = [], set()
+            for r in spots:
+                if r["key"] not in seen:
+                    seen.add(r["key"])
+                    out.append({"key": r["key"], "name": r["name"], "name_ar": r["name_ar"], "area": r["area"],
+                                "path": r["path"], "precision": "spot"})
+            return out
+        # towns are looked up on their own too, so "Jounieh highway" still yields Jounieh as an anchor
+        towns = [[self.recs[i] for i in self.town_index[m.group(1)]] for m in self.town_rx.finditer(norm(line))] if self.town_rx else []
+        feats = [g for g in recs if g and any(r["kind"] in SPECIFIC for r in g)]
+        anchors = self._resolve(towns)
+        out = []
+        for g in feats:
+            cands = [r for r in g if r["kind"] in SPECIFIC]
+            if anchors:
+                best, bp, bd = None, None, 9e9
+                for r in cands:
+                    pts = r.get("line") or [r.get("pt")]
+                    for i, p in enumerate(pts):
+                        d = min(dist(p, a["c"]) for a in anchors)
+                        if d < bd:
+                            best, bp, bd = r, i, d
+                if best and bd < 0.08:  # within ~9 km of the named town
+                    pts = best.get("line") or [best["pt"]]
+                    seg = pts[max(0, bp - 2): bp + 3]
+                    path = seg if len(seg) > 1 else tiny(seg[0])
+                    out.append(self._place(best, path, "road", anchors[0]))
+                    continue
+            small = [r for r in cands if extent(r) < 0.04]
+            if len(small) == 1 or (small and max(dist(center(x), center(small[0])) for x in small) < 0.02):
+                r = small[0]
+                pts = r.get("line") or [r["pt"]]
+                out.append(self._place(r, pts if len(pts) > 1 else tiny(pts[0]), "road", None))
+        if out:
+            return out
+        if not anchors or not ROAD_CTX_RE.search(norm(line)):
+            return []
+        if len(anchors) >= 2 and dist(anchors[0]["c"], anchors[1]["c"]) < 0.35:
+            a, b = anchors[0], anchors[1]  # "the X - Y road": draw between the two towns
+            name = f"{a['r']['name']} - {b['r']['name']} road"
+            return [{"key": name, "name": name, "name_ar": f"{a['r'].get('name_ar', '')} - {b['r'].get('name_ar', '')}".strip(" -"),
+                     "area": "", "path": [a["c"], b["c"]], "precision": "between towns"}]
+        return [self._place(a["r"], tiny(a["c"]), "town", None) for a in anchors[:3]]
+
+    @staticmethod
+    def _resolve(groups: list) -> list[dict]:
+        """Pick one location per town name; same-named villages are resolved by closeness to the other names."""
+        sure = [g[0] for g in groups if len({tuple(center(r)) for r in g}) == 1 or
+                max(dist(center(r), center(g[0])) for r in g) < 0.03]
+        out = []
+        for g in groups:
+            if g[0] in sure:
+                r = g[0]
+            elif sure:
+                r = min(g, key=lambda x: min(dist(center(x), center(s)) for s in sure))
+                if min(dist(center(r), center(s)) for s in sure) > 0.15:
+                    continue
+            else:
+                continue
+            if all(o["r"] is not r for o in out):
+                out.append({"r": r, "c": [round(v, 5) for v in center(r)]})
+        return out
+
+    @staticmethod
+    def _place(r: dict, path: list, precision: str, anchor) -> dict:
+        name = r["name"]
+        if anchor is not None and anchor["r"]["name"] not in name:
+            name = f"{name}, {anchor['r']['name']}"
+        return {"key": f"{r['key']}@{round(path[0][0], 3)},{round(path[0][1], 3)}", "name": name,
+                "name_ar": r.get("name_ar", ""), "area": "", "path": path, "precision": precision}
 
 
 def status_of(text: str) -> str | None:
@@ -164,7 +299,7 @@ def status_of(text: str) -> str | None:
     return "reopened" if o else "closed" if c else None
 
 
-def read_post(post: dict, aliases: list) -> tuple[list[dict], bool]:
+def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     """Return (findings, unmatched) for one post."""
     text = post["text"]
     if IGNORE_RE.search(text):
@@ -172,20 +307,19 @@ def read_post(post: dict, aliases: list) -> tuple[list[dict], bool]:
     post_status = status_of(text)
     confirmed = post["source"] == "LBCI" or bool(CONFIRM_RE.search(text))
     findings = []
-    for line in re.split(r"[\n.،؛;]+", text):
+    for line in re.split(r"[\n.،؛;]+|\s[-–]{2,}\s", text):
         status = status_of(line) or post_status
         if not status:
             continue
-        for key in spots_in(line, aliases):
-            findings.append({"key": key, "status": status, "confirmed": confirmed})
+        for place in matcher.find(line):
+            findings.append({**place, "status": status, "confirmed": confirmed})
     unmatched = not findings and post_status is not None
     return findings, unmatched
 
 
-def apply_findings(entries: list, gaz: dict, post: dict, findings: list) -> bool:
+def apply_findings(entries: list, post: dict, findings: list) -> bool:
     changed = False
     for f in findings:
-        spot = gaz[f["key"]]
         cur = next((e for e in entries if e.get("spot") == f["key"]), None)
         src = {"name": post["source"], "url": post["url"]}
         if cur and cur["t"] > post["time"]:
@@ -200,19 +334,23 @@ def apply_findings(entries: list, gaz: dict, post: dict, findings: list) -> bool
             continue
         if cur:
             entries.remove(cur)
+        note = post["text"][:280]
+        if f["precision"] == "town":
+            note = "Placed at the town centre; the exact road is not known. " + note
         entries.append({
-            "id": f"{re.sub(r'[^a-z0-9]+', '-', f['key'].lower()).strip('-')}-{post['time'][:16].replace(':', '')}",
+            "id": f"{re.sub(r'[^a-z0-9]+', '-', f['key'].lower()).strip('-')[:50]}-{post['time'][:16].replace(':', '')}",
             "spot": f["key"],
-            "name": f["key"],
-            "name_ar": next((a for a in spot.get("aliases", []) if re.search(r"[؀-ۿ]", a)), ""),
-            "area": spot.get("area", ""),
+            "name": f["name"],
+            "name_ar": f["name_ar"],
+            "area": f["area"],
             "status": f["status"],
             "confirmed": f["confirmed"],
             "cause": "Protest",
+            "precision": f["precision"],
             "t": post["time"],
-            "note": post["text"][:280],
+            "note": note,
             "sources": [src],
-            "path": spot["path"],
+            "path": f["path"],
         })
         changed = True
     return changed
@@ -240,11 +378,11 @@ def main() -> int:
     changed = len(entries) != len(data.get("entries", []))
     print(f"{len(posts)} new road-related posts")
 
-    aliases = build_aliases(gaz)
+    matcher = Matcher(gaz, load(PLACES, []))
     unmatched = load(UNMATCHED, [])
     for post in sorted(posts, key=lambda p: p["time"]):
-        findings, miss = read_post(post, aliases)
-        changed |= apply_findings(entries, gaz, post, findings)
+        findings, miss = read_post(post, matcher)
+        changed |= apply_findings(entries, post, findings)
         if miss:
             unmatched.append(post)
     unmatched = [p for p in unmatched if parse_iso(p["time"]) >= cutoff][-200:]

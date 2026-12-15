@@ -1,0 +1,33 @@
+name: Build place list
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"   # weekly, Monday 03:17 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scanner/requirements.txt
+      - run: python scanner/build_places.py
+      - name: Commit changes
+        run: |
+          git config user.name "road-closures-bot"
+          git config user.email "road-closures-bot@users.noreply.github.com"
+          git add scanner/places.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Update place list from OpenStreetMap"
+          git pull --rebase && git push
