@@ -24,12 +24,15 @@ jobs:
           cache: pip
           cache-dependency-path: scanner/requirements.txt
       - run: pip install -r scanner/requirements.txt
+      - name: Build place list if missing
+        run: |
+          if [ "$(stat -c%s scanner/places.json)" -lt 100 ]; then python scanner/build_places.py || echo "place list build failed; will retry next run"; fi
       - run: python scanner/scan.py
       - name: Commit changes
         run: |
           git config user.name "road-closures-bot"
           git config user.email "road-closures-bot@users.noreply.github.com"
-          git add docs/data.json state/seen.json state/unmatched.json
+          git add docs/data.json state/seen.json state/unmatched.json scanner/places.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Update road closures"
           git pull --rebase && git push
