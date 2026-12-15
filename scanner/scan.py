@@ -430,11 +430,7 @@ def main() -> int:
         except Exception as exc:
             print(f"rss {url}: {exc}", file=sys.stderr)
             errors[label] = str(exc)[:200]
-    try:
-        posts += fetch_nna(seen)
-    except Exception as exc:
-        print(f"nna: {exc}", file=sys.stderr)
-        errors["NNA"] = str(exc)[:200]
+    # NNA's site turns away GitHub's servers (403), so the hourly Claude review reads NNA instead.
     # kept in seen.json so a failing source is visible without opening the Actions log
     seen["errors"] = errors
     by_src = {}
