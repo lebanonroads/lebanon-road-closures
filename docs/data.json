@@ -3,34 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "museum-crossing-2026-12-15T1100",
-      "spot": "Museum crossing",
-      "name": "Museum crossing",
-      "name_ar": "المتحف",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "t": "2026-12-15T11:00:26Z",
-      "note": "انتشار للجيش اللبناني في منطقة المتحف وإقفال الطريق المؤدية إلى بيت المحامي بالملّالات وحصر حركة السير بمسرب واحد باتجاه النفق\n——\nقناة موقع بنت جبيل على واتساب\nhttps://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203590"
-        }
-      ],
-      "path": [
-        [
-          33.879,
-          35.511
-        ],
-        [
-          33.876,
-          35.5125
-        ]
-      ]
-    },
-    {
       "id": "adlieh-beit-al-mohami-20261215",
       "name": "Road to the Lawyers' House (Beit al-Mohami), Adlieh",
       "name_ar": "الطريق المؤدية إلى بيت المحامي - الملّالات",

@@ -1,38 +1,661 @@
 {
   "_note": "Known protest spots. path = approximate road line [[lat,lng],...]. aliases = Arabic/English names as they appear in posts (matched as substrings, case-insensitive). Add aliases when a post names a spot differently.",
-  "Hamra St / Central Bank": {"area": "Beirut", "aliases": ["مصرف لبنان", "المصرف المركزي", "الحمرا", "الحمراء", "central bank", "hamra"], "path": [[33.8962,35.4790],[33.8965,35.4855]]},
-  "Airport road": {"area": "Beirut southern suburbs", "aliases": ["طريق المطار", "أوتوستراد المطار", "اوتوستراد المطار", "airport road", "road to the airport"], "path": [[33.8640,35.4970],[33.8460,35.4940],[33.8300,35.4910]]},
-  "Old Airport road": {"area": "Beirut southern suburbs", "aliases": ["طريق المطار القديمة", "طريق المطار القديم", "old airport road"], "path": [[33.8630,35.5040],[33.8420,35.5020]]},
-  "Ring Bridge (Fouad Chehab)": {"area": "Beirut", "aliases": ["جسر الرينغ", "الرينغ", "جسر فؤاد شهاب", "ring bridge", "fouad chehab"], "path": [[33.8955,35.4975],[33.8945,35.5040],[33.8925,35.5090]]},
-  "Salim Salam road and tunnel": {"area": "Beirut", "aliases": ["سليم سلام", "salim salam", "salem salam"], "path": [[33.8930,35.4930],[33.8840,35.4905],[33.8770,35.4880]]},
-  "Bechara el-Khoury": {"area": "Beirut", "aliases": ["بشارة الخوري", "bechara el-khoury", "bchara el-khoury", "bechara el khoury"], "path": [[33.8890,35.5060],[33.8800,35.5090]]},
-  "Burj al-Murr": {"area": "Beirut", "aliases": ["برج المر", "burj al-murr", "burj el-murr"], "path": [[33.8975,35.4950],[33.8980,35.5005]]},
-  "Grand Serail / Riad al-Solh": {"area": "Beirut", "aliases": ["السراي", "رياض الصلح", "grand serail", "riad al-solh", "riad el-solh"], "path": [[33.8970,35.5010],[33.8955,35.5050]]},
-  "Justice Palace / Adlieh / Beit al-Mohami": {"area": "Beirut", "aliases": ["بيت المحامي", "العدلية", "قصر العدل", "وزارة العدل", "adlieh", "justice palace", "justice ministry"], "path": [[33.8800,35.5120],[33.8770,35.5150]]},
-  "Museum crossing": {"area": "Beirut", "aliases": ["المتحف", "museum crossing"], "path": [[33.8790,35.5110],[33.8760,35.5125]]},
-  "Corniche al-Mazraa": {"area": "Beirut", "aliases": ["كورنيش المزرعة", "corniche al-mazraa", "corniche el-mazraa"], "path": [[33.8830,35.4900],[33.8805,35.5050]]},
-  "Cola roundabout": {"area": "Beirut", "aliases": ["الكولا", "cola roundabout", "cola bridge"], "path": [[33.8795,35.4930],[33.8780,35.4950]]},
-  "Ouzai road": {"area": "Beirut southern suburbs", "aliases": ["الأوزاعي", "الاوزاعي", "ouzai", "ozai", "awzai"], "path": [[33.8540,35.4810],[33.8330,35.4850]]},
-  "Tayouneh roundabout": {"area": "Beirut", "aliases": ["الطيونة", "tayouneh", "tayyouneh"], "path": [[33.8670,35.5120],[33.8610,35.5150]]},
-  "Khaldeh": {"area": "Aley", "aliases": ["خلدة", "khaldeh", "khalde"], "path": [[33.7880,35.4780],[33.7750,35.4740]]},
-  "Choueifat main road": {"area": "Aley", "aliases": ["الشويفات", "choueifat"], "path": [[33.8160,35.5030],[33.8000,35.5100]]},
-  "Mirna Chalouhi highway": {"area": "Metn", "aliases": ["ميرنا الشالوحي", "mirna chalouhi"], "path": [[33.8890,35.5450],[33.8900,35.5600]]},
-  "Metn Expressway": {"area": "Metn", "aliases": ["اوتوستراد المتن", "أوتوستراد المتن", "المتن السريع", "metn expressway", "metn highway"], "path": [[33.8920,35.5600],[33.8990,35.6000],[33.9000,35.6560]]},
-  "Fanar road": {"area": "Metn", "aliases": ["الفنار", "fanar"], "path": [[33.8800,35.5560],[33.8760,35.5690]]},
-  "Chtaura": {"area": "Bekaa", "aliases": ["شتورا", "chtaura", "chtoura"], "path": [[33.8180,35.8400],[33.8130,35.8650]]},
-  "Taalabaya / Jalala": {"area": "Bekaa", "aliases": ["تعلبايا", "جلالا", "taalabaya", "jalala"], "path": [[33.8130,35.8650],[33.8180,35.8900]]},
-  "Zahle / Karak": {"area": "Bekaa", "aliases": ["زحلة", "الكرك", "zahle", "karak"], "path": [[33.8350,35.8950],[33.8550,35.9100]]},
-  "Douris highway (Baalbek)": {"area": "Baalbek", "aliases": ["دورس", "douris", "ساحة التحرير"], "path": [[33.9850,36.1850],[34.0000,36.2050]]},
-  "Mashghara - Aitanit": {"area": "West Bekaa", "aliases": ["مشغرة", "عيتنيت", "mashghara", "aitanit"], "path": [[33.5300,35.6450],[33.5800,35.6800]]},
-  "Tyre - al-Hosh road": {"area": "Tyre", "aliases": ["الحوش", "ثكنة بنوا بركات", "al-hosh"], "path": [[33.2750,35.2100],[33.2700,35.2300]]},
-  "Nabatieh government building": {"area": "Nabatieh", "aliases": ["سراي النبطية", "nabatieh serail", "nabatieh government"], "path": [[33.3790,35.4820],[33.3770,35.4860]]},
-  "Sidon northern entrance": {"area": "Sidon", "aliases": ["مدخل صيدا الشمالي", "sidon northern entrance", "saida northern entrance"], "path": [[33.5750,35.3900],[33.5650,35.3780]]},
-  "Tripoli Bab al-Tabbaneh highway": {"area": "Tripoli", "aliases": ["باب التبانة", "bab al-tabbaneh", "bab el-tebbaneh"], "path": [[34.4400,35.8450],[34.4500,35.8500]]},
-  "Dahr el-Baydar": {"area": "Mount Lebanon", "aliases": ["ضهر البيدر", "dahr el-baydar", "dahr al-baydar"], "path": [[33.8000,35.7600],[33.8030,35.7800]]},
-  "Masnaa crossing road": {"area": "Bekaa", "aliases": ["المصنع", "masnaa"], "path": [[33.7100,36.0500],[33.7000,36.0750]]},
-  "Jiyeh coastal highway": {"area": "Chouf", "aliases": ["الجية", "jiyeh"], "path": [[33.6550,35.4200],[33.6350,35.4100]]},
-  "Nabatieh Kfar Roummane road": {"area": "Nabatieh", "aliases": ["كفررمان", "kfar roummane"], "path": [[33.3700,35.4900],[33.3600,35.5000]]},
-  "Baalbek entrance": {"area": "Baalbek", "aliases": ["مدخل بعلبك", "baalbek entrance"], "path": [[34.0000,36.1950],[34.0050,36.2050]]},
-  "Riyaq": {"area": "Bekaa", "aliases": ["رياق", "riyaq", "rayak"], "path": [[33.8500,36.0000],[33.8550,36.0150]]},
-  "Hermel": {"area": "Hermel", "aliases": ["الهرمل", "hermel"], "path": [[34.3900,36.3800],[34.3950,36.3900]]}
+  "Hamra St / Central Bank": {
+    "area": "Beirut",
+    "aliases": [
+      "مصرف لبنان",
+      "المصرف المركزي",
+      "الحمرا",
+      "الحمراء",
+      "central bank",
+      "hamra"
+    ],
+    "path": [
+      [
+        33.8962,
+        35.479
+      ],
+      [
+        33.8965,
+        35.4855
+      ]
+    ]
+  },
+  "Airport road": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "طريق المطار",
+      "أوتوستراد المطار",
+      "اوتوستراد المطار",
+      "airport road",
+      "road to the airport"
+    ],
+    "path": [
+      [
+        33.864,
+        35.497
+      ],
+      [
+        33.846,
+        35.494
+      ],
+      [
+        33.83,
+        35.491
+      ]
+    ]
+  },
+  "Old Airport road": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "طريق المطار القديمة",
+      "طريق المطار القديم",
+      "old airport road"
+    ],
+    "path": [
+      [
+        33.863,
+        35.504
+      ],
+      [
+        33.842,
+        35.502
+      ]
+    ]
+  },
+  "Ring Bridge (Fouad Chehab)": {
+    "area": "Beirut",
+    "aliases": [
+      "جسر الرينغ",
+      "الرينغ",
+      "جسر فؤاد شهاب",
+      "ring bridge",
+      "fouad chehab"
+    ],
+    "path": [
+      [
+        33.8955,
+        35.4975
+      ],
+      [
+        33.8945,
+        35.504
+      ],
+      [
+        33.8925,
+        35.509
+      ]
+    ]
+  },
+  "Salim Salam road and tunnel": {
+    "area": "Beirut",
+    "aliases": [
+      "سليم سلام",
+      "salim salam",
+      "salem salam"
+    ],
+    "path": [
+      [
+        33.893,
+        35.493
+      ],
+      [
+        33.884,
+        35.4905
+      ],
+      [
+        33.877,
+        35.488
+      ]
+    ]
+  },
+  "Bechara el-Khoury": {
+    "area": "Beirut",
+    "aliases": [
+      "بشارة الخوري",
+      "bechara el-khoury",
+      "bchara el-khoury",
+      "bechara el khoury"
+    ],
+    "path": [
+      [
+        33.889,
+        35.506
+      ],
+      [
+        33.88,
+        35.509
+      ]
+    ]
+  },
+  "Burj al-Murr": {
+    "area": "Beirut",
+    "aliases": [
+      "برج المر",
+      "burj al-murr",
+      "burj el-murr"
+    ],
+    "path": [
+      [
+        33.8975,
+        35.495
+      ],
+      [
+        33.898,
+        35.5005
+      ]
+    ]
+  },
+  "Grand Serail / Riad al-Solh": {
+    "area": "Beirut",
+    "aliases": [
+      "السراي",
+      "رياض الصلح",
+      "grand serail",
+      "riad al-solh",
+      "riad el-solh"
+    ],
+    "path": [
+      [
+        33.897,
+        35.501
+      ],
+      [
+        33.8955,
+        35.505
+      ]
+    ]
+  },
+  "Justice Palace / Adlieh / Beit al-Mohami": {
+    "area": "Beirut",
+    "aliases": [
+      "بيت المحامي",
+      "العدلية",
+      "قصر العدل",
+      "وزارة العدل",
+      "adlieh",
+      "justice palace",
+      "justice ministry"
+    ],
+    "path": [
+      [
+        33.88,
+        35.512
+      ],
+      [
+        33.877,
+        35.515
+      ]
+    ]
+  },
+  "Museum crossing": {
+    "area": "Beirut",
+    "aliases": [
+      "museum crossing",
+      "معبر المتحف"
+    ],
+    "path": [
+      [
+        33.879,
+        35.511
+      ],
+      [
+        33.876,
+        35.5125
+      ]
+    ]
+  },
+  "Corniche al-Mazraa": {
+    "area": "Beirut",
+    "aliases": [
+      "كورنيش المزرعة",
+      "corniche al-mazraa",
+      "corniche el-mazraa"
+    ],
+    "path": [
+      [
+        33.883,
+        35.49
+      ],
+      [
+        33.8805,
+        35.505
+      ]
+    ]
+  },
+  "Cola roundabout": {
+    "area": "Beirut",
+    "aliases": [
+      "الكولا",
+      "cola roundabout",
+      "cola bridge"
+    ],
+    "path": [
+      [
+        33.8795,
+        35.493
+      ],
+      [
+        33.878,
+        35.495
+      ]
+    ]
+  },
+  "Ouzai road": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "الأوزاعي",
+      "الاوزاعي",
+      "ouzai",
+      "ozai",
+      "awzai"
+    ],
+    "path": [
+      [
+        33.854,
+        35.481
+      ],
+      [
+        33.833,
+        35.485
+      ]
+    ]
+  },
+  "Tayouneh roundabout": {
+    "area": "Beirut",
+    "aliases": [
+      "الطيونة",
+      "tayouneh",
+      "tayyouneh"
+    ],
+    "path": [
+      [
+        33.867,
+        35.512
+      ],
+      [
+        33.861,
+        35.515
+      ]
+    ]
+  },
+  "Khaldeh": {
+    "area": "Aley",
+    "aliases": [
+      "خلدة",
+      "khaldeh",
+      "khalde"
+    ],
+    "path": [
+      [
+        33.788,
+        35.478
+      ],
+      [
+        33.775,
+        35.474
+      ]
+    ]
+  },
+  "Choueifat main road": {
+    "area": "Aley",
+    "aliases": [
+      "الشويفات",
+      "choueifat"
+    ],
+    "path": [
+      [
+        33.816,
+        35.503
+      ],
+      [
+        33.8,
+        35.51
+      ]
+    ]
+  },
+  "Mirna Chalouhi highway": {
+    "area": "Metn",
+    "aliases": [
+      "ميرنا الشالوحي",
+      "mirna chalouhi"
+    ],
+    "path": [
+      [
+        33.889,
+        35.545
+      ],
+      [
+        33.89,
+        35.56
+      ]
+    ]
+  },
+  "Metn Expressway": {
+    "area": "Metn",
+    "aliases": [
+      "اوتوستراد المتن",
+      "أوتوستراد المتن",
+      "المتن السريع",
+      "metn expressway",
+      "metn highway"
+    ],
+    "path": [
+      [
+        33.892,
+        35.56
+      ],
+      [
+        33.899,
+        35.6
+      ],
+      [
+        33.9,
+        35.656
+      ]
+    ]
+  },
+  "Fanar road": {
+    "area": "Metn",
+    "aliases": [
+      "الفنار",
+      "fanar"
+    ],
+    "path": [
+      [
+        33.88,
+        35.556
+      ],
+      [
+        33.876,
+        35.569
+      ]
+    ]
+  },
+  "Chtaura": {
+    "area": "Bekaa",
+    "aliases": [
+      "شتورا",
+      "chtaura",
+      "chtoura"
+    ],
+    "path": [
+      [
+        33.818,
+        35.84
+      ],
+      [
+        33.813,
+        35.865
+      ]
+    ]
+  },
+  "Taalabaya / Jalala": {
+    "area": "Bekaa",
+    "aliases": [
+      "تعلبايا",
+      "جلالا",
+      "taalabaya",
+      "jalala"
+    ],
+    "path": [
+      [
+        33.813,
+        35.865
+      ],
+      [
+        33.818,
+        35.89
+      ]
+    ]
+  },
+  "Zahle / Karak": {
+    "area": "Bekaa",
+    "aliases": [
+      "زحلة",
+      "الكرك",
+      "zahle",
+      "karak"
+    ],
+    "path": [
+      [
+        33.835,
+        35.895
+      ],
+      [
+        33.855,
+        35.91
+      ]
+    ]
+  },
+  "Douris highway (Baalbek)": {
+    "area": "Baalbek",
+    "aliases": [
+      "دورس",
+      "douris",
+      "ساحة التحرير"
+    ],
+    "path": [
+      [
+        33.985,
+        36.185
+      ],
+      [
+        34.0,
+        36.205
+      ]
+    ]
+  },
+  "Mashghara - Aitanit": {
+    "area": "West Bekaa",
+    "aliases": [
+      "مشغرة",
+      "عيتنيت",
+      "mashghara",
+      "aitanit"
+    ],
+    "path": [
+      [
+        33.53,
+        35.645
+      ],
+      [
+        33.58,
+        35.68
+      ]
+    ]
+  },
+  "Tyre - al-Hosh road": {
+    "area": "Tyre",
+    "aliases": [
+      "الحوش",
+      "ثكنة بنوا بركات",
+      "al-hosh"
+    ],
+    "path": [
+      [
+        33.275,
+        35.21
+      ],
+      [
+        33.27,
+        35.23
+      ]
+    ]
+  },
+  "Nabatieh government building": {
+    "area": "Nabatieh",
+    "aliases": [
+      "سراي النبطية",
+      "nabatieh serail",
+      "nabatieh government"
+    ],
+    "path": [
+      [
+        33.379,
+        35.482
+      ],
+      [
+        33.377,
+        35.486
+      ]
+    ]
+  },
+  "Sidon northern entrance": {
+    "area": "Sidon",
+    "aliases": [
+      "مدخل صيدا الشمالي",
+      "sidon northern entrance",
+      "saida northern entrance"
+    ],
+    "path": [
+      [
+        33.575,
+        35.39
+      ],
+      [
+        33.565,
+        35.378
+      ]
+    ]
+  },
+  "Tripoli Bab al-Tabbaneh highway": {
+    "area": "Tripoli",
+    "aliases": [
+      "باب التبانة",
+      "bab al-tabbaneh",
+      "bab el-tebbaneh"
+    ],
+    "path": [
+      [
+        34.44,
+        35.845
+      ],
+      [
+        34.45,
+        35.85
+      ]
+    ]
+  },
+  "Dahr el-Baydar": {
+    "area": "Mount Lebanon",
+    "aliases": [
+      "ضهر البيدر",
+      "dahr el-baydar",
+      "dahr al-baydar"
+    ],
+    "path": [
+      [
+        33.8,
+        35.76
+      ],
+      [
+        33.803,
+        35.78
+      ]
+    ]
+  },
+  "Masnaa crossing road": {
+    "area": "Bekaa",
+    "aliases": [
+      "المصنع",
+      "masnaa"
+    ],
+    "path": [
+      [
+        33.71,
+        36.05
+      ],
+      [
+        33.7,
+        36.075
+      ]
+    ]
+  },
+  "Jiyeh coastal highway": {
+    "area": "Chouf",
+    "aliases": [
+      "الجية",
+      "jiyeh"
+    ],
+    "path": [
+      [
+        33.655,
+        35.42
+      ],
+      [
+        33.635,
+        35.41
+      ]
+    ]
+  },
+  "Nabatieh Kfar Roummane road": {
+    "area": "Nabatieh",
+    "aliases": [
+      "كفررمان",
+      "kfar roummane"
+    ],
+    "path": [
+      [
+        33.37,
+        35.49
+      ],
+      [
+        33.36,
+        35.5
+      ]
+    ]
+  },
+  "Baalbek entrance": {
+    "area": "Baalbek",
+    "aliases": [
+      "مدخل بعلبك",
+      "baalbek entrance"
+    ],
+    "path": [
+      [
+        34.0,
+        36.195
+      ],
+      [
+        34.005,
+        36.205
+      ]
+    ]
+  },
+  "Riyaq": {
+    "area": "Bekaa",
+    "aliases": [
+      "رياق",
+      "riyaq",
+      "rayak"
+    ],
+    "path": [
+      [
+        33.85,
+        36.0
+      ],
+      [
+        33.855,
+        36.015
+      ]
+    ]
+  },
+  "Hermel": {
+    "area": "Hermel",
+    "aliases": [
+      "الهرمل",
+      "hermel"
+    ],
+    "path": [
+      [
+        34.39,
+        36.38
+      ],
+      [
+        34.395,
+        36.39
+      ]
+    ]
+  }
 }
