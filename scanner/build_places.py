@@ -22,7 +22,7 @@ ENDPOINTS = [
 ]
 
 QUERY = """
-[out:json][timeout:300];
+[out:json][timeout:180];
 area["ISO3166-1"="LB"][admin_level=2]->.lb;
 (
   node["place"~"^(city|town|village|suburb|quarter|neighbourhood|hamlet|square)$"]["name"](area.lb);
@@ -45,9 +45,9 @@ NAME_TAGS = ("name", "name:ar", "name:en", "alt_name", "alt_name:ar", "alt_name:
 def fetch() -> dict:
     last = None
     for url in ENDPOINTS:
-        for attempt in range(2):
+        for attempt in range(1):
             try:
-                r = requests.post(url, data={"data": QUERY}, timeout=360,
+                r = requests.post(url, data={"data": QUERY}, timeout=200,
                                   headers={"User-Agent": "road-closures-map/1.0"})
                 r.raise_for_status()
                 return r.json()
