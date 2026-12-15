@@ -97,18 +97,18 @@ const WINDOW_MS = 12*3600e3, TRAFFIC_MS = 2*3600e3;
 const T = {
   en:{title:'Lebanon road closures',window:'Showing the last 12 hours only.',s_closed:'closed',s_stale:'unconfirmed',s_reopened:'reopened',s_traffic:'heavy traffic',
     f_closed:'Closed',f_stale:'Unconfirmed',f_reopened:'Reopened',f_traffic:'Heavy traffic',f_live:'Live traffic',
-    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. Solid red is confirmed by the police traffic room, the army, NNA or LBCI. Dashed red is an early alert from local Telegram channels, not yet confirmed. Dark red is heavy traffic: live from Google when available, otherwise reported in the last 2 hours. Closures older than 12 hours drop off.',
-    note2:'Road lines are placed from the place names in each report and are approximate. Updated automatically every few minutes from public news channels.',
+    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. A red pin is a closure confirmed by the police traffic room, the army, NNA or LBCI. A faded red pin is an early alert from local Telegram channels, not yet confirmed. A green pin is a reopened road. Road colours under the pins are Google\'s live traffic. Closures older than 12 hours drop off.',
+    note2:'Pins are placed from the place names in each report and are approximate. Updated automatically every few minutes from public news channels.',
     closed:'Closed',stale:'Closed, unconfirmed',reopened:'Reopened',traffic:'Heavy traffic',
-    reported:'Reported',source:'Source',approx:'Line position is approximate.',town:'Placed at the town centre; the exact road is not known.',
+    reported:'Reported',source:'Source',approx:'Position is approximate.',town:'Placed at the town centre; the exact road is not known.',
     updated:'Updated',delayed:' Updates look delayed.',noload:'Could not load data.',nomatch:'No roads match these filters.',none:'No closures, reopenings or heavy traffic reported right now.',
     min:'min ago',h:'h',m:'m ago',tz:'Beirut',lang:'العربية',locale:'en-GB'},
   ar:{title:'الطرق المقطوعة في لبنان',window:'آخر ١٢ ساعة فقط.',s_closed:'مقطوعة',s_stale:'غير مؤكدة',s_reopened:'أُعيد فتحها',s_traffic:'زحمة سير',
     f_closed:'مقطوعة',f_stale:'غير مؤكدة',f_reopened:'أُعيد فتحها',f_traffic:'زحمة سير',f_live:'حركة السير المباشرة',
-    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الأحمر المتّصل مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الأحمر المتقطّع خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الأحمر الداكن زحمة سير: مباشرة من Google عند توفّرها، وإلا كما وردت في آخر ساعتين. تختفي الأخبار الأقدم من ١٢ ساعة.',
-    note2:'مواقع الخطوط تقريبية بحسب أسماء الأماكن في كل خبر. يتمّ التحديث تلقائياً كل بضع دقائق من قنوات إخبارية عامة.',
+    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الدبوس الأحمر قطع مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الدبوس الأحمر الباهت خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الدبوس الأخضر طريق أُعيد فتحها. ألوان الطرق تحت الدبابيس هي حركة السير المباشرة من Google. تختفي الأخبار الأقدم من ١٢ ساعة.',
+    note2:'مواقع الدبابيس تقريبية بحسب أسماء الأماكن في كل خبر. يتمّ التحديث تلقائياً كل بضع دقائق من قنوات إخبارية عامة.',
     closed:'مقطوعة',stale:'مقطوعة، غير مؤكدة',reopened:'أُعيد فتحها',traffic:'زحمة سير',
-    reported:'وقت الخبر',source:'المصدر',approx:'موقع الخط تقريبي.',town:'وُضع في وسط البلدة؛ الطريق المحدد غير معروف.',
+    reported:'وقت الخبر',source:'المصدر',approx:'الموقع تقريبي.',town:'وُضع في وسط البلدة؛ الطريق المحدد غير معروف.',
     updated:'آخر تحديث',delayed:' يبدو أن التحديث متأخر.',noload:'تعذّر تحميل البيانات.',nomatch:'لا طرق تطابق هذه الفلاتر.',none:'لا قطع طرق أو زحمة سير مُبلَّغ عنها حالياً.',
     min:'دقيقة',h:'س',m:'د',tz:'بيروت',lang:'English',locale:'ar-LB'}
 };
@@ -132,6 +132,9 @@ const note = r => {
 const css = getComputedStyle(document.documentElement);
 const v = p => css.getPropertyValue(p).trim();
 // Map engine: Google Maps (with live traffic) when a key is set in config.js, otherwise OpenStreetMap.
+// A closure is shown as a pin; a line is drawn only when the real road shape is known (from OpenStreetMap).
+const pinSvg = (fill, bar) => 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12" fill="${fill}" stroke="#fff" stroke-width="3"/>${bar?'<rect x="7" y="11.5" width="14" height="5" rx="1.5" fill="#fff"/>':'<path d="M8.5 14.5l3.5 3.5 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'}</svg>`);
+const hasShape = r => r.precision==='road' && Array.isArray(r.path) && r.path.length>=3;
 const GKEY = (window.CONFIG && window.CONFIG.googleMapsKey) || '';
 const M = GKEY ? googleEngine() : leafletEngine();
 
@@ -141,11 +144,14 @@ function leafletEngine(){
   new ResizeObserver(()=>map.invalidateSize()).observe(document.getElementById('map'));
   return {
     live:false,
-    add(path, st, color, html){
+    add(path, st, color, html, line, k){
       const mid=path[Math.floor(path.length/2)];
-      const g=L.layerGroup([L.polyline(path,{...st,lineCap:'round'}),L.circleMarker(mid,{radius:6,color:'#fff',weight:2,fillColor:color,fillOpacity:1})]).addTo(map);
+      const icon=L.icon({iconUrl:pinSvg(color,k!=='reopened'),iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});
+      const parts=[L.marker(mid,{icon,opacity:k==='stale'?.75:1})];
+      if(line) parts.unshift(L.polyline(path,{...st,lineCap:'round'}));
+      const g=L.layerGroup(parts).addTo(map);
       g.eachLayer(l=>l.bindPopup(html));
-      return {remove:()=>g.remove(), open:()=>{const bb=L.latLngBounds(path);map.flyToBounds(bb.pad(3),{maxZoom:15,duration:.6});g.getLayers()[0].openPopup(bb.getCenter());}};
+      return {remove:()=>g.remove(), open:()=>{const bb=L.latLngBounds(path);map.flyToBounds(bb.pad(3),{maxZoom:15,duration:.6});g.getLayers().at(-1).openPopup();}};
     },
     traffic(){}
   };
@@ -155,8 +161,8 @@ function googleEngine(){
   let map, info, tl, queue=[], ready=false;
   const eng = {
     live:true,
-    add(path, st, color, html){
-      const o={path, st, color, html, objs:[]};
+    add(path, st, color, html, line, k){
+      const o={path, st, color, html, line, k, objs:[]};
       ready ? make(o) : queue.push(o);
       return {remove:()=>{o.dead=true;o.objs.forEach(x=>x.setMap(null));}, open:()=>ready&&openIt(o)};
     },
@@ -167,12 +173,15 @@ function googleEngine(){
     if(o.dead) return;
     const pts=o.path.map(([lat,lng])=>({lat,lng}));
     const dashed=!!o.st.dashArray;
+    const mid=pts[Math.floor(pts.length/2)];
+    const dot=new google.maps.Marker({map,position:mid,zIndex:11,opacity:o.k==='stale'?.75:1,icon:{url:pinSvg(o.color,o.k!=='reopened'),scaledSize:new google.maps.Size(28,28),anchor:new google.maps.Point(14,14)}});
+    o.objs=[dot]; o.mid=mid; o.pts=pts;
+    dot.addListener('click',()=>openIt(o));
+    if(!o.line) return;
     const line=new google.maps.Polyline({map,path:pts,strokeColor:o.st.color,strokeOpacity:dashed?0:o.st.opacity,strokeWeight:o.st.weight,zIndex:10,
       icons:dashed?[{icon:{path:'M 0,-1 0,1',strokeOpacity:1,strokeColor:o.st.color,strokeWeight:o.st.weight,scale:2},offset:'0',repeat:'14px'}]:[]});
-    const mid=pts[Math.floor(pts.length/2)];
-    const dot=new google.maps.Marker({map,position:mid,zIndex:11,icon:{path:google.maps.SymbolPath.CIRCLE,scale:6,fillColor:o.color,fillOpacity:1,strokeColor:'#fff',strokeWeight:2}});
-    [line,dot].forEach(x=>x.addListener('click',()=>openIt(o)));
-    o.objs=[line,dot]; o.mid=mid; o.pts=pts;
+    line.addListener('click',()=>openIt(o));
+    o.objs.push(line);
   }
   function openIt(o){
     const b=new google.maps.LatLngBounds(); o.pts.forEach(p=>b.extend(p));
@@ -218,7 +227,7 @@ function draw(){
   const shown = vis.filter(r=>on[r.k]);
   shown.forEach(r=>{
     if(!Array.isArray(r.path)||r.path.length<1) return;
-    layers[r.id]=M.add(r.path, style(r.k), dotColor(r.k), popup(r));
+    layers[r.id]=M.add(r.path, style(r.k), dotColor(r.k), popup(r), hasShape(r), r.k);
   });
   list.innerHTML = shown.map(r=>`<li><button class="item" data-id="${esc(r.id)}"><span class="dot ${r.k}"></span><h3>${esc(nm(r))}</h3><span class="meta">${esc(t(r.k))} · ${r.area?esc(ar_(r))+' · ':''}${esc(ago(r.time))} · ${esc((r.sources||[]).map(s=>s.name).join(', '))}</span></button></li>`).join('')
     || `<li class="note">${esc(vis.length?t('nomatch'):t('none'))}</li>`;
