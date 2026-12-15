@@ -181,6 +181,11 @@ REOPEN_WINDOW = timedelta(hours=1)  # a reopened road shows green for an hour, t
 def fresh(e: dict) -> bool:
     age = now() - parse_iso(e["t"])
     return age < {"traffic": TRAFFIC_WINDOW, "reopened": REOPEN_WINDOW}.get(e.get("status"), WINDOW)
+# "President Aoun: ... closing roads on our people ..." is a statement, not a closure report.
+# Posts that open with "<speaker>:" are skipped unless the speaker is a traffic/security/news desk.
+SPEAKER_RE = re.compile(r"^\W*([^\n:]{2,40}):")
+REPORTER_RE = re.compile(
+    r"التحكم|المرور|السير|الجيش|امن|أمن|مراسل|مندوب|عاجل|خاص|مصادر|\bTMC\b|army|traffic|urgent|breaking|police", re.I)
 CONFIRM_RE = re.compile(
     r"التحكم المروري|غرفة التحكم|الجيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
@@ -366,6 +371,9 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     """Return (findings, unmatched) for one post."""
     text = post["text"]
     if IGNORE_RE.search(text):
+        return [], False
+    speaker = SPEAKER_RE.match(text)
+    if speaker and not REPORTER_RE.search(speaker.group(1)):
         return [], False
     post_status = status_of(text)
     confirmed = post["source"] in ("LBCI", "NNA") or bool(CONFIRM_RE.search(text))
