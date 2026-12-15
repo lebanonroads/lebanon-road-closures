@@ -187,7 +187,7 @@ SPEAKER_RE = re.compile(r"^\W*([^\n:]{2,40}):")
 REPORTER_RE = re.compile(
     r"التحكم|المرور|السير|الجيش|امن|أمن|مراسل|مندوب|عاجل|خاص|مصادر|\bTMC\b|army|traffic|urgent|breaking|police", re.I)
 CONFIRM_RE = re.compile(
-    r"التحكم المروري|غرفة التحكم|الجيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
+    r"التحكم المروري|غرفة التحكم|(?:ال|لل|بال)جيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
 
 ROAD_CTX_RE = re.compile(
