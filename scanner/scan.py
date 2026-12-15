@@ -1,8 +1,9 @@
 """Scan public sources for protest road closures in Lebanon and update docs/data.json.
 
-Runs every few minutes from GitHub Actions. Reads the public Telegram web previews of
-two local news channels and LBCI's RSS feed, keeps posts that mention roads, and asks
-Claude to turn them into map entries (closed / reopened, confirmed or not).
+Runs every few minutes from GitHub Actions, free. Reads the public Telegram web previews of
+two local news channels and LBCI's RSS feed, and matches closure/reopening words and known
+place names (scanner/gazetteer.json). Road posts it can't place go to state/unmatched.json,
+which an hourly Claude review reads to add new spots and fix mistakes.
 """
 from __future__ import annotations
 
@@ -16,17 +17,16 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
-import anthropic
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data.json"
 GAZ = ROOT / "scanner" / "gazetteer.json"
 SEEN = ROOT / "state" / "seen.json"
+UNMATCHED = ROOT / "state" / "unmatched.json"  # road posts with no known spot, for the hourly Claude review
 
 WINDOW = timedelta(hours=12)
 HEARTBEAT = timedelta(minutes=25)  # rewrite generated_at at most this often when nothing changed
-MODEL = "claude-opus-5-5"
 
 TELEGRAM = {
     "bintjbeilnews": "Bint Jbeil News (Telegram)",
@@ -121,121 +121,99 @@ def fetch_rss(url: str, label: str, seen_ids: list) -> list[dict]:
     return out
 
 
-# ---------- Claude ----------
+# ---------- rule-based reading ----------
 
-SYSTEM = """You maintain a live map of road closures in Lebanon caused by protests.
-You get the current map entries, a gazetteer of known spots with approximate road lines, and new posts from news sources (mostly Arabic).
-
-Only protest-related closures count: roads blocked by protesters, and roads closed by the army or police because of a protest or rally. Ignore traffic jams, snow or weather, accidents, road works, Israeli strikes, and anything that is not a specific road or place.
-
-Return operations:
-- "add": a new closed or reopened road not already on the map.
-- "update": an existing entry (give its id) that is confirmed by a new source, reopened, or closed again. Give the full new values.
-Rules:
-- confirmed=true only if a post credits the traffic room (غرفة التحكم المروري / التحكم المروري / TMC), the army, NNA (الوكالة الوطنية), or the post comes from LBCI. Telegram posts without such credit are confirmed=false.
-- time is the UTC time of the post that established the current status.
-- path: use the gazetteer line if the place is in it (set gazetteer_key to that key). Otherwise estimate a short 2-point line [[lat,lng],[lat,lng]] along the right road from your knowledge of Lebanon, and set gazetteer_key to a short new English name for the spot.
-- name and note are short English; name_ar is the Arabic place name from the post.
-- If nothing in the posts is relevant, return an empty list."""
-
-OP_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "ops": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "action": {"type": "string", "enum": ["add", "update"]},
-                    "id": {"type": "string", "description": "existing entry id for update; empty for add"},
-                    "name": {"type": "string"},
-                    "name_ar": {"type": "string"},
-                    "area": {"type": "string"},
-                    "status": {"type": "string", "enum": ["closed", "reopened"]},
-                    "confirmed": {"type": "boolean"},
-                    "cause": {"type": "string"},
-                    "time": {"type": "string", "description": "UTC ISO 8601"},
-                    "note": {"type": "string"},
-                    "source_urls": {"type": "array", "items": {"type": "string"}},
-                    "gazetteer_key": {"type": "string"},
-                    "path": {
-                        "type": "array",
-                        "items": {"type": "array", "items": {"type": "number"}},
-                    },
-                },
-                "required": ["action", "id", "name", "name_ar", "area", "status", "confirmed",
-                             "cause", "time", "note", "source_urls", "gazetteer_key", "path"],
-                "additionalProperties": False,
-            },
-        }
-    },
-    "required": ["ops"],
-    "additionalProperties": False,
-}
+CLOSE_RE = re.compile(
+    r"قطع|يقطع|يقطعون|مقطوع|مقطوعة|إقفال|اقفال|أقفل|اقفل|يقفل|يقفلون|مقفل|أغلق|اغلق|يغلق|إغلاق|اغلاق|مغلق|"
+    r"\bblock|\bclosed\b|cut off|shut", re.I)
+OPEN_RE = re.compile(
+    r"إعادة فتح|اعادة فتح|أعيد فتح|اعيد فتح|أعاد فتح|اعاد فتح|فتح الطريق|فتح طريق|سالكة|"
+    r"\breopen|\bopened\b", re.I)
+IGNORE_RE = re.compile(
+    r"ثلوج|الثلج|الثلوج|تراكم|عاصفة|حادث|حادثة|اصطدام|انقلاب|أشغال|اشغال|زحمة|ازدحام|غارة|استهداف|"
+    r"snow|storm|accident|collision|road ?works|congestion|traffic jam|air ?strike", re.I)
+CONFIRM_RE = re.compile(
+    r"التحكم المروري|غرفة التحكم|الجيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
 
-def ask_claude(entries: list, gaz: dict, posts: list) -> list[dict]:
-    client = anthropic.Anthropic()
-    prompt = json.dumps({
-        "now_utc": iso(now()),
-        "current_entries": entries,
-        "gazetteer": {k: v for k, v in gaz.items() if not k.startswith("_")},
-        "new_posts": posts,
-    }, ensure_ascii=False)
-    resp = client.beta.messages.create(
-        model=MODEL,
-        max_tokens=16000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-        system=SYSTEM,
-        output_config={"effort": "low", "format": {"type": "json_schema", "schema": OP_SCHEMA}},
-        messages=[{"role": "user", "content": prompt}],
-    )
-    if resp.stop_reason == "refusal":
-        print("Claude declined this batch; skipping", file=sys.stderr)
-        return []
-    text = next((b.text for b in resp.content if b.type == "text"), "")
-    return json.loads(text).get("ops", [])
+def build_aliases(gaz: dict) -> list[tuple[str, str]]:
+    pairs = [(a.lower(), key) for key, v in gaz.items() if not key.startswith("_")
+             for a in v.get("aliases", [])]
+    return sorted(pairs, key=lambda p: -len(p[0]))  # longest first, so "old airport road" beats "airport road"
 
 
-def valid_path(p) -> bool:
-    return (isinstance(p, list) and len(p) >= 2 and all(
-        isinstance(pt, list) and len(pt) == 2 and 32.9 < pt[0] < 34.8 and 35.0 < pt[1] < 36.8 for pt in p))
+def spots_in(line: str, aliases: list) -> list[str]:
+    low, found, taken = line.lower(), [], []
+    for alias, key in aliases:
+        i = low.find(alias)
+        while i != -1:
+            span = (i, i + len(alias))
+            if not any(s < span[1] and span[0] < e for s, e in taken):
+                taken.append(span)
+                if key not in found:
+                    found.append(key)
+            i = low.find(alias, i + 1)
+    return found
 
 
-def apply_ops(entries: list, gaz: dict, ops: list, posts: list) -> bool:
-    by_id = {e["id"]: e for e in entries}
-    src_name = {p["url"]: p["source"] for p in posts}
+def status_of(text: str) -> str | None:
+    o, c = OPEN_RE.search(text), CLOSE_RE.search(text)
+    if o and c:
+        # "فتح" phrases often also contain a closure word ("re-opened after being blocked"); take the reopening
+        return "reopened" if o.start() <= c.start() or "بعد" in text or "after" in text.lower() else None
+    return "reopened" if o else "closed" if c else None
+
+
+def read_post(post: dict, aliases: list) -> tuple[list[dict], bool]:
+    """Return (findings, unmatched) for one post."""
+    text = post["text"]
+    if IGNORE_RE.search(text):
+        return [], False
+    post_status = status_of(text)
+    confirmed = post["source"] == "LBCI" or bool(CONFIRM_RE.search(text))
+    findings = []
+    for line in re.split(r"[\n.،؛;]+", text):
+        status = status_of(line) or post_status
+        if not status:
+            continue
+        for key in spots_in(line, aliases):
+            findings.append({"key": key, "status": status, "confirmed": confirmed})
+    unmatched = not findings and post_status is not None
+    return findings, unmatched
+
+
+def apply_findings(entries: list, gaz: dict, post: dict, findings: list) -> bool:
     changed = False
-    for op in ops:
-        key = op["gazetteer_key"].strip()
-        path = gaz.get(key) if key in gaz else op["path"]
-        if not valid_path(path):
-            print(f"skip op without usable path: {op['name']}", file=sys.stderr)
+    for f in findings:
+        spot = gaz[f["key"]]
+        cur = next((e for e in entries if e.get("spot") == f["key"]), None)
+        src = {"name": post["source"], "url": post["url"]}
+        if cur and cur["t"] > post["time"]:
+            continue  # we already have something newer for this spot
+        if cur and cur["status"] == f["status"]:
+            if f["confirmed"] and not cur["confirmed"]:
+                cur["confirmed"] = True
+                changed = True
+            if src["url"] not in {s["url"] for s in cur["sources"]}:
+                cur["sources"].append(src)
+                changed = True
             continue
-        if key and key not in gaz:
-            gaz[key] = path
-        try:
-            t = iso(parse_iso(op["time"]))
-        except ValueError:
-            continue
-        new_sources = [{"name": src_name.get(u, u), "url": u} for u in op["source_urls"]]
-        fields = {
-            "name": op["name"], "name_ar": op["name_ar"], "area": op["area"],
-            "status": op["status"], "confirmed": op["confirmed"], "cause": op["cause"],
-            "t": t, "note": op["note"], "path": path,
-        }
-        e = by_id.get(op["id"]) if op["action"] == "update" else None
-        if e:
-            known = {s["url"] for s in e.get("sources", [])}
-            e.update(fields)
-            e["sources"] = e.get("sources", []) + [s for s in new_sources if s["url"] not in known]
-        else:
-            slug = re.sub(r"[^a-z0-9]+", "-", (key or op["name"]).lower()).strip("-")[:40]
-            eid = f"{slug}-{t[:16].replace(':', '')}"
-            e = {"id": eid, **fields, "sources": new_sources}
-            entries.append(e)
-            by_id[eid] = e
+        if cur:
+            entries.remove(cur)
+        entries.append({
+            "id": f"{re.sub(r'[^a-z0-9]+', '-', f['key'].lower()).strip('-')}-{post['time'][:16].replace(':', '')}",
+            "spot": f["key"],
+            "name": f["key"],
+            "name_ar": next((a for a in spot.get("aliases", []) if re.search(r"[؀-ۿ]", a)), ""),
+            "area": spot.get("area", ""),
+            "status": f["status"],
+            "confirmed": f["confirmed"],
+            "cause": "Protest",
+            "t": post["time"],
+            "note": post["text"][:280],
+            "sources": [src],
+            "path": spot["path"],
+        })
         changed = True
     return changed
 
@@ -262,14 +240,15 @@ def main() -> int:
     changed = len(entries) != len(data.get("entries", []))
     print(f"{len(posts)} new road-related posts")
 
-    if posts:
-        try:
-            ops = ask_claude(entries, gaz, posts)
-        except anthropic.APIError as exc:
-            print(f"Claude API error: {exc}", file=sys.stderr)
-            return 1  # don't save seen ids, so these posts are retried next run
-        changed |= apply_ops(entries, gaz, ops, posts)
-        save(GAZ, gaz)
+    aliases = build_aliases(gaz)
+    unmatched = load(UNMATCHED, [])
+    for post in sorted(posts, key=lambda p: p["time"]):
+        findings, miss = read_post(post, aliases)
+        changed |= apply_findings(entries, gaz, post, findings)
+        if miss:
+            unmatched.append(post)
+    unmatched = [p for p in unmatched if parse_iso(p["time"]) >= cutoff][-200:]
+    save(UNMATCHED, unmatched)
 
     last = data.get("generated_at")
     stale = not last or now() - parse_iso(last) >= HEARTBEAT

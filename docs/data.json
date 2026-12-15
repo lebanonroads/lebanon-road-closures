@@ -13,10 +13,26 @@
       "t": "2026-12-15T10:32:00Z",
       "note": "Army closed the road; one lane open toward the tunnel. Heavy traffic from Corniche al-Mazraa to Adlieh via Barbir and the Museum.",
       "sources": [
-        {"name": "Bint Jbeil News (Telegram)", "url": "https://t.me/s/bintjbeilnews"},
-        {"name": "Nabatieh Online (Telegram), citing Al Jadeed", "url": "https://t.me/s/nabatiehchannel"}
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/s/bintjbeilnews"
+        },
+        {
+          "name": "Nabatieh Online (Telegram), citing Al Jadeed",
+          "url": "https://t.me/s/nabatiehchannel"
+        }
       ],
-      "path": [[33.8800,35.5120],[33.8770,35.5150]]
+      "path": [
+        [
+          33.88,
+          35.512
+        ],
+        [
+          33.877,
+          35.515
+        ]
+      ],
+      "spot": "Justice Palace / Adlieh / Beit al-Mohami"
     },
     {
       "id": "ouzai-mdawara-20261215",
@@ -29,9 +45,22 @@
       "t": "2026-12-15T09:15:00Z",
       "note": "Reopened, per a traffic control post. It was blocked with burning tyres on 14 Dec.",
       "sources": [
-        {"name": "Nabatieh Online (Telegram), citing traffic control", "url": "https://t.me/s/nabatiehchannel"}
+        {
+          "name": "Nabatieh Online (Telegram), citing traffic control",
+          "url": "https://t.me/s/nabatiehchannel"
+        }
       ],
-      "path": [[33.8480,35.4820],[33.8400,35.4840]]
+      "path": [
+        [
+          33.848,
+          35.482
+        ],
+        [
+          33.84,
+          35.484
+        ]
+      ],
+      "spot": "Ouzai road"
     }
   ]
 }
