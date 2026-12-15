@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:23:30Z",
+  "generated_at": "2026-12-15T17:28:29Z",
   "window_hours": 12,
   "entries": [
     {
@@ -27,6 +27,10 @@
         {
           "name": "LBCI",
           "url": "https://www.lbcgroup.tv/news/latest-news/972745/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209367"
         }
       ],
       "path": [
@@ -42,7 +46,11 @@
           33.8925,
           35.509
         ]
-      ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-209367.jpg",
+        "url": "https://t.me/nabatiehchannel/209367"
+      }
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-15T1702",
