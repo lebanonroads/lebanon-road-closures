@@ -119,6 +119,8 @@ const safeUrl = u => /^https:\/\//.test(u||'') ? u : '#';
 const fmt = x => new Date(x).toLocaleString(t('locale'),{timeZone:'Asia/Beirut',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' '+t('tz');
 const ago = x => {const m=Math.max(0,Math.round((Date.now()-x)/60000)); if(lang==='ar') return 'منذ '+(m<60?m+' '+t('min'):Math.floor(m/60)+' '+t('h')+' '+(m%60)+' '+t('m')); return m<60?m+' '+t('min'):Math.floor(m/60)+t('h')+' '+(m%60)+t('m');};
 const hasAr = s => /[\u0600-\u06FF]/.test(s||'');
+const AREA_AR = {'Beirut':'بيروت','Beirut southern suburbs':'الضاحية الجنوبية','Aley':'عاليه','Metn':'المتن','Bekaa':'البقاع','Baalbek':'بعلبك','West Bekaa':'البقاع الغربي','Tyre':'صور','Nabatieh':'النبطية','Sidon':'صيدا','Tripoli':'طرابلس','Mount Lebanon':'جبل لبنان','Chouf':'الشوف','Hermel':'الهرمل','Baabda':'بعبدا','Keserwan':'كسروان'};
+const ar_ = r => lang==='ar' ? (AREA_AR[r.area]||r.area) : r.area;
 const nm = r => lang==='ar' && r.name_ar ? r.name_ar : r.name;
 const note = r => {
   let n = lang==='ar' ? (r.note_ar || (hasAr(r.note)?r.note:'') || r.note) : (r.note_en || r.note);
@@ -132,7 +134,7 @@ const map = L.map('map',{minZoom:8,maxZoom:18}).setView([33.88,35.65],9);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
 const style = k => ({closed:{color:v('--red'),weight:7,opacity:1},stale:{color:v('--red'),weight:6,opacity:.7,dashArray:'8 7'},reopened:{color:v('--green'),weight:7,opacity:1},traffic:{color:v('--jam'),weight:6,opacity:.9}}[k]);
 const dotColor = k => k==='reopened'?v('--green'):k==='traffic'?v('--jam'):v('--red');
-const popup = r => `<span class="pill ${r.k}">${esc(t(r.k))}</span><h4>${esc(nm(r))}</h4>${r.area?esc(r.area)+'<br>':''}${esc(note(r))}<br><b>${esc(t('reported'))}:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br><b>${esc(t('source'))}:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>${esc(t('approx'))}</i>`;
+const popup = r => `<span class="pill ${r.k}">${esc(t(r.k))}</span><h4>${esc(nm(r))}</h4>${r.area?esc(ar_(r))+'<br>':''}${esc(note(r))}<br><b>${esc(t('reported'))}:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br><b>${esc(t('source'))}:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>${esc(t('approx'))}</i>`;
 
 const on = {closed:true,stale:true,reopened:true,traffic:true};
 const list = document.getElementById('list');
@@ -159,7 +161,7 @@ function draw(){
     g.eachLayer(l=>l.bindPopup(popup(r)));
     layers[r.id]=g;
   });
-  list.innerHTML = shown.map(r=>`<li><button class="item" data-id="${esc(r.id)}"><span class="dot ${r.k}"></span><h3>${esc(nm(r))}</h3><span class="meta">${esc(t(r.k))} · ${r.area?esc(r.area)+' · ':''}${esc(ago(r.time))} · ${esc((r.sources||[]).map(s=>s.name).join(', '))}</span></button></li>`).join('')
+  list.innerHTML = shown.map(r=>`<li><button class="item" data-id="${esc(r.id)}"><span class="dot ${r.k}"></span><h3>${esc(nm(r))}</h3><span class="meta">${esc(t(r.k))} · ${r.area?esc(ar_(r))+' · ':''}${esc(ago(r.time))} · ${esc((r.sources||[]).map(s=>s.name).join(', '))}</span></button></li>`).join('')
     || `<li class="note">${esc(vis.length?t('nomatch'):t('none'))}</li>`;
   const a = document.getElementById('asof');
   const late = gen && now-gen > 45*60e3;
