@@ -89,22 +89,23 @@ ul{list-style:none;margin:0;padding:0}
     </div>
   </aside>
 </main>
+<script src="config.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
 const WINDOW_MS = 12*3600e3, TRAFFIC_MS = 2*3600e3;
 const T = {
   en:{title:'Lebanon road closures',window:'Showing the last 12 hours only.',s_closed:'closed',s_stale:'unconfirmed',s_reopened:'reopened',s_traffic:'heavy traffic',
-    f_closed:'Closed',f_stale:'Unconfirmed',f_reopened:'Reopened',f_traffic:'Heavy traffic',
-    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. Solid red is confirmed by the police traffic room, the army, NNA or LBCI. Dashed red is an early alert from local Telegram channels, not yet confirmed. Dark red is heavy traffic reported in the last 2 hours. Closures older than 12 hours drop off.',
+    f_closed:'Closed',f_stale:'Unconfirmed',f_reopened:'Reopened',f_traffic:'Heavy traffic',f_live:'Live traffic',
+    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. Solid red is confirmed by the police traffic room, the army, NNA or LBCI. Dashed red is an early alert from local Telegram channels, not yet confirmed. Dark red is heavy traffic: live from Google when available, otherwise reported in the last 2 hours. Closures older than 12 hours drop off.',
     note2:'Road lines are placed from the place names in each report and are approximate. Updated automatically every few minutes from public news channels.',
     closed:'Closed',stale:'Closed, unconfirmed',reopened:'Reopened',traffic:'Heavy traffic',
     reported:'Reported',source:'Source',approx:'Line position is approximate.',town:'Placed at the town centre; the exact road is not known.',
     updated:'Updated',delayed:' Updates look delayed.',noload:'Could not load data.',nomatch:'No roads match these filters.',none:'No closures, reopenings or heavy traffic reported right now.',
     min:'min ago',h:'h',m:'m ago',tz:'Beirut',lang:'العربية',locale:'en-GB'},
   ar:{title:'الطرق المقطوعة في لبنان',window:'آخر ١٢ ساعة فقط.',s_closed:'مقطوعة',s_stale:'غير مؤكدة',s_reopened:'أُعيد فتحها',s_traffic:'زحمة سير',
-    f_closed:'مقطوعة',f_stale:'غير مؤكدة',f_reopened:'أُعيد فتحها',f_traffic:'زحمة سير',
-    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الأحمر المتّصل مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الأحمر المتقطّع خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الأحمر الداكن زحمة سير خانقة في آخر ساعتين. تختفي الأخبار الأقدم من ١٢ ساعة.',
+    f_closed:'مقطوعة',f_stale:'غير مؤكدة',f_reopened:'أُعيد فتحها',f_traffic:'زحمة سير',f_live:'حركة السير المباشرة',
+    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الأحمر المتّصل مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الأحمر المتقطّع خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الأحمر الداكن زحمة سير: مباشرة من Google عند توفّرها، وإلا كما وردت في آخر ساعتين. تختفي الأخبار الأقدم من ١٢ ساعة.',
     note2:'مواقع الخطوط تقريبية بحسب أسماء الأماكن في كل خبر. يتمّ التحديث تلقائياً كل بضع دقائق من قنوات إخبارية عامة.',
     closed:'مقطوعة',stale:'مقطوعة، غير مؤكدة',reopened:'أُعيد فتحها',traffic:'زحمة سير',
     reported:'وقت الخبر',source:'المصدر',approx:'موقع الخط تقريبي.',town:'وُضع في وسط البلدة؛ الطريق المحدد غير معروف.',
@@ -130,8 +131,66 @@ const note = r => {
 
 const css = getComputedStyle(document.documentElement);
 const v = p => css.getPropertyValue(p).trim();
-const map = L.map('map',{minZoom:8,maxZoom:18}).setView([33.88,35.65],9);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+// Map engine: Google Maps (with live traffic) when a key is set in config.js, otherwise OpenStreetMap.
+const GKEY = (window.CONFIG && window.CONFIG.googleMapsKey) || '';
+const M = GKEY ? googleEngine() : leafletEngine();
+
+function leafletEngine(){
+  const map = L.map('map',{minZoom:8,maxZoom:18}).setView([33.88,35.65],9);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  new ResizeObserver(()=>map.invalidateSize()).observe(document.getElementById('map'));
+  return {
+    live:false,
+    add(path, st, color, html){
+      const mid=path[Math.floor(path.length/2)];
+      const g=L.layerGroup([L.polyline(path,{...st,lineCap:'round'}),L.circleMarker(mid,{radius:6,color:'#fff',weight:2,fillColor:color,fillOpacity:1})]).addTo(map);
+      g.eachLayer(l=>l.bindPopup(html));
+      return {remove:()=>g.remove(), open:()=>{const bb=L.latLngBounds(path);map.flyToBounds(bb.pad(3),{maxZoom:15,duration:.6});g.getLayers()[0].openPopup(bb.getCenter());}};
+    },
+    traffic(){}
+  };
+}
+
+function googleEngine(){
+  let map, info, tl, queue=[], ready=false;
+  const eng = {
+    live:true,
+    add(path, st, color, html){
+      const o={path, st, color, html, objs:[]};
+      ready ? make(o) : queue.push(o);
+      return {remove:()=>{o.dead=true;o.objs.forEach(x=>x.setMap(null));}, open:()=>ready&&openIt(o)};
+    },
+    traffic(on){ eng.tOn=on; if(tl) tl.setMap(on?map:null); }
+  };
+  eng.tOn = true;
+  function make(o){
+    if(o.dead) return;
+    const pts=o.path.map(([lat,lng])=>({lat,lng}));
+    const dashed=!!o.st.dashArray;
+    const line=new google.maps.Polyline({map,path:pts,strokeColor:o.st.color,strokeOpacity:dashed?0:o.st.opacity,strokeWeight:o.st.weight,zIndex:10,
+      icons:dashed?[{icon:{path:'M 0,-1 0,1',strokeOpacity:1,strokeColor:o.st.color,strokeWeight:o.st.weight,scale:2},offset:'0',repeat:'14px'}]:[]});
+    const mid=pts[Math.floor(pts.length/2)];
+    const dot=new google.maps.Marker({map,position:mid,zIndex:11,icon:{path:google.maps.SymbolPath.CIRCLE,scale:6,fillColor:o.color,fillOpacity:1,strokeColor:'#fff',strokeWeight:2}});
+    [line,dot].forEach(x=>x.addListener('click',()=>openIt(o)));
+    o.objs=[line,dot]; o.mid=mid; o.pts=pts;
+  }
+  function openIt(o){
+    const b=new google.maps.LatLngBounds(); o.pts.forEach(p=>b.extend(p));
+    map.fitBounds(b,80); if(map.getZoom()>15) map.setZoom(15);
+    info.setContent('<div class="leaflet-popup-content" style="margin:0">'+o.html+'</div>'); info.setPosition(o.mid); info.open({map});
+  }
+  window.__gmReady = () => {
+    map = new google.maps.Map(document.getElementById('map'),{center:{lat:33.88,lng:35.65},zoom:9,mapTypeControl:false,streetViewControl:false,fullscreenControl:true,clickableIcons:false});
+    info = new google.maps.InfoWindow();
+    tl = new google.maps.TrafficLayer(); if(eng.tOn) tl.setMap(map);
+    ready=true; queue.forEach(make); queue=[];
+  };
+  const sc=document.createElement('script');
+  sc.src='https://maps.googleapis.com/maps/api/js?key='+encodeURIComponent(GKEY)+'&callback=__gmReady&loading=async&language='+lang+'&region=LB';
+  sc.async=true; document.head.appendChild(sc);
+  return eng;
+}
+
 const style = k => ({closed:{color:v('--red'),weight:7,opacity:1},stale:{color:v('--red'),weight:6,opacity:.7,dashArray:'8 7'},reopened:{color:v('--green'),weight:7,opacity:1},traffic:{color:v('--jam'),weight:6,opacity:.9}}[k]);
 const dotColor = k => k==='reopened'?v('--green'):k==='traffic'?v('--jam'):v('--red');
 const popup = r => `<span class="pill ${r.k}">${esc(t(r.k))}</span><h4>${esc(nm(r))}</h4>${r.area?esc(ar_(r))+'<br>':''}${esc(note(r))}<br><b>${esc(t('reported'))}:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br><b>${esc(t('source'))}:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>${esc(t('approx'))}</i>`;
@@ -141,25 +200,25 @@ const list = document.getElementById('list');
 let roads = [], layers = {}, gen = 0;
 
 function applyLang(){
+  if(M.live){ document.querySelector('.stat.j').style.display='none'; }
   document.documentElement.lang = lang;
   document.documentElement.dir = lang==='ar' ? 'rtl' : 'ltr';
   document.title = t('title');
-  document.querySelectorAll('[data-t]').forEach(el=>{ el.innerHTML = t(el.dataset.t); });
+  document.querySelectorAll('[data-t]').forEach(el=>{ el.innerHTML = t(M.live && el.dataset.t==='f_traffic' ? 'f_live' : el.dataset.t); });
   const b = document.getElementById('lang'); b.textContent = t('lang'); b.lang = lang==='ar'?'en':'ar';
 }
 
 function draw(){
   Object.values(layers).forEach(g=>g.remove()); layers = {};
+  M.traffic(on.traffic);
   const now = Date.now();
-  const vis = roads.filter(r=>r.time >= now-(r.k==='traffic'?TRAFFIC_MS:WINDOW_MS));
+  // with Google's live traffic on the map, reported-traffic entries are not needed
+  const vis = roads.filter(r=>(M.live ? r.k!=='traffic' : true) && r.time >= now-(r.k==='traffic'?TRAFFIC_MS:WINDOW_MS));
   [['closed','nC'],['stale','nS'],['reopened','nR'],['traffic','nT']].forEach(([k,id])=>document.getElementById(id).textContent=vis.filter(r=>r.k===k).length);
   const shown = vis.filter(r=>on[r.k]);
   shown.forEach(r=>{
     if(!Array.isArray(r.path)||r.path.length<1) return;
-    const mid=r.path[Math.floor(r.path.length/2)];
-    const g=L.layerGroup([L.polyline(r.path,{...style(r.k),lineCap:'round'}),L.circleMarker(mid,{radius:6,color:'#fff',weight:2,fillColor:dotColor(r.k),fillOpacity:1})]).addTo(map);
-    g.eachLayer(l=>l.bindPopup(popup(r)));
-    layers[r.id]=g;
+    layers[r.id]=M.add(r.path, style(r.k), dotColor(r.k), popup(r));
   });
   list.innerHTML = shown.map(r=>`<li><button class="item" data-id="${esc(r.id)}"><span class="dot ${r.k}"></span><h3>${esc(nm(r))}</h3><span class="meta">${esc(t(r.k))} · ${r.area?esc(ar_(r))+' · ':''}${esc(ago(r.time))} · ${esc((r.sources||[]).map(s=>s.name).join(', '))}</span></button></li>`).join('')
     || `<li class="note">${esc(vis.length?t('nomatch'):t('none'))}</li>`;
@@ -182,9 +241,7 @@ async function load(){
 list.addEventListener('click',e=>{
   const b=e.target.closest('.item');if(!b)return;
   const r=roads.find(x=>x.id===b.dataset.id);if(!r||!layers[r.id])return;
-  const bb=L.latLngBounds(r.path);
-  map.flyToBounds(bb.pad(3),{maxZoom:15,duration:.6});
-  layers[r.id].getLayers()[0].openPopup(bb.getCenter());
+  layers[r.id].open();
 });
 ['closed','stale','reopened','traffic'].forEach(k=>{
   const b=document.getElementById('f-'+k);
@@ -194,13 +251,13 @@ document.getElementById('lang').addEventListener('click',()=>{
   lang = lang==='ar'?'en':'ar';
   try{ localStorage.setItem('lang',lang); }catch(e){}
   history.replaceState(null,'','#'+lang);
+  if(M.live){ location.reload(); return; }  // Google map labels switch language on reload
   applyLang(); draw();
 });
 window.addEventListener('hashchange',()=>{ if(location.hash==='#ar'||location.hash==='#en'){ lang=location.hash.slice(1); applyLang(); draw(); } });
 applyLang();
 load();
 setInterval(load,120000);
-const ro=new ResizeObserver(()=>map.invalidateSize());ro.observe(document.getElementById('map'));
 }
 </script>
 </body>
