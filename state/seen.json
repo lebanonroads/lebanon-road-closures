@@ -1,7 +1,7 @@
 {
   "telegram": {
     "bintjbeilnews": 203664,
-    "nabatiehchannel": 209413
+    "nabatiehchannel": 209414
   },
   "rss": [
     "https://www.lbcgroup.tv/news/world-news/972658/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
@@ -123,7 +123,9 @@
     "https://www.lbcgroup.tv/news/latest-news/972774/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/latest-news/972773/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/latest-news/972776/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-    "https://www.lbcgroup.tv/news/latest-news/972775/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
+    "https://www.lbcgroup.tv/news/latest-news/972775/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+    "https://www.lbcgroup.tv/news/latest-news/972778/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+    "https://www.lbcgroup.tv/news/latest-news/972777/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
   ],
   "errors": {}
 }
