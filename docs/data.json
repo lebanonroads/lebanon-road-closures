@@ -1,141 +1,141 @@
 {
- "generated_at": "2026-12-15T18:58:40Z",
- "window_hours": 12,
- "entries": [
-  {
-   "id": "bechara-el-khoury-2026-12-15T1838",
-   "spot": "Bechara el-Khoury",
-   "name": "Bechara el-Khoury",
-   "name_ar": "بشارة الخوري",
-   "area": "Beirut",
-   "status": "closed",
-   "confirmed": false,
-   "cause": "Protest",
-   "precision": "spot",
-   "t": "2026-12-15T18:38:33Z",
-   "note": "Bechara el-Khoury road blocked by protesters.",
-   "note_ar": "قطع طريق بشارة الخوري.",
-   "sources": [
+  "generated_at": "2026-12-15T19:23:41Z",
+  "window_hours": 12,
+  "entries": [
     {
-     "name": "Bint Jbeil News (Telegram)",
-     "url": "https://t.me/bintjbeilnews/203648"
+      "id": "bechara-el-khoury-2026-12-15T1838",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-15T18:38:33Z",
+      "note": "Bechara el-Khoury road blocked by protesters.",
+      "note_ar": "قطع طريق بشارة الخوري.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203648"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209381"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209383"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ],
+      "last": "2026-12-15T18:56:42Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-209383.jpg",
+        "url": "https://t.me/nabatiehchannel/209383"
+      }
     },
     {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209381"
+      "id": "ring-bridge-fouad-chehab-2026-12-15T1715",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-15T17:15:10Z",
+      "note": "Ring Bridge road blocked by protesters.",
+      "note_ar": "قطع طريق جسر الرينغ",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203641"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209366"
+        },
+        {
+          "name": "LBCI",
+          "url": "https://www.lbcgroup.tv/news/latest-news/972745/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209367"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-209367.jpg",
+        "url": "https://t.me/nabatiehchannel/209367"
+      }
     },
     {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209383"
+      "id": "salim-salam-road-and-tunnel-2026-12-15T1702",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "طريق ونفق سليم سلام",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-15T17:02:07Z",
+      "note": "Salim Salam road blocked near Kabalan carpets.",
+      "note_ar": "قطع طريق سليم سلام قرب قبلان للسجاد.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209361"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203635"
+        },
+        {
+          "name": "LBCI",
+          "url": "https://www.lbcgroup.tv/news/latest-news/972745/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
     }
-   ],
-   "path": [
-    [
-     33.889,
-     35.506
-    ],
-    [
-     33.88,
-     35.509
-    ]
-   ],
-   "last": "2026-12-15T18:56:42Z",
-   "photo": {
-    "src": "photos/nabatiehchannel-209383.jpg",
-    "url": "https://t.me/nabatiehchannel/209383"
-   }
-  },
-  {
-   "id": "ring-bridge-fouad-chehab-2026-12-15T1715",
-   "spot": "Ring Bridge (Fouad Chehab)",
-   "name": "Ring Bridge (Fouad Chehab)",
-   "name_ar": "جسر الرينغ",
-   "area": "Beirut",
-   "status": "closed",
-   "confirmed": true,
-   "cause": "Protest",
-   "precision": "spot",
-   "t": "2026-12-15T17:15:10Z",
-   "note": "Ring Bridge road blocked by protesters.",
-   "note_ar": "قطع طريق جسر الرينغ",
-   "sources": [
-    {
-     "name": "Bint Jbeil News (Telegram)",
-     "url": "https://t.me/bintjbeilnews/203641"
-    },
-    {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209366"
-    },
-    {
-     "name": "LBCI",
-     "url": "https://www.lbcgroup.tv/news/latest-news/972745/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
-    },
-    {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209367"
-    }
-   ],
-   "path": [
-    [
-     33.8955,
-     35.4975
-    ],
-    [
-     33.8945,
-     35.504
-    ],
-    [
-     33.8925,
-     35.509
-    ]
-   ],
-   "photo": {
-    "src": "photos/nabatiehchannel-209367.jpg",
-    "url": "https://t.me/nabatiehchannel/209367"
-   }
-  },
-  {
-   "id": "salim-salam-road-and-tunnel-2026-12-15T1702",
-   "spot": "Salim Salam road and tunnel",
-   "name": "Salim Salam road and tunnel",
-   "name_ar": "طريق ونفق سليم سلام",
-   "area": "Beirut",
-   "status": "closed",
-   "confirmed": true,
-   "cause": "Protest",
-   "precision": "spot",
-   "t": "2026-12-15T17:02:07Z",
-   "note": "Salim Salam road blocked near Kabalan carpets.",
-   "note_ar": "قطع طريق سليم سلام قرب قبلان للسجاد.",
-   "sources": [
-    {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209361"
-    },
-    {
-     "name": "Bint Jbeil News (Telegram)",
-     "url": "https://t.me/bintjbeilnews/203635"
-    },
-    {
-     "name": "LBCI",
-     "url": "https://www.lbcgroup.tv/news/latest-news/972745/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
-    }
-   ],
-   "path": [
-    [
-     33.893,
-     35.493
-    ],
-    [
-     33.884,
-     35.4905
-    ],
-    [
-     33.877,
-     35.488
-    ]
-   ]
-  }
- ]
+  ]
 }
