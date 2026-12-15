@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -179,8 +180,91 @@ REOPEN_WINDOW = timedelta(hours=1)  # a reopened road shows green for an hour, t
 
 
 def fresh(e: dict) -> bool:
+    if e.get("status") == "likely_open":  # shown for an hour after the switch, like a reopening
+        return now() - parse_iso(e.get("since") or e["t"]) < REOPEN_WINDOW
     age = now() - parse_iso(e["t"])
     return age < {"traffic": TRAFFIC_WINDOW, "reopened": REOPEN_WINDOW}.get(e.get("status"), WINDOW)
+
+
+# A closure with no new report for 3 hours is checked against live traffic (Google Routes API, if a
+# key is set): heavy traffic keeps it on the map as a problem area and it is checked again every hour;
+# otherwise it becomes "open, unconfirmed" (status likely_open).
+STALE_AFTER = timedelta(hours=3)
+CHECK_EVERY = timedelta(hours=1)
+ROUTES_KEY = os.environ.get("GOOGLE_ROUTES_KEY", "")
+ROUTES_DAILY_CAP = 150  # x 30 days stays under the 5,000 free traffic-aware routes a month
+HEAVY_RATIO = 1.5       # trip takes 50%+ longer than with no traffic...
+HEAVY_EXTRA_S = 90      # ...and at least 90 s longer
+
+
+def last_report(e: dict) -> datetime:
+    return parse_iso(e.get("last") or e["t"])
+
+
+def probe_route(path: list, flip: bool) -> tuple[list, list]:
+    """A ~2.5 km drive straight through the spot, along the road's direction."""
+    (la0, lo0), (la1, lo1) = path[0], path[-1]
+    clat, clng = (la0 + la1) / 2, (lo0 + lo1) / 2
+    kx = 111.32 * math.cos(math.radians(clat))  # km per degree of longitude here
+    dx, dy = (lo1 - lo0) * kx, (la1 - la0) * 111.32
+    n = math.hypot(dx, dy) or 1.0
+    ux, uy = (dx / n, dy / n) if math.hypot(dx, dy) > 0.05 else (1.0, 0.0)
+    a = [clat - 1.25 * uy / 111.32, clng - 1.25 * ux / kx]
+    b = [clat + 1.25 * uy / 111.32, clng + 1.25 * ux / kx]
+    return (b, a) if flip else (a, b)
+
+
+def traffic_heavy(e: dict, seen: dict) -> bool | None:
+    """True/False from Google's live traffic, or None when no key or today's allowance is used up."""
+    if not ROUTES_KEY or not e.get("path"):
+        return None
+    budget = seen.setdefault("routes", {})
+    today = now().date().isoformat()
+    if budget.get("day") != today:
+        budget.clear()
+        budget.update(day=today, n=0)
+    if budget["n"] >= ROUTES_DAILY_CAP:
+        return None
+    flip = bool(e.get("checks", 0) % 2)  # alternate directions between checks
+    a, b = probe_route(e["path"], flip)
+    budget["n"] += 1
+    ll = lambda p: {"location": {"latLng": {"latitude": p[0], "longitude": p[1]}}}
+    r = requests.post(
+        "https://routes.googleapis.com/directions/v2:computeRoutes",
+        headers={"X-Goog-Api-Key": ROUTES_KEY, "X-Goog-FieldMask": "routes.duration,routes.staticDuration"},
+        json={"origin": ll(a), "destination": ll(b), "travelMode": "DRIVE", "routingPreference": "TRAFFIC_AWARE"},
+        timeout=30)
+    r.raise_for_status()
+    route = (r.json().get("routes") or [{}])[0]
+    dur, base = (float(str(route.get(k, "0s")).rstrip("s")) for k in ("duration", "staticDuration"))
+    if not base:
+        return None
+    return dur >= HEAVY_RATIO * base and dur - base >= HEAVY_EXTRA_S
+
+
+def check_quiet_closures(entries: list, seen: dict, errors: dict) -> bool:
+    changed = False
+    for e in entries:
+        if e.get("status") != "closed" or now() - last_report(e) < STALE_AFTER:
+            continue
+        if e.get("checked") and now() - parse_iso(e["checked"]) < CHECK_EVERY:
+            continue
+        try:
+            heavy = traffic_heavy(e, seen)
+        except (requests.RequestException, ValueError, KeyError) as exc:
+            print(f"routes {e['spot']}: {exc}", file=sys.stderr)
+            errors["Google Routes"] = str(exc)[:200]
+            heavy = None
+        e["checked"] = iso(now())
+        e["checks"] = e.get("checks", 0) + 1
+        if heavy:
+            e["traffic_check"] = "heavy"  # still a problem area; look again in an hour
+        else:
+            e["status"] = "likely_open"
+            e["since"] = iso(now())
+            e["traffic_check"] = "clear" if heavy is False else "none"
+        changed = True
+    return changed
 # "President Aoun: ... closing roads on our people ..." is a statement, not a closure report.
 # Posts that open with "<speaker>:" are skipped unless the speaker is a traffic/security/news desk.
 SPEAKER_RE = re.compile(r"^\W*([^\n:]{2,40}):")
@@ -438,6 +522,11 @@ def apply_findings(entries: list, post: dict, findings: list) -> bool:
             if src["url"] not in {s["url"] for s in cur["sources"]}:
                 cur["sources"].append(src)
                 changed = True
+            if post["time"] > cur.get("last", cur["t"]):
+                cur["last"] = post["time"]  # still being reported: restart the 3-hour quiet clock
+                for k in ("checked", "checks", "traffic_check"):
+                    cur.pop(k, None)
+                changed = True
             if photo and not cur.get("photo"):
                 cur["photo"] = {"src": photo, "url": post["url"]}
                 changed = True
@@ -507,6 +596,7 @@ def main() -> int:
         changed |= apply_findings(entries, post, findings)
         if miss:
             unmatched.append(post)
+    changed |= check_quiet_closures(entries, seen, errors)
     kept = [e for e in entries if fresh(e)]  # e.g. a reopening reported more than an hour late
     changed |= len(kept) != len(entries)
     entries = kept

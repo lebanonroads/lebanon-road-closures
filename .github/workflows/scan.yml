@@ -32,6 +32,9 @@ jobs:
           cache-dependency-path: scanner/requirements.txt
       - run: pip install -r scanner/requirements.txt
       - name: Scan every 5 minutes
+        env:
+          # optional: a Google key allowed to use only the Routes API, for the live-traffic check on quiet closures
+          GOOGLE_ROUTES_KEY: ${{ secrets.GOOGLE_ROUTES_KEY }}
         run: |
           git config user.name "road-closures-bot"
           git config user.email "road-closures-bot@users.noreply.github.com"

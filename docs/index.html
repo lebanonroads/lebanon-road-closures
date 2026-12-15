@@ -29,7 +29,7 @@ aside{border-inline-start:1px solid var(--line);overflow-y:auto;display:flex;fle
 .filters button[aria-pressed=true]{border-color:var(--ink)}
 .filters button:focus-visible,.item:focus-visible{outline:3px solid #0a5cff;outline-offset:2px}
 .dot{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
-.dot.closed{background:var(--red)}.dot.reopened{background:var(--green)}.dot.stale{background:transparent;border:2px dashed var(--red)}
+.dot.closed{background:var(--red)}.dot.reopened{background:var(--green)}.dot.stale{background:transparent;border:2px dashed var(--red)}.dot.maybe{background:transparent;border:2px dashed var(--green)}
 ul{list-style:none;margin:0;padding:0}
 .item{display:grid;grid-template-columns:14px minmax(0,1fr);gap:4px 10px;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer;text-align:start;width:100%;background:none;border-inline:0;border-top:0;color:inherit;font:inherit}
 .item:hover{background:var(--card)}
@@ -43,14 +43,15 @@ ul{list-style:none;margin:0;padding:0}
 .leaflet-popup-content{font-size:14px;line-height:1.45;margin:12px 14px}
 .leaflet-popup-content h4{margin:0 0 4px;font-size:16px}
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;color:#fff;margin-bottom:6px}
-.pill.closed,.pill.stale{background:var(--red)}.pill.reopened{background:var(--green)}
+.pill.closed,.pill.stale{background:var(--red)}.pill.reopened{background:var(--green)}.pill.maybe{background:none;color:var(--green);border:1.5px dashed var(--green)}
 .city{font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap;background:none;border:0;box-shadow:none}
 .city::before{display:none}
 .est{font-style:italic}
 /* phones: one view at a time, switched by the Map / List buttons */
 .views{display:none}
 @media(max-width:820px){
-  .stats{margin-inline-start:0}
+  .stats{margin-inline-start:0;flex-wrap:wrap;gap:8px 14px}
+  .stat{flex:none}.stat b{font-size:26px}.stat span{display:block;font-size:12px;line-height:1.25;max-width:76px}
   .views{display:flex;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line)}
   .views button{flex:1;font:600 15px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:44px;border-radius:22px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
   .views button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -86,6 +87,7 @@ ul{list-style:none;margin:0;padding:0}
     <div class="stat r"><b id="nC">0</b><span data-t="s_closed">closed</span></div>
     <div class="stat r"><b id="nS">0</b><span data-t="s_stale">unconfirmed</span></div>
     <div class="stat g"><b id="nR">0</b><span data-t="s_reopened">reopened</span></div>
+    <div class="stat g"><b id="nO">0</b><span data-t="s_maybe">open, unconfirmed</span></div>
     <div class="stat j"><b id="nT">0</b><span data-t="s_traffic">heavy traffic</span></div>
   </div>
 </header>
@@ -100,6 +102,7 @@ ul{list-style:none;margin:0;padding:0}
       <button id="f-closed" aria-pressed="true"><span class="dot closed"></span><span data-t="f_closed">Closed</span></button>
       <button id="f-stale" aria-pressed="true"><span class="dot stale"></span><span data-t="f_stale">Unconfirmed</span></button>
       <button id="f-reopened" aria-pressed="true"><span class="dot reopened"></span><span data-t="f_reopened">Reopened</span></button>
+      <button id="f-maybe" aria-pressed="true"><span class="dot maybe"></span><span data-t="f_maybe">Open, unconfirmed</span></button>
       <button id="f-traffic" aria-pressed="true"><span class="dot traffic"></span><span data-t="f_traffic">Heavy traffic</span></button>
     </div>
     <ul id="list"></ul>
@@ -115,19 +118,19 @@ ul{list-style:none;margin:0;padding:0}
 {
 const WINDOW_MS = 12*3600e3, TRAFFIC_MS = 2*3600e3;
 const T = {
-  en:{title:'Lebanon road closures',window:'Showing the last 12 hours only.',s_closed:'closed',s_stale:'unconfirmed',s_reopened:'reopened',s_traffic:'heavy traffic',
-    f_closed:'Closed',f_stale:'Unconfirmed',f_reopened:'Reopened',f_traffic:'Heavy traffic',f_live:'Live traffic',
-    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. A red pin is a closure confirmed by the police traffic room, the army, NNA or LBCI. A faded red pin is an early alert from local Telegram channels, not yet confirmed. A green pin is a road reopened in the last hour; it goes red again if it closes again. Road colours under the pins are Google\'s live traffic. Closures older than 12 hours drop off.',
+  en:{title:'Lebanon road closures',window:'Showing the last 12 hours only.',s_closed:'closed',s_stale:'unconfirmed',s_reopened:'reopened',s_maybe:'open, unconfirmed',s_traffic:'heavy traffic',
+    f_closed:'Closed',f_stale:'Unconfirmed',f_reopened:'Reopened',f_maybe:'Open, unconfirmed',f_traffic:'Heavy traffic',f_live:'Live traffic',
+    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. A red pin is a closure confirmed by the police traffic room, the army, NNA or LBCI. A faded red pin is an early alert from local Telegram channels, not yet confirmed. A green pin is a road reopened in the last hour; it goes red again if it closes again. A dashed green pin means no news for 3 hours and no heavy traffic there, so the road is probably open. Road colours under the pins are Google\'s live traffic. Closures older than 12 hours drop off.',
     note2:'Pins are placed from the place names in each report and are approximate. Updated automatically every few minutes from public news channels.',
-    closed:'Closed',stale:'Closed, unconfirmed',reopened:'Reopened',traffic:'Heavy traffic',
+    closed:'Closed',stale:'Closed, unconfirmed',reopened:'Reopened',maybe:'Open, unconfirmed',last:'Latest report',q_heavy:'No news for 3+ hours, but traffic here is still heavy (checked {t}).',q_clear:'No news for 3+ hours and traffic here has cleared (checked {t}).',q_none:'No news about this road for 3+ hours.',traffic:'Heavy traffic',
     reported:'Reported',source:'Source',approx:'Position is approximate.',photo:'Photo from the post · tap to open',town:'Placed at the town centre; the exact road is not known.',
     updated:'Updated',delayed:' Updates look delayed.',noload:'Could not load data.',nomatch:'No roads match these filters.',none:'No closures, reopenings or heavy traffic reported right now.',
     min:'min ago',h:'h',m:'m ago',tz:'Beirut',lang:'العربية',locale:'en-GB',v_map:'Map',v_list:'List'},
-  ar:{title:'الطرق المقطوعة في لبنان',window:'آخر ١٢ ساعة فقط.',s_closed:'مقطوعة',s_stale:'غير مؤكدة',s_reopened:'أُعيد فتحها',s_traffic:'زحمة سير',
-    f_closed:'مقطوعة',f_stale:'غير مؤكدة',f_reopened:'أُعيد فتحها',f_traffic:'زحمة سير',f_live:'حركة السير المباشرة',
-    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الدبوس الأحمر قطع مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الدبوس الأحمر الباهت خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الدبوس الأخضر طريق أُعيد فتحها خلال الساعة الأخيرة، ويعود أحمر إذا قُطعت مجدداً. ألوان الطرق تحت الدبابيس هي حركة السير المباشرة من Google. تختفي الأخبار الأقدم من ١٢ ساعة.',
+  ar:{title:'الطرق المقطوعة في لبنان',window:'آخر ١٢ ساعة فقط.',s_closed:'مقطوعة',s_stale:'غير مؤكدة',s_reopened:'أُعيد فتحها',s_maybe:'مفتوحة، غير مؤكد',s_traffic:'زحمة سير',
+    f_closed:'مقطوعة',f_stale:'غير مؤكدة',f_reopened:'أُعيد فتحها',f_maybe:'مفتوحة، غير مؤكد',f_traffic:'زحمة سير',f_live:'حركة السير المباشرة',
+    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الدبوس الأحمر قطع مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الدبوس الأحمر الباهت خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الدبوس الأخضر طريق أُعيد فتحها خلال الساعة الأخيرة، ويعود أحمر إذا قُطعت مجدداً. الدبوس الأخضر المتقطّع يعني لا أخبار منذ ٣ ساعات ولا زحمة هناك، فالطريق مفتوحة على الأرجح. ألوان الطرق تحت الدبابيس هي حركة السير المباشرة من Google. تختفي الأخبار الأقدم من ١٢ ساعة.',
     note2:'مواقع الدبابيس تقريبية بحسب أسماء الأماكن في كل خبر. يتمّ التحديث تلقائياً كل بضع دقائق من قنوات إخبارية عامة.',
-    closed:'مقطوعة',stale:'مقطوعة، غير مؤكدة',reopened:'أُعيد فتحها',traffic:'زحمة سير',
+    closed:'مقطوعة',stale:'مقطوعة، غير مؤكدة',reopened:'أُعيد فتحها',maybe:'مفتوحة، غير مؤكد',last:'آخر خبر',q_heavy:'لا أخبار منذ أكثر من ٣ ساعات، لكن السير ما زال كثيفاً هنا (تحقّق {t}).',q_clear:'لا أخبار منذ أكثر من ٣ ساعات والسير هنا عاد طبيعياً (تحقّق {t}).',q_none:'لا أخبار عن هذه الطريق منذ أكثر من ٣ ساعات.',traffic:'زحمة سير',
     reported:'وقت الخبر',source:'المصدر',approx:'الموقع تقريبي.',photo:'صورة من الخبر · اضغط لفتحها',town:'وُضع في وسط البلدة؛ الطريق المحدد غير معروف.',
     updated:'آخر تحديث',delayed:' يبدو أن التحديث متأخر.',noload:'تعذّر تحميل البيانات.',nomatch:'لا طرق تطابق هذه الفلاتر.',none:'لا قطع طرق أو زحمة سير مُبلَّغ عنها حالياً.',
     min:'دقيقة',h:'س',m:'د',tz:'بيروت',lang:'English',locale:'ar-LB',v_map:'الخريطة',v_list:'اللائحة'}
@@ -166,8 +169,8 @@ function leafletEngine(){
     live:false,
     add(path, st, color, html, line, k){
       const mid=path[Math.floor(path.length/2)];
-      const icon=L.icon({iconUrl:pinSvg(color,k!=='reopened'),iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});
-      const parts=[L.marker(mid,{icon,opacity:k==='stale'?.75:1})];
+      const icon=L.icon({iconUrl:pinSvg(color,k!=='reopened'&&k!=='maybe'),iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});
+      const parts=[L.marker(mid,{icon,opacity:k==='stale'||k==='maybe'?.75:1})];
       if(line) parts.unshift(L.polyline(path,{...st,lineCap:'round'}));
       const g=L.layerGroup(parts).addTo(map);
       g.eachLayer(l=>l.bindPopup(html));
@@ -194,7 +197,7 @@ function googleEngine(){
     const pts=o.path.map(([lat,lng])=>({lat,lng}));
     const dashed=!!o.st.dashArray;
     const mid=pts[Math.floor(pts.length/2)];
-    const dot=new google.maps.Marker({map,position:mid,zIndex:11,opacity:o.k==='stale'?.75:1,icon:{url:pinSvg(o.color,o.k!=='reopened'),scaledSize:new google.maps.Size(28,28),anchor:new google.maps.Point(14,14)}});
+    const dot=new google.maps.Marker({map,position:mid,zIndex:11,opacity:o.k==='stale'||o.k==='maybe'?.75:1,icon:{url:pinSvg(o.color,o.k!=='reopened'&&o.k!=='maybe'),scaledSize:new google.maps.Size(28,28),anchor:new google.maps.Point(14,14)}});
     o.objs=[dot]; o.mid=mid; o.pts=pts;
     dot.addListener('click',()=>openIt(o));
     if(!o.line) return;
@@ -220,12 +223,13 @@ function googleEngine(){
   return eng;
 }
 
-const style = k => ({closed:{color:v('--red'),weight:7,opacity:1},stale:{color:v('--red'),weight:6,opacity:.7,dashArray:'8 7'},reopened:{color:v('--green'),weight:7,opacity:1},traffic:{color:v('--jam'),weight:6,opacity:.9}}[k]);
-const dotColor = k => k==='reopened'?v('--green'):k==='traffic'?v('--jam'):v('--red');
+const style = k => ({closed:{color:v('--red'),weight:7,opacity:1},stale:{color:v('--red'),weight:6,opacity:.7,dashArray:'8 7'},maybe:{color:v('--green'),weight:6,opacity:.7,dashArray:'8 7'},reopened:{color:v('--green'),weight:7,opacity:1},traffic:{color:v('--jam'),weight:6,opacity:.9}}[k]);
+const dotColor = k => k==='reopened'||k==='maybe'?v('--green'):k==='traffic'?v('--jam'):v('--red');
 const photo = r => r.photo && /^photos\/[\w.-]+$/.test(r.photo.src||'') ? `<a class="pph" href="${esc(safeUrl(r.photo.url))}" target="_blank" rel="noopener"><img src="${esc(r.photo.src)}" alt="" loading="lazy"><small>${esc(t('photo'))}</small></a>` : '';
-const popup = r => `<span class="pill ${r.k}">${esc(t(r.k))}</span><h4>${esc(nm(r))}</h4>${r.area?esc(ar_(r))+'<br>':''}${photo(r)}${esc(note(r))}<br><b>${esc(t('reported'))}:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br><b>${esc(t('source'))}:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>${esc(t('approx'))}</i>`;
+const quiet = r => { const q={heavy:'q_heavy',clear:'q_clear',none:'q_none'}[r.traffic_check]; return q ? `<b>${esc(t(q).replace('{t}', r.checked?fmt(Date.parse(r.checked)):''))}</b><br>` : ''; };
+const popup = r => `<span class="pill ${r.k}">${esc(t(r.k))}</span><h4>${esc(nm(r))}</h4>${r.area?esc(ar_(r))+'<br>':''}${photo(r)}${esc(note(r))}<br><b>${esc(t('reported'))}:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br>${r.last&&r.last!==r.t?`<b>${esc(t('last'))}:</b> ${esc(fmt(Date.parse(r.last)))} (${esc(ago(Date.parse(r.last)))})<br>`:''}${quiet(r)}<b>${esc(t('source'))}:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>${esc(t('approx'))}</i>`;
 
-const on = {closed:true,stale:true,reopened:true,traffic:true};
+const on = {closed:true,stale:true,reopened:true,maybe:true,traffic:true};
 const list = document.getElementById('list');
 let roads = [], layers = {}, gen = 0;
 
@@ -244,7 +248,7 @@ function draw(){
   const now = Date.now();
   // with Google's live traffic on the map, reported-traffic entries are not needed
   const vis = roads.filter(r=>(M.live ? r.k!=='traffic' : true) && r.time >= now-(r.k==='traffic'?TRAFFIC_MS:WINDOW_MS));
-  [['closed','nC'],['stale','nS'],['reopened','nR'],['traffic','nT']].forEach(([k,id])=>document.getElementById(id).textContent=vis.filter(r=>r.k===k).length);
+  [['closed','nC'],['stale','nS'],['reopened','nR'],['maybe','nO'],['traffic','nT']].forEach(([k,id])=>document.getElementById(id).textContent=vis.filter(r=>r.k===k).length);
   const shown = vis.filter(r=>on[r.k]);
   document.getElementById('nL').textContent = shown.length;
   shown.forEach(r=>{
@@ -264,7 +268,7 @@ async function load(){
     const res = await fetch('data.json?'+Date.now(),{cache:'no-store'});
     const d = await res.json();
     gen = Date.parse(d.generated_at)||0;
-    roads = (d.entries||[]).map(r=>({...r,time:Date.parse(r.t),k:r.status==='reopened'?'reopened':r.status==='traffic'?'traffic':(r.confirmed?'closed':'stale')})).filter(r=>r.time && (r.k!=='reopened' || Date.now()-r.time < 36e5)).sort((a,b)=>b.time-a.time);
+    roads = (d.entries||[]).map(r=>({...r,time:Date.parse(r.t),k:r.status==='reopened'?'reopened':r.status==='likely_open'?'maybe':r.status==='traffic'?'traffic':(r.confirmed?'closed':'stale')})).filter(r=>r.time && (r.k!=='reopened' || Date.now()-r.time < 36e5) && (r.k!=='maybe' || Date.now()-Date.parse(r.since||r.t) < 36e5)).sort((a,b)=>b.time-a.time);
   }catch(e){}
   draw();
 }
@@ -285,7 +289,7 @@ list.addEventListener('click',e=>{
     setTimeout(()=>layers[r.id].open(), 150);  // let the map take its size first
   } else layers[r.id].open();
 });
-['closed','stale','reopened','traffic'].forEach(k=>{
+['closed','stale','reopened','maybe','traffic'].forEach(k=>{
   const b=document.getElementById('f-'+k);
   b.addEventListener('click',()=>{on[k]=!on[k];b.setAttribute('aria-pressed',on[k]);draw()});
 });

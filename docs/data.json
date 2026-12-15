@@ -100,7 +100,7 @@
       "name": "Ouzai road",
       "name_ar": "طريق الأوزاعي",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -126,14 +126,19 @@
           35.485
         ]
       ],
-      "note_ar": "التحكم المروري: قطع السير جزئيًا عند المدورة من الأوزاعي باتجاه خلدة."
+      "note_ar": "التحكم المروري: قطع السير جزئيًا عند المدورة من الأوزاعي باتجاه خلدة.",
+      "last": "2026-12-15T12:44:00Z",
+      "since": "2026-12-15T17:43:01Z",
+      "checked": "2026-12-15T17:43:01Z",
+      "checks": 1,
+      "traffic_check": "clear"
     },
     {
       "id": "adlieh-beit-al-mohami-20261215",
       "name": "Road to the Lawyers' House (Beit al-Mohami), Adlieh",
       "name_ar": "الطريق المؤدية إلى بيت المحامي - الملّالات",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Army closure ahead of a rally at the Justice Ministry",
       "t": "2026-12-15T10:32:00Z",
@@ -164,7 +169,11 @@
       ],
       "spot": "Justice Palace / Adlieh / Beit al-Mohami",
       "note_ar": "الجيش أقفل الطريق المؤدية إلى بيت المحامي قبيل الاعتصام أمام قصر العدل، مع إبقاء مسلك واحد باتجاه النفق.",
-      "precision": "spot"
+      "precision": "spot",
+      "since": "2026-12-15T17:43:01Z",
+      "checked": "2026-12-15T17:43:01Z",
+      "checks": 1,
+      "traffic_check": "clear"
     }
   ]
 }
