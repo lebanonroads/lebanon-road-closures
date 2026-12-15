@@ -58,6 +58,7 @@ ul{list-style:none;margin:0;padding:0}
 #lang:focus-visible{outline:3px solid #0a5cff;outline-offset:2px}
 [dir=rtl] .leaflet-popup-content{direction:rtl;text-align:right}
 [dir=rtl] h1{font-weight:700}
+.gpop{color:#111418;color-scheme:light}.gpop a{color:#0a5cff}
 </style>
 </head>
 <body>
@@ -186,7 +187,7 @@ function googleEngine(){
   function openIt(o){
     const b=new google.maps.LatLngBounds(); o.pts.forEach(p=>b.extend(p));
     map.fitBounds(b,80); if(map.getZoom()>15) map.setZoom(15);
-    info.setContent('<div class="leaflet-popup-content" style="margin:0">'+o.html+'</div>'); info.setPosition(o.mid); info.open({map});
+    info.setContent('<div class="leaflet-popup-content gpop" dir="'+(lang==='ar'?'rtl':'ltr')+'" style="margin:0">'+o.html+'</div>'); info.setPosition(o.mid); info.open({map});
   }
   window.__gmReady = () => {
     map = new google.maps.Map(document.getElementById('map'),{center:{lat:33.88,lng:35.65},zoom:9,mapTypeControl:false,streetViewControl:false,fullscreenControl:true,clickableIcons:false});
