@@ -96,7 +96,8 @@ def fetch_telegram(channel: str, label: str, seen: dict) -> list[dict]:
             "source": label,
             "url": f"https://t.me/{ch}/{pid}",
             "time": iso(datetime.fromisoformat(t.group(1))),
-            "text": strip_tags(txt.group(1))[:1500],
+            # drop the channel's footer ("—— قناة موقع ... على واتساب https://...")
+            "text": re.split(r"\s*——|\s*https?://", strip_tags(txt.group(1)))[0][:1500],
         })
     seen[channel] = newest
     return posts
