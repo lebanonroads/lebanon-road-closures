@@ -6,14 +6,14 @@
       "id": "ouzai-road-2026-12-15T1134",
       "spot": "Ouzai road",
       "name": "Ouzai road",
-      "name_ar": "الأوزاعي",
+      "name_ar": "طريق الأوزاعي",
       "area": "Beirut southern suburbs",
       "status": "closed",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-15T11:34:32Z",
-      "note": "\"التحكم المروري\": قطع السير جزئيًا في المدورة من الأوزاعي باتجاه خلدة\n\n——\nقناة موقع بنت جبيل على واتساب\nhttps://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
+      "note": "Traffic control: partial closure at the Madoura roundabout from Ouzai toward Khaldeh.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -33,40 +33,8 @@
           33.833,
           35.485
         ]
-      ]
-    },
-    {
-      "id": "khaldeh-2026-12-15T1134",
-      "spot": "Khaldeh",
-      "name": "Khaldeh",
-      "name_ar": "خلدة",
-      "area": "Aley",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-15T11:34:32Z",
-      "note": "\"التحكم المروري\": قطع السير جزئيًا في المدورة من الأوزاعي باتجاه خلدة\n\n——\nقناة موقع بنت جبيل على واتساب\nhttps://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203596"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209331"
-        }
       ],
-      "path": [
-        [
-          33.788,
-          35.478
-        ],
-        [
-          33.775,
-          35.474
-        ]
-      ]
+      "note_ar": "التحكم المروري: قطع السير جزئيًا عند المدورة من الأوزاعي باتجاه خلدة."
     },
     {
       "id": "adlieh-beit-al-mohami-20261215",
@@ -77,16 +45,8 @@
       "confirmed": false,
       "cause": "Army closure ahead of a rally at the Justice Ministry",
       "t": "2026-12-15T10:32:00Z",
-      "note": "Army closed the road; one lane open toward the tunnel. Heavy traffic from Corniche al-Mazraa to Adlieh via Barbir and the Museum.",
+      "note": "Army closed the road to the Lawyers' House ahead of the Justice Palace sit-in; one lane open toward the tunnel.",
       "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/s/bintjbeilnews"
-        },
-        {
-          "name": "Nabatieh Online (Telegram), citing Al Jadeed",
-          "url": "https://t.me/s/nabatiehchannel"
-        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/203590"
@@ -110,7 +70,9 @@
           35.515
         ]
       ],
-      "spot": "Justice Palace / Adlieh / Beit al-Mohami"
+      "spot": "Justice Palace / Adlieh / Beit al-Mohami",
+      "note_ar": "الجيش أقفل الطريق المؤدية إلى بيت المحامي قبيل الاعتصام أمام قصر العدل، مع إبقاء مسلك واحد باتجاه النفق.",
+      "precision": "spot"
     }
   ]
 }
