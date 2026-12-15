@@ -6,15 +6,15 @@
       "id": "salim-salam-road-and-tunnel-2026-12-15T1702",
       "spot": "Salim Salam road and tunnel",
       "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
+      "name_ar": "طريق ونفق سليم سلام",
       "area": "Beirut",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-15T17:02:07Z",
-      "note": "🏴قطع طريق سليم سلام قرب قبلان للسجاد",
-      "note_ar": "🏴قطع طريق سليم سلام قرب قبلان للسجاد",
+      "note": "Salim Salam road blocked near Kabalan carpets.",
+      "note_ar": "قطع طريق سليم سلام قرب قبلان للسجاد.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
