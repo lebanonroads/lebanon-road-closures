@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:03:39Z",
+  "generated_at": "2026-12-15T20:18:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -51,7 +51,7 @@
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -93,7 +93,11 @@
       "photo": {
         "src": "photos/nabatiehchannel-209367.jpg",
         "url": "https://t.me/nabatiehchannel/209367"
-      }
+      },
+      "checked": "2026-12-15T20:18:38Z",
+      "checks": 1,
+      "since": "2026-12-15T20:18:38Z",
+      "traffic_check": "none"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-15T1702",
