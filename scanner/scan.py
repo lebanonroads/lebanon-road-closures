@@ -33,7 +33,11 @@ TELEGRAM = {
     "bintjbeilnews": "Bint Jbeil News (Telegram)",
     "nabatiehchannel": "Nabatieh Online (Telegram)",
 }
-RSS = ("https://www.lbcgroup.tv/Rss/latest-news/en", "LBCI")
+RSS = [
+    ("https://www.lbcgroup.tv/Rss/latest-news/ar", "LBCI"),  # Arabic feed is the live one; TMC alerts start "التحكم المروري"
+    ("https://www.lbcgroup.tv/Rss/latest-news/en", "LBCI"),
+]
+NNA_API = "https://nna-leb.gov.lb/api/proxy/v2/ar/news/latest?page={page}"  # state news agency, JSON behind its site
 
 ROAD_WORDS = re.compile(
     r"طريق|طرقات|اوتوستراد|أوتوستراد|مقطوع|قطع|إقفال|اقفال|فتح|التحكم المروري|جسر|نفق|مستديرة|"
@@ -103,6 +107,30 @@ def fetch_telegram(channel: str, label: str, seen: dict) -> list[dict]:
     return posts
 
 
+def fetch_nna(seen: dict) -> list[dict]:
+    last = int(seen.get("nna", 0))
+    out, newest = [], last
+    for page in (1, 2):
+        r = requests.get(NNA_API.format(page=page), headers={**UA, "Accept": "application/json"}, timeout=30)
+        r.raise_for_status()
+        items = (r.json().get("data") or {}).get("news") or []
+        for it in items:
+            nid = int(it.get("id") or 0)
+            newest = max(newest, nid)
+            if nid <= last or not it.get("publish_date"):
+                continue
+            out.append({
+                "source": "NNA",
+                "url": it.get("url") or f"https://nna-leb.gov.lb/ar/news/short/{nid}",
+                "time": iso(datetime.fromtimestamp(int(it["publish_date"]), timezone.utc)),
+                "text": (it.get("title") or "")[:1500],
+            })
+        if items and min(int(i.get("id") or 0) for i in items) <= last:
+            break
+    seen["nna"] = newest
+    return out
+
+
 def fetch_rss(url: str, label: str, seen_ids: list) -> list[dict]:
     r = requests.get(url, headers=UA, timeout=30)
     r.raise_for_status()
@@ -119,7 +147,7 @@ def fetch_rss(url: str, label: str, seen_ids: list) -> list[dict]:
             continue
         text = f"{item.findtext('title') or ''}. {strip_tags(item.findtext('description') or '')}"
         out.append({"source": label, "url": link, "time": iso(t), "text": text[:1500]})
-    del seen_ids[:-500]
+    del seen_ids[:-1000]
     return out
 
 
@@ -326,7 +354,7 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     if IGNORE_RE.search(text):
         return [], False
     post_status = status_of(text)
-    confirmed = post["source"] == "LBCI" or bool(CONFIRM_RE.search(text))
+    confirmed = post["source"] in ("LBCI", "NNA") or bool(CONFIRM_RE.search(text))
     findings = []
     for line in re.split(r"[\n.،؛;]+|\s[-–]{2,}\s", text):
         jam = JAM_RE.search(line)
@@ -395,10 +423,19 @@ def main() -> int:
             posts += fetch_telegram(ch, label, seen["telegram"])
         except Exception as exc:  # one bad source should not stop the others
             print(f"telegram {ch}: {exc}", file=sys.stderr)
+    for url, label in RSS:
+        try:
+            posts += fetch_rss(url, label, seen["rss"])
+        except Exception as exc:
+            print(f"rss {url}: {exc}", file=sys.stderr)
     try:
-        posts += fetch_rss(*RSS, seen["rss"])
+        posts += fetch_nna(seen)
     except Exception as exc:
-        print(f"rss: {exc}", file=sys.stderr)
+        print(f"nna: {exc}", file=sys.stderr)
+    by_src = {}
+    for p_ in posts:
+        by_src[p_["source"]] = by_src.get(p_["source"], 0) + 1
+    print("new posts by source:", by_src)
 
     cutoff = now() - WINDOW
     posts = [p for p in posts if parse_iso(p["time"]) >= cutoff and ROAD_WORDS.search(p["text"])]
