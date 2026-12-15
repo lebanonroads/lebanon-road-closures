@@ -1,7 +1,65 @@
 {
-  "generated_at": "2026-12-15T11:23:31Z",
+  "generated_at": "2026-12-15T12:05:13Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ouzai-road-2026-12-15T1134",
+      "spot": "Ouzai road",
+      "name": "Ouzai road",
+      "name_ar": "الأوزاعي",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-15T11:34:32Z",
+      "note": "\"التحكم المروري\": قطع السير جزئيًا في المدورة من الأوزاعي باتجاه خلدة\n\n——\nقناة موقع بنت جبيل على واتساب\nhttps://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203596"
+        }
+      ],
+      "path": [
+        [
+          33.854,
+          35.481
+        ],
+        [
+          33.833,
+          35.485
+        ]
+      ]
+    },
+    {
+      "id": "khaldeh-2026-12-15T1134",
+      "spot": "Khaldeh",
+      "name": "Khaldeh",
+      "name_ar": "خلدة",
+      "area": "Aley",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-15T11:34:32Z",
+      "note": "\"التحكم المروري\": قطع السير جزئيًا في المدورة من الأوزاعي باتجاه خلدة\n\n——\nقناة موقع بنت جبيل على واتساب\nhttps://whatsapp.com/channel/0029VaG3H3R8fewmfDqRKX0Q",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203596"
+        }
+      ],
+      "path": [
+        [
+          33.788,
+          35.478
+        ],
+        [
+          33.775,
+          35.474
+        ]
+      ]
+    },
     {
       "id": "adlieh-beit-al-mohami-20261215",
       "name": "Road to the Lawyers' House (Beit al-Mohami), Adlieh",
@@ -37,38 +95,6 @@
         ]
       ],
       "spot": "Justice Palace / Adlieh / Beit al-Mohami"
-    },
-    {
-      "id": "ouzai-mdawara-20261215",
-      "name": "Ouzai road at al-Mdawara",
-      "name_ar": "طريق الاوزاعي - المدورة",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest blockade (14 Dec)",
-      "t": "2026-12-15T09:15:00Z",
-      "note": "Reopened, per a traffic control post. It was blocked with burning tyres on 14 Dec.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram), citing traffic control",
-          "url": "https://t.me/s/nabatiehchannel"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209301"
-        }
-      ],
-      "path": [
-        [
-          33.848,
-          35.482
-        ],
-        [
-          33.84,
-          35.484
-        ]
-      ],
-      "spot": "Ouzai road"
     }
   ]
 }
