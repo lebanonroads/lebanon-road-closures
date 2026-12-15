@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lebanon road closures</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6470,#9aa4b2);--line:light-dark(#e3e6ea,#262c36);--sea:light-dark(#cfe3f3,#0b1a2a);--land:light-dark(#f6f4ef,#1a1f27);--road:light-dark(#b9b3a6,#3d4552);--red:#e6261f;--green:#00a05a;--card:light-dark(#f4f5f7,#161b22)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
 header{padding:14px 18px 12px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 24px;align-items:end}
 h1{font-size:clamp(26px,4vw,40px);line-height:1.05;margin:0;font-weight:800}
 .sub{color:var(--mute);font-size:14px;margin:4px 0 0}
@@ -39,7 +39,7 @@ ul{list-style:none;margin:0;padding:0}
 .meta a{color:inherit}
 .note{padding:14px;font-size:13px;color:var(--mute);margin-top:auto}
 .note p{margin:0 0 8px}
-.leaflet-container{font-family:Figtree,sans-serif;background:var(--sea)}
+.leaflet-container{font-family:Figtree,"IBM Plex Sans Arabic",sans-serif;background:var(--sea)}
 .leaflet-popup-content{font-size:14px;line-height:1.45;margin:12px 14px}
 .leaflet-popup-content h4{margin:0 0 4px;font-size:16px}
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;color:#fff;margin-bottom:6px}
@@ -48,77 +48,123 @@ ul{list-style:none;margin:0;padding:0}
 .city::before{display:none}
 .est{font-style:italic}
 @media(max-width:820px){main{grid-template-columns:1fr;grid-template-rows:60vh auto}aside{border-inline-start:0;border-top:1px solid var(--line)}.stats{margin-inline-start:0}}
+
+:root{--jam:#7a0019}
+.stat.j b{color:var(--jam)}
+.dot.traffic{background:var(--jam);border-radius:3px;height:6px;width:14px;margin-top:9px}
+.pill.traffic{background:var(--jam)}
+.top{display:flex;gap:10px;align-items:center}
+#lang{font:600 15px Figtree,"IBM Plex Sans Arabic",sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+#lang:focus-visible{outline:3px solid #0a5cff;outline-offset:2px}
+[dir=rtl] .leaflet-popup-content{direction:rtl;text-align:right}
+[dir=rtl] h1{font-weight:700}
 </style>
 </head>
 <body>
 <header>
   <div>
-    <h1>Lebanon road closures</h1>
-    <p class="sub"><span id="asof">Loading…</span> Showing the last 12 hours only.</p>
+    <div class="top"><h1 data-t="title">Lebanon road closures</h1><button id="lang" lang="ar">العربية</button></div>
+    <p class="sub"><span id="asof">Loading…</span> <span data-t="window">Showing the last 12 hours only.</span></p>
   </div>
   <div class="stats">
-    <div class="stat r"><b id="nC">0</b><span>closed</span></div>
-    <div class="stat r"><b id="nS">0</b><span>unconfirmed</span></div>
-    <div class="stat g"><b id="nR">0</b><span>reopened</span></div>
+    <div class="stat r"><b id="nC">0</b><span data-t="s_closed">closed</span></div>
+    <div class="stat r"><b id="nS">0</b><span data-t="s_stale">unconfirmed</span></div>
+    <div class="stat g"><b id="nR">0</b><span data-t="s_reopened">reopened</span></div>
+    <div class="stat j"><b id="nT">0</b><span data-t="s_traffic">heavy traffic</span></div>
   </div>
 </header>
 <main>
-  <div id="map" role="region" aria-label="Map of road closures"></div>
+  <div id="map" role="region" aria-label="Map"></div>
   <aside>
-    <div class="filters" role="group" aria-label="Filter roads">
-      <button id="f-closed" aria-pressed="true"><span class="dot closed"></span>Closed</button>
-      <button id="f-stale" aria-pressed="true"><span class="dot stale"></span>Unconfirmed</button>
-      <button id="f-reopened" aria-pressed="true"><span class="dot reopened"></span>Reopened</button>
+    <div class="filters" role="group" aria-label="Filter">
+      <button id="f-closed" aria-pressed="true"><span class="dot closed"></span><span data-t="f_closed">Closed</span></button>
+      <button id="f-stale" aria-pressed="true"><span class="dot stale"></span><span data-t="f_stale">Unconfirmed</span></button>
+      <button id="f-reopened" aria-pressed="true"><span class="dot reopened"></span><span data-t="f_reopened">Reopened</span></button>
+      <button id="f-traffic" aria-pressed="true"><span class="dot traffic"></span><span data-t="f_traffic">Heavy traffic</span></button>
     </div>
     <ul id="list"></ul>
     <div class="note">
-      <p><b>Read before you travel.</b> Blockades often last a few hours and move. Solid red is confirmed by the police traffic room, NNA or a major outlet. Dashed red is an early alert from local Telegram channels not yet confirmed. Reports older than 12 hours drop off.</p>
-      <p class="est">Road lines are placed from the place names in each report and are approximate. Updated automatically every few minutes from public news channels.</p>
+      <p data-t="note1"></p>
+      <p class="est" data-t="note2"></p>
     </div>
   </aside>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
-const WINDOW_MS = 12*3600e3;
+const WINDOW_MS = 12*3600e3, TRAFFIC_MS = 2*3600e3;
+const T = {
+  en:{title:'Lebanon road closures',window:'Showing the last 12 hours only.',s_closed:'closed',s_stale:'unconfirmed',s_reopened:'reopened',s_traffic:'heavy traffic',
+    f_closed:'Closed',f_stale:'Unconfirmed',f_reopened:'Reopened',f_traffic:'Heavy traffic',
+    note1:'<b>Read before you travel.</b> Blockades often last a few hours and move. Solid red is confirmed by the police traffic room, the army, NNA or LBCI. Dashed red is an early alert from local Telegram channels, not yet confirmed. Dark red is heavy traffic reported in the last 2 hours. Closures older than 12 hours drop off.',
+    note2:'Road lines are placed from the place names in each report and are approximate. Updated automatically every few minutes from public news channels.',
+    closed:'Closed',stale:'Closed, unconfirmed',reopened:'Reopened',traffic:'Heavy traffic',
+    reported:'Reported',source:'Source',approx:'Line position is approximate.',town:'Placed at the town centre; the exact road is not known.',
+    updated:'Updated',delayed:' Updates look delayed.',noload:'Could not load data.',nomatch:'No roads match these filters.',none:'No closures, reopenings or heavy traffic reported right now.',
+    min:'min ago',h:'h',m:'m ago',tz:'Beirut',lang:'العربية',locale:'en-GB'},
+  ar:{title:'الطرق المقطوعة في لبنان',window:'آخر ١٢ ساعة فقط.',s_closed:'مقطوعة',s_stale:'غير مؤكدة',s_reopened:'أُعيد فتحها',s_traffic:'زحمة سير',
+    f_closed:'مقطوعة',f_stale:'غير مؤكدة',f_reopened:'أُعيد فتحها',f_traffic:'زحمة سير',
+    note1:'<b>قبل أن تنطلق.</b> قطع الطرق يدوم عادة بضع ساعات وقد يتنقّل. الأحمر المتّصل مؤكّد من غرفة التحكم المروري أو الجيش أو الوكالة الوطنية أو LBCI. الأحمر المتقطّع خبر أوّلي من قنوات تلغرام محلية لم يُؤكَّد بعد. الأحمر الداكن زحمة سير خانقة في آخر ساعتين. تختفي الأخبار الأقدم من ١٢ ساعة.',
+    note2:'مواقع الخطوط تقريبية بحسب أسماء الأماكن في كل خبر. يتمّ التحديث تلقائياً كل بضع دقائق من قنوات إخبارية عامة.',
+    closed:'مقطوعة',stale:'مقطوعة، غير مؤكدة',reopened:'أُعيد فتحها',traffic:'زحمة سير',
+    reported:'وقت الخبر',source:'المصدر',approx:'موقع الخط تقريبي.',town:'وُضع في وسط البلدة؛ الطريق المحدد غير معروف.',
+    updated:'آخر تحديث',delayed:' يبدو أن التحديث متأخر.',noload:'تعذّر تحميل البيانات.',nomatch:'لا طرق تطابق هذه الفلاتر.',none:'لا قطع طرق أو زحمة سير مُبلَّغ عنها حالياً.',
+    min:'دقيقة',h:'س',m:'د',tz:'بيروت',lang:'English',locale:'ar-LB'}
+};
+let lang = 'en';
+try{ lang = location.hash==='#ar' ? 'ar' : location.hash==='#en' ? 'en' : (localStorage.getItem('lang') || ((navigator.language||'').startsWith('ar')?'ar':'en')); }catch(e){}
+const t = k => T[lang][k];
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//.test(u||'') ? u : '#';
-const label = {closed:'Closed',stale:'Closed, unconfirmed',reopened:'Reopened'};
-const fmt = t => new Date(t).toLocaleString('en-GB',{timeZone:'Asia/Beirut',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' Beirut';
-const ago = t => {const m=Math.max(0,Math.round((Date.now()-t)/60000));return m<60?m+' min ago':Math.floor(m/60)+'h '+(m%60)+'m ago'};
+const fmt = x => new Date(x).toLocaleString(t('locale'),{timeZone:'Asia/Beirut',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' '+t('tz');
+const ago = x => {const m=Math.max(0,Math.round((Date.now()-x)/60000)); if(lang==='ar') return 'منذ '+(m<60?m+' '+t('min'):Math.floor(m/60)+' '+t('h')+' '+(m%60)+' '+t('m')); return m<60?m+' '+t('min'):Math.floor(m/60)+t('h')+' '+(m%60)+t('m');};
+const hasAr = s => /[\u0600-\u06FF]/.test(s||'');
+const nm = r => lang==='ar' && r.name_ar ? r.name_ar : r.name;
+const note = r => {
+  let n = lang==='ar' ? (r.note_ar || (hasAr(r.note)?r.note:'') || r.note) : (r.note_en || r.note);
+  if(r.precision==='town') n = t('town') + ' ' + n.replace(/^Placed at the town centre; the exact road is not known\. /,'');
+  return n;
+};
 
 const css = getComputedStyle(document.documentElement);
 const v = p => css.getPropertyValue(p).trim();
-
 const map = L.map('map',{minZoom:8,maxZoom:18}).setView([33.88,35.65],9);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
-const style = k => ({closed:{color:v('--red'),weight:7,opacity:1},stale:{color:v('--red'),weight:6,opacity:.7,dashArray:'8 7'},reopened:{color:v('--green'),weight:7,opacity:1}}[k]);
-const popup = r => `<span class="pill ${r.k}">${label[r.k]}</span><h4>${esc(r.name)}</h4>${r.name_ar?esc(r.name_ar)+'<br>':''}${esc(r.area)}${r.cause?' · '+esc(r.cause):''}<br>${esc(r.note)}<br><b>Reported:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br><b>Source:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>Line position is approximate.</i>`;
+const style = k => ({closed:{color:v('--red'),weight:7,opacity:1},stale:{color:v('--red'),weight:6,opacity:.7,dashArray:'8 7'},reopened:{color:v('--green'),weight:7,opacity:1},traffic:{color:v('--jam'),weight:6,opacity:.9}}[k]);
+const dotColor = k => k==='reopened'?v('--green'):k==='traffic'?v('--jam'):v('--red');
+const popup = r => `<span class="pill ${r.k}">${esc(t(r.k))}</span><h4>${esc(nm(r))}</h4>${r.area?esc(r.area)+'<br>':''}${esc(note(r))}<br><b>${esc(t('reported'))}:</b> ${esc(fmt(r.time))} (${esc(ago(r.time))})<br><b>${esc(t('source'))}:</b> ${(r.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}<br><i>${esc(t('approx'))}</i>`;
 
-const on = {closed:true,stale:true,reopened:true};
+const on = {closed:true,stale:true,reopened:true,traffic:true};
 const list = document.getElementById('list');
 let roads = [], layers = {}, gen = 0;
 
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang==='ar' ? 'rtl' : 'ltr';
+  document.title = t('title');
+  document.querySelectorAll('[data-t]').forEach(el=>{ el.innerHTML = t(el.dataset.t); });
+  const b = document.getElementById('lang'); b.textContent = t('lang'); b.lang = lang==='ar'?'en':'ar';
+}
+
 function draw(){
   Object.values(layers).forEach(g=>g.remove()); layers = {};
-  const cut = Date.now()-WINDOW_MS;
-  const vis = roads.filter(r=>r.time>=cut);
-  ['closed','stale','reopened'].forEach(k=>document.getElementById({closed:'nC',stale:'nS',reopened:'nR'}[k]).textContent=vis.filter(r=>r.k===k).length);
+  const now = Date.now();
+  const vis = roads.filter(r=>r.time >= now-(r.k==='traffic'?TRAFFIC_MS:WINDOW_MS));
+  [['closed','nC'],['stale','nS'],['reopened','nR'],['traffic','nT']].forEach(([k,id])=>document.getElementById(id).textContent=vis.filter(r=>r.k===k).length);
   const shown = vis.filter(r=>on[r.k]);
   shown.forEach(r=>{
     if(!Array.isArray(r.path)||r.path.length<1) return;
     const mid=r.path[Math.floor(r.path.length/2)];
-    const g=L.layerGroup([L.polyline(r.path,{...style(r.k),lineCap:'round'}),L.circleMarker(mid,{radius:6,color:'#fff',weight:2,fillColor:r.k==='reopened'?v('--green'):v('--red'),fillOpacity:1})]).addTo(map);
+    const g=L.layerGroup([L.polyline(r.path,{...style(r.k),lineCap:'round'}),L.circleMarker(mid,{radius:6,color:'#fff',weight:2,fillColor:dotColor(r.k),fillOpacity:1})]).addTo(map);
     g.eachLayer(l=>l.bindPopup(popup(r)));
     layers[r.id]=g;
   });
-  list.innerHTML = shown.map(r=>`<li><button class="item" data-id="${esc(r.id)}"><span class="dot ${r.k}"></span><h3>${esc(r.name)}</h3><span class="meta">${esc(label[r.k])} · ${esc(r.area)} · ${esc(ago(r.time))} · ${esc((r.sources||[]).map(s=>s.name).join(', '))}</span></button></li>`).join('')
-    || `<li class="note">${vis.length?'No roads match these filters.':'No closures or reopenings reported in the last 12 hours.'}</li>`;
-  const age = Date.now()-gen;
+  list.innerHTML = shown.map(r=>`<li><button class="item" data-id="${esc(r.id)}"><span class="dot ${r.k}"></span><h3>${esc(nm(r))}</h3><span class="meta">${esc(t(r.k))} · ${r.area?esc(r.area)+' · ':''}${esc(ago(r.time))} · ${esc((r.sources||[]).map(s=>s.name).join(', '))}</span></button></li>`).join('')
+    || `<li class="note">${esc(vis.length?t('nomatch'):t('none'))}</li>`;
   const a = document.getElementById('asof');
-  a.textContent = gen ? 'Updated '+ago(gen)+' ('+fmt(gen)+').' : 'Could not load data.';
-  a.className = gen && age>45*60e3 ? 'warn' : '';
-  if(gen && age>45*60e3) a.textContent += ' Updates look delayed.';
+  const late = gen && now-gen > 45*60e3;
+  a.textContent = gen ? t('updated')+' '+ago(gen)+' ('+fmt(gen)+').'+(late?t('delayed'):'') : t('noload');
+  a.className = late ? 'warn' : '';
 }
 
 async function load(){
@@ -126,7 +172,7 @@ async function load(){
     const res = await fetch('data.json?'+Date.now(),{cache:'no-store'});
     const d = await res.json();
     gen = Date.parse(d.generated_at)||0;
-    roads = (d.entries||[]).map(r=>({...r,time:Date.parse(r.t),k:r.status==='reopened'?'reopened':(r.confirmed?'closed':'stale')})).filter(r=>r.time).sort((a,b)=>b.time-a.time);
+    roads = (d.entries||[]).map(r=>({...r,time:Date.parse(r.t),k:r.status==='reopened'?'reopened':r.status==='traffic'?'traffic':(r.confirmed?'closed':'stale')})).filter(r=>r.time).sort((a,b)=>b.time-a.time);
   }catch(e){}
   draw();
 }
@@ -138,10 +184,18 @@ list.addEventListener('click',e=>{
   map.flyToBounds(bb.pad(3),{maxZoom:15,duration:.6});
   layers[r.id].getLayers()[0].openPopup(bb.getCenter());
 });
-['closed','stale','reopened'].forEach(k=>{
+['closed','stale','reopened','traffic'].forEach(k=>{
   const b=document.getElementById('f-'+k);
   b.addEventListener('click',()=>{on[k]=!on[k];b.setAttribute('aria-pressed',on[k]);draw()});
 });
+document.getElementById('lang').addEventListener('click',()=>{
+  lang = lang==='ar'?'en':'ar';
+  try{ localStorage.setItem('lang',lang); }catch(e){}
+  history.replaceState(null,'','#'+lang);
+  applyLang(); draw();
+});
+window.addEventListener('hashchange',()=>{ if(location.hash==='#ar'||location.hash==='#en'){ lang=location.hash.slice(1); applyLang(); draw(); } });
+applyLang();
 load();
 setInterval(load,120000);
 const ro=new ResizeObserver(()=>map.invalidateSize());ro.observe(document.getElementById('map'));

@@ -37,7 +37,7 @@ RSS = ("https://www.lbcgroup.tv/Rss/latest-news/en", "LBCI")
 
 ROAD_WORDS = re.compile(
     r"طريق|طرقات|اوتوستراد|أوتوستراد|مقطوع|قطع|إقفال|اقفال|فتح|التحكم المروري|جسر|نفق|مستديرة|"
-    r"\broad|\bhighway|blocked|reopen|tmc\b|bridge|tunnel|roundabout",
+    r"\broad|\bhighway|blocked|reopen|tmc\b|bridge|tunnel|roundabout|زحم|ازدحام|كثيف|traffic|congestion",
     re.I,
 )
 
@@ -131,8 +131,13 @@ OPEN_RE = re.compile(
     r"إعادة فتح|اعادة فتح|أعيد فتح|اعيد فتح|أعاد فتح|اعاد فتح|فتح الطريق|فتح طريق|سالكة|"
     r"\breopen|\bopened\b", re.I)
 IGNORE_RE = re.compile(
-    r"ثلوج|الثلج|الثلوج|تراكم|عاصفة|حادث|حادثة|اصطدام|انقلاب|أشغال|اشغال|زحمة|ازدحام|غارة|استهداف|"
-    r"snow|storm|accident|collision|road ?works|congestion|traffic jam|air ?strike", re.I)
+    r"ثلوج|الثلج|الثلوج|تراكم|عاصفة|غارة|استهداف|"
+    r"snow|storm|air ?strike", re.I)
+# heavy traffic (any cause); shown in dark red for 2 hours
+JAM_RE = re.compile(
+    r"زحمة|زحمه|ازدحام|اكتظاظ|حركة (?:ال)?(?:مرور|سير) كثيفة|كثافة (?:في )?(?:ال)?سير|(?:ال)?سير بطيء|"
+    r"heavy traffic|congestion|traffic jam|gridlock", re.I)
+TRAFFIC_WINDOW = timedelta(hours=2)
 CONFIRM_RE = re.compile(
     r"التحكم المروري|غرفة التحكم|الجيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
@@ -323,11 +328,15 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     confirmed = post["source"] == "LBCI" or bool(CONFIRM_RE.search(text))
     findings = []
     for line in re.split(r"[\n.،؛;]+|\s[-–]{2,}\s", text):
-        status = status_of(line) or post_status
-        if not status:
-            continue
-        for place in matcher.find(line):
-            findings.append({**place, "status": status, "confirmed": confirmed})
+        jam = JAM_RE.search(line)
+        # "army closes X ... and heavy traffic from Y to Z": names after the traffic word are traffic, not closures
+        parts = [(line[:jam.start()], None), (line[jam.start():], "traffic")] if jam else [(line, None)]
+        for part, forced in parts:
+            status = forced or status_of(part) or (post_status if not jam else None)
+            if not status:
+                continue
+            for place in matcher.find(part):
+                findings.append({**place, "status": status, "confirmed": confirmed})
     unmatched = not findings and post_status is not None
     return findings, unmatched
 
@@ -335,6 +344,8 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
 def apply_findings(entries: list, post: dict, findings: list) -> bool:
     changed = False
     for f in findings:
+        if f["status"] == "traffic":
+            f = {**f, "key": f["key"] + "#traffic"}  # traffic and closures on the same spot are separate entries
         cur = next((e for e in entries if e.get("spot") == f["key"]), None)
         src = {"name": post["source"], "url": post["url"]}
         if cur and cur["t"] > post["time"]:
@@ -360,10 +371,11 @@ def apply_findings(entries: list, post: dict, findings: list) -> bool:
             "area": f["area"],
             "status": f["status"],
             "confirmed": f["confirmed"],
-            "cause": "Protest",
+            "cause": "Traffic" if f["status"] == "traffic" else "Protest",
             "precision": f["precision"],
             "t": post["time"],
             "note": note,
+            "note_ar": post["text"][:280] if re.search(r"[\u0600-\u06FF]", post["text"]) else "",
             "sources": [src],
             "path": f["path"],
         })
@@ -389,7 +401,9 @@ def main() -> int:
 
     cutoff = now() - WINDOW
     posts = [p for p in posts if parse_iso(p["time"]) >= cutoff and ROAD_WORDS.search(p["text"])]
-    entries = [e for e in data.get("entries", []) if parse_iso(e["t"]) >= cutoff]
+    tcut = now() - TRAFFIC_WINDOW
+    entries = [e for e in data.get("entries", [])
+               if parse_iso(e["t"]) >= (tcut if e.get("status") == "traffic" else cutoff)]
     changed = len(entries) != len(data.get("entries", []))
     print(f"{len(posts)} new road-related posts")
 
