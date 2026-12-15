@@ -1,41 +1,7 @@
 {
-  "generated_at": "2026-12-15T21:33:39Z",
+  "generated_at": "2026-12-15T21:38:39Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "ring-bridge-fouad-chehab-2026-12-15T2034",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-15T20:34:04Z",
-      "note": "Army cleared barriers and reopened the Ring Bridge road after protesters withdrew.",
-      "note_ar": "الجيش أزال العوائق وفتح طريق جسر الرينغ بعد انسحاب المتظاهرين.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209415"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ]
-    },
     {
       "id": "bechara-el-khoury-2026-12-15T1838",
       "spot": "Bechara el-Khoury",
