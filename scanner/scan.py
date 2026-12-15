@@ -17,10 +17,13 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+import subprocess
+
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data.json"
+PHOTOS = ROOT / "docs" / "photos"  # copies of Telegram photos (Telegram's own image links expire)
 GAZ = ROOT / "scanner" / "gazetteer.json"
 PLACES = ROOT / "scanner" / "places.json"  # built from OpenStreetMap by build_places.py
 SEEN = ROOT / "state" / "seen.json"
@@ -76,6 +79,9 @@ def save(path: Path, obj) -> None:
 MSG_RE = re.compile(r'data-post="([^"/]+)/(\d+)"(.*?)(?=data-post="|\Z)', re.S)
 TIME_RE = re.compile(r'<time[^>]*datetime="([^"]+)"')
 TEXT_RE = re.compile(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', re.S)
+# first photo of a post, or the still frame of its video
+PHOTO_RE = re.compile(r'class="tgme_widget_message_(?:photo_wrap|video_thumb)[^"]*"[^>]*?'
+                      r"background-image:url\('(https://[^']+)'\)")
 
 
 def strip_tags(s: str) -> str:
@@ -102,6 +108,8 @@ def fetch_telegram(channel: str, label: str, seen: dict) -> list[dict]:
             "time": iso(datetime.fromisoformat(t.group(1))),
             # drop the channel's footer ("—— قناة موقع ... على واتساب https://...")
             "text": re.split(r"\s*——|\s*https?://", strip_tags(txt.group(1)))[0][:1500],
+            "photo_url": (PHOTO_RE.search(body) or [None, None])[1],
+            "photo_name": f"{ch}-{pid}.jpg",
         })
     seen[channel] = newest
     return posts
@@ -370,8 +378,38 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     return findings, unmatched
 
 
+def save_photo(post: dict) -> str | None:
+    """Copy a post's photo into docs/photos once; return its path relative to docs/."""
+    if not post.get("photo_url"):
+        return None
+    dest = PHOTOS / post["photo_name"]
+    if not dest.exists():
+        try:
+            r = requests.get(post["photo_url"], headers=UA, timeout=30)
+            r.raise_for_status()
+            if not r.headers.get("content-type", "").startswith("image/") or len(r.content) > 3_000_000:
+                return None
+            PHOTOS.mkdir(exist_ok=True)
+            dest.write_bytes(r.content)
+        except requests.RequestException as exc:
+            print(f"photo {post['url']}: {exc}", file=sys.stderr)
+            return None
+    return f"photos/{dest.name}"
+
+
+def prune_photos(entries: list) -> None:
+    keep = {e["photo"]["src"].split("/")[-1] for e in entries if e.get("photo")}
+    for f in PHOTOS.glob("*") if PHOTOS.exists() else []:
+        if f.name not in keep:
+            f.unlink()
+    if os.environ.get("GITHUB_ACTIONS"):
+        # the workflow only stages named files; stage new and removed photos here
+        subprocess.run(["git", "add", "-A", "docs/photos"], cwd=ROOT, check=False)
+
+
 def apply_findings(entries: list, post: dict, findings: list) -> bool:
     changed = False
+    photo = save_photo(post) if findings else None
     for f in findings:
         if f["status"] == "traffic":
             f = {**f, "key": f["key"] + "#traffic"}  # traffic and closures on the same spot are separate entries
@@ -385,6 +423,9 @@ def apply_findings(entries: list, post: dict, findings: list) -> bool:
                 changed = True
             if src["url"] not in {s["url"] for s in cur["sources"]}:
                 cur["sources"].append(src)
+                changed = True
+            if photo and not cur.get("photo"):
+                cur["photo"] = {"src": photo, "url": post["url"]}
                 changed = True
             continue
         if cur:
@@ -407,6 +448,7 @@ def apply_findings(entries: list, post: dict, findings: list) -> bool:
             "note_ar": post["text"][:280] if re.search(r"[\u0600-\u06FF]", post["text"]) else "",
             "sources": [src],
             "path": f["path"],
+            **({"photo": {"src": photo, "url": post["url"]}} if photo else {}),
         })
         changed = True
     return changed
@@ -455,6 +497,7 @@ def main() -> int:
             unmatched.append(post)
     unmatched = [p for p in unmatched if parse_iso(p["time"]) >= cutoff][-200:]
     save(UNMATCHED, unmatched)
+    prune_photos(entries)
 
     last = data.get("generated_at")
     stale = not last or now() - parse_iso(last) >= HEARTBEAT
