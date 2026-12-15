@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:43:41Z",
+  "generated_at": "2026-12-15T18:58:40Z",
   "window_hours": 12,
   "entries": [
     {
@@ -23,6 +23,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/209381"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209383"
         }
       ],
       "path": [
@@ -35,7 +39,11 @@
           35.509
         ]
       ],
-      "last": "2026-12-15T18:38:48Z"
+      "last": "2026-12-15T18:56:42Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-209383.jpg",
+        "url": "https://t.me/nabatiehchannel/209383"
+      }
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-15T1715",
