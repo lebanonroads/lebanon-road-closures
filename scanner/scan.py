@@ -148,7 +148,20 @@ STOP = {
     "الاتجاهين", "الاتجاه", "باتجاه", "محتجون", "محتجين", "المحتجين", "مناصرون", "حزب الله", "الامن", "قوي الامن",
     "road", "street", "highway", "bridge", "tunnel", "square", "center", "centre", "main road", "old road",
     "new road", "army", "beirut road", "the road",
+    # everyday words that are also Lebanese village names
+    "قطع", "فتح", "سير", "حركه", "عام", "العام", "الجسر", "السد", "العين", "الوقف", "القصر", "المرج", "دوار",
+    "كفر", "ميل", "حدث", "جناح", "صباح", "جمهور", "سجد", "شمع", "شمعه", "عبا", "بلا", "بان", "جوار", "حوش",
+    "روضه", "قلعه", "قريه", "خربه", "خريبه", "بستان", "زيتون", "ريحان", "مينا", "عقبه", "غابه", "غابات",
+    "حبوب", "دبل", "جوز", "عين", "عيون", "كنيسه", "قناه", "قنطره", "منتزه", "مزرعه", "المزرعه", "الحرف",
+    "القرن", "الفرض", "الخضر", "القبه", "الرام", "البص", "القاع", "حزن", "حام", "تول", "دوق", "هد", "روم",
+    "شان", "لالا", "بكا", "عزه", "غزه", "خضر", "صغار", "عميق", "مشرف", "بياض", "ساري", "حلوه", "منصف",
+    "الدوليه", "الساحلي", "البحريه", "القديمه", "الجديده", "الشماليه", "الجنوبيه", "الشرقيه", "الغربيه",
+    "المطار", "الجامعه اللبنانيه", "اعتصام", "تظاهره", "مسيره", "الجامعه", "المدينه الرياضيه",
 }
+# a town name only counts when a word like "road", "in", "at" or "entrance" comes just before it
+TOWN_CTX_RE = re.compile(
+    r"(طريق|طرق|اوتوستراد|اتوستراد|جسر|نفق|مستديره|مفرق|ساحه|مدخل|دوار|تقاطع|عام|بلده|منطقه|مدينه|"
+    r"في|عند|قرب|باتجاه|اتجاه|الي|من|بين|حتي|\s[-–]|road|highway|in|at|near|to|from|between|entrance|\s-)\s*\S*\s*$")
 SPECIFIC = {"road", "bridge", "tunnel", "junction", "building"}
 
 
@@ -227,7 +240,9 @@ class Matcher:
                                 "path": r["path"], "precision": "spot"})
             return out
         # towns are looked up on their own too, so "Jounieh highway" still yields Jounieh as an anchor
-        towns = [[self.recs[i] for i in self.town_index[m.group(1)]] for m in self.town_rx.finditer(norm(line))] if self.town_rx else []
+        nl = norm(line)
+        towns = [[self.recs[i] for i in self.town_index[m.group(1)]] for m in self.town_rx.finditer(nl)
+                 if TOWN_CTX_RE.search(nl[max(0, m.start() - 30): m.start()])] if self.town_rx else []
         feats = [g for g in recs if g and any(r["kind"] in SPECIFIC for r in g)]
         anchors = self._resolve(towns)
         out = []

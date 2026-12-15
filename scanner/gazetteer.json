@@ -657,5 +657,541 @@
         36.39
       ]
     ]
+  },
+  "Chiyah": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "الشياح",
+      "chiyah",
+      "shiyah"
+    ],
+    "path": [
+      [
+        33.864,
+        35.513
+      ],
+      [
+        33.86,
+        35.517
+      ]
+    ]
+  },
+  "Gemmayzeh": {
+    "area": "Beirut",
+    "aliases": [
+      "الجميزة",
+      "الجميزه",
+      "gemmayzeh"
+    ],
+    "path": [
+      [
+        33.8955,
+        35.515
+      ],
+      [
+        33.8945,
+        35.52
+      ]
+    ]
+  },
+  "Mar Mikhael": {
+    "area": "Beirut",
+    "aliases": [
+      "مار مخايل",
+      "مار مخائيل",
+      "mar mikhael"
+    ],
+    "path": [
+      [
+        33.897,
+        35.523
+      ],
+      [
+        33.896,
+        35.528
+      ]
+    ]
+  },
+  "Martyrs' Square": {
+    "area": "Beirut",
+    "aliases": [
+      "ساحة الشهداء",
+      "martyrs square",
+      "martyrs' square"
+    ],
+    "path": [
+      [
+        33.896,
+        35.507
+      ],
+      [
+        33.8935,
+        35.5075
+      ]
+    ]
+  },
+  "Riad al-Solh Square": {
+    "area": "Beirut",
+    "aliases": [
+      "ساحة رياض الصلح"
+    ],
+    "path": [
+      [
+        33.8965,
+        35.5025
+      ],
+      [
+        33.8955,
+        35.505
+      ]
+    ]
+  },
+  "Dora": {
+    "area": "Metn",
+    "aliases": [
+      "جسر الدورة",
+      "مستديرة الدورة",
+      "اوتوستراد الدورة",
+      "dora",
+      "dawra"
+    ],
+    "path": [
+      [
+        33.8945,
+        35.547
+      ],
+      [
+        33.8925,
+        35.552
+      ]
+    ]
+  },
+  "Jdeideh": {
+    "area": "Metn",
+    "aliases": [
+      "الجديدة",
+      "jdeideh"
+    ],
+    "path": [
+      [
+        33.892,
+        35.558
+      ],
+      [
+        33.888,
+        35.564
+      ]
+    ]
+  },
+  "Sin el-Fil": {
+    "area": "Metn",
+    "aliases": [
+      "سن الفيل",
+      "sin el fil",
+      "sin el-fil"
+    ],
+    "path": [
+      [
+        33.874,
+        35.535
+      ],
+      [
+        33.871,
+        35.542
+      ]
+    ]
+  },
+  "Galerie Semaan": {
+    "area": "Baabda",
+    "aliases": [
+      "غاليري سمعان",
+      "galerie semaan"
+    ],
+    "path": [
+      [
+        33.864,
+        35.524
+      ],
+      [
+        33.862,
+        35.529
+      ]
+    ]
+  },
+  "Hazmieh": {
+    "area": "Baabda",
+    "aliases": [
+      "الحازمية",
+      "الحازميه",
+      "hazmieh"
+    ],
+    "path": [
+      [
+        33.858,
+        35.537
+      ],
+      [
+        33.854,
+        35.544
+      ]
+    ]
+  },
+  "Baabda presidential palace road": {
+    "area": "Baabda",
+    "aliases": [
+      "القصر الجمهوري",
+      "بعبدا",
+      "baabda",
+      "presidential palace"
+    ],
+    "path": [
+      [
+        33.84,
+        35.544
+      ],
+      [
+        33.837,
+        35.55
+      ]
+    ]
+  },
+  "Hadath": {
+    "area": "Baabda",
+    "aliases": [
+      "الحدث",
+      "hadath",
+      "hadeth"
+    ],
+    "path": [
+      [
+        33.838,
+        35.53
+      ],
+      [
+        33.834,
+        35.535
+      ]
+    ]
+  },
+  "Lebanese University (Hadath)": {
+    "area": "Baabda",
+    "aliases": [
+      "الجامعة اللبنانية",
+      "lebanese university"
+    ],
+    "path": [
+      [
+        33.829,
+        35.524
+      ],
+      [
+        33.825,
+        35.53
+      ]
+    ]
+  },
+  "Mkalles roundabout": {
+    "area": "Metn",
+    "aliases": [
+      "المكلس",
+      "مستديرة المكلس",
+      "mkalles"
+    ],
+    "path": [
+      [
+        33.864,
+        35.55
+      ],
+      [
+        33.862,
+        35.554
+      ]
+    ]
+  },
+  "Sassine / Achrafieh": {
+    "area": "Beirut",
+    "aliases": [
+      "ساسين",
+      "الأشرفية",
+      "الاشرفية",
+      "achrafieh",
+      "sassine"
+    ],
+    "path": [
+      [
+        33.8875,
+        35.52
+      ],
+      [
+        33.8855,
+        35.524
+      ]
+    ]
+  },
+  "Barbir": {
+    "area": "Beirut",
+    "aliases": [
+      "البربير",
+      "طريق البربير",
+      "barbir"
+    ],
+    "path": [
+      [
+        33.88,
+        35.499
+      ],
+      [
+        33.879,
+        35.503
+      ]
+    ]
+  },
+  "Tariq al-Jdideh": {
+    "area": "Beirut",
+    "aliases": [
+      "طريق الجديدة",
+      "tariq el jdideh",
+      "tariq al-jdideh"
+    ],
+    "path": [
+      [
+        33.872,
+        35.496
+      ],
+      [
+        33.869,
+        35.5
+      ]
+    ]
+  },
+  "Verdun": {
+    "area": "Beirut",
+    "aliases": [
+      "فردان",
+      "verdun"
+    ],
+    "path": [
+      [
+        33.886,
+        35.483
+      ],
+      [
+        33.884,
+        35.488
+      ]
+    ]
+  },
+  "Manara / Corniche": {
+    "area": "Beirut",
+    "aliases": [
+      "المنارة",
+      "الكورنيش البحري",
+      "كورنيش المنارة",
+      "manara",
+      "corniche"
+    ],
+    "path": [
+      [
+        33.899,
+        35.472
+      ],
+      [
+        33.896,
+        35.479
+      ]
+    ]
+  },
+  "Haret Hreik": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "حارة حريك",
+      "haret hreik"
+    ],
+    "path": [
+      [
+        33.853,
+        35.504
+      ],
+      [
+        33.849,
+        35.507
+      ]
+    ]
+  },
+  "Ghobeiry": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "الغبيري",
+      "ghobeiry"
+    ],
+    "path": [
+      [
+        33.862,
+        35.498
+      ],
+      [
+        33.858,
+        35.501
+      ]
+    ]
+  },
+  "Dahieh (southern suburbs)": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "الضاحية الجنوبية",
+      "الضاحية",
+      "dahieh",
+      "southern suburbs"
+    ],
+    "path": [
+      [
+        33.855,
+        35.5
+      ],
+      [
+        33.848,
+        35.505
+      ]
+    ]
+  },
+  "Sayyad roundabout": {
+    "area": "Baabda",
+    "aliases": [
+      "مستديرة الصياد",
+      "الصياد",
+      "sayyad"
+    ],
+    "path": [
+      [
+        33.846,
+        35.53
+      ],
+      [
+        33.844,
+        35.533
+      ]
+    ]
+  },
+  "Costa Brava road": {
+    "area": "Aley",
+    "aliases": [
+      "الكوستا برافا",
+      "الكوستابرافا",
+      "كوستا برافا",
+      "costa brava"
+    ],
+    "path": [
+      [
+        33.813,
+        35.483
+      ],
+      [
+        33.807,
+        35.481
+      ]
+    ]
+  },
+  "Zahrani junction": {
+    "area": "Sidon",
+    "aliases": [
+      "الزهراني",
+      "مفرق الزهراني",
+      "zahrani"
+    ],
+    "path": [
+      [
+        33.495,
+        35.35
+      ],
+      [
+        33.49,
+        35.356
+      ]
+    ]
+  },
+  "Jnah": {
+    "area": "Beirut",
+    "aliases": [
+      "الجناح",
+      "jnah"
+    ],
+    "path": [
+      [
+        33.865,
+        35.484
+      ],
+      [
+        33.86,
+        35.486
+      ]
+    ]
+  },
+  "Sabra": {
+    "area": "Beirut",
+    "aliases": [
+      "صبرا",
+      "sabra"
+    ],
+    "path": [
+      [
+        33.868,
+        35.495
+      ],
+      [
+        33.865,
+        35.496
+      ]
+    ]
+  },
+  "Furn el-Chebbak": {
+    "area": "Baabda",
+    "aliases": [
+      "فرن الشباك",
+      "furn el chebbak"
+    ],
+    "path": [
+      [
+        33.871,
+        35.526
+      ],
+      [
+        33.868,
+        35.53
+      ]
+    ]
+  },
+  "Nahr el-Kalb": {
+    "area": "Keserwan",
+    "aliases": [
+      "نهر الكلب",
+      "nahr el kalb"
+    ],
+    "path": [
+      [
+        33.956,
+        35.595
+      ],
+      [
+        33.952,
+        35.598
+      ]
+    ]
+  },
+  "Kfar Tebnit roundabout": {
+    "area": "Nabatieh",
+    "aliases": [
+      "كفرتبنيت",
+      "دوار كفرتبنيت"
+    ],
+    "path": [
+      [
+        33.37,
+        35.507
+      ],
+      [
+        33.368,
+        35.511
+      ]
+    ]
   }
 }
