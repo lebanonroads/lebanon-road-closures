@@ -1,53 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:58:39Z",
+  "generated_at": "2026-12-15T23:03:39Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "bechara-el-khoury-2026-12-15T1838",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-15T18:38:33Z",
-      "note": "Bechara el-Khoury road blocked by protesters.",
-      "note_ar": "قطع طريق بشارة الخوري.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203648"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209381"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209383"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
-        ]
-      ],
-      "last": "2026-12-15T18:56:42Z",
-      "photo": {
-        "src": "photos/nabatiehchannel-209383.jpg",
-        "url": "https://t.me/nabatiehchannel/209383"
-      },
-      "checked": "2026-12-15T21:58:40Z",
-      "checks": 1,
-      "since": "2026-12-15T21:58:40Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
