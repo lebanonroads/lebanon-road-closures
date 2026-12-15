@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-15T18:18:42Z",
+  "generated_at": "2026-12-15T18:43:41Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "bechara-el-khoury-2026-12-15T1838",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-15T18:38:33Z",
+      "note": "قطع طريق بشارة الخوري",
+      "note_ar": "قطع طريق بشارة الخوري",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203648"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209381"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ],
+      "last": "2026-12-15T18:38:48Z"
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-15T1715",
       "spot": "Ring Bridge (Fouad Chehab)",
@@ -93,87 +128,6 @@
           35.488
         ]
       ]
-    },
-    {
-      "id": "ouzai-road-2026-12-15T1134",
-      "spot": "Ouzai road",
-      "name": "Ouzai road",
-      "name_ar": "طريق الأوزاعي",
-      "area": "Beirut southern suburbs",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-15T11:34:32Z",
-      "note": "Traffic control: partial closure at the Madoura roundabout from Ouzai toward Khaldeh.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203596"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209331"
-        }
-      ],
-      "path": [
-        [
-          33.854,
-          35.481
-        ],
-        [
-          33.833,
-          35.485
-        ]
-      ],
-      "note_ar": "التحكم المروري: قطع السير جزئيًا عند المدورة من الأوزاعي باتجاه خلدة.",
-      "last": "2026-12-15T12:44:00Z",
-      "since": "2026-12-15T17:43:01Z",
-      "checked": "2026-12-15T17:43:01Z",
-      "checks": 1,
-      "traffic_check": "clear"
-    },
-    {
-      "id": "adlieh-beit-al-mohami-20261215",
-      "name": "Road to the Lawyers' House (Beit al-Mohami), Adlieh",
-      "name_ar": "الطريق المؤدية إلى بيت المحامي - الملّالات",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Army closure ahead of a rally at the Justice Ministry",
-      "t": "2026-12-15T10:32:00Z",
-      "note": "Army closed the road to the Lawyers' House ahead of the Justice Palace sit-in; one lane open toward the tunnel.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203590"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203608"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209334"
-        }
-      ],
-      "path": [
-        [
-          33.88,
-          35.512
-        ],
-        [
-          33.877,
-          35.515
-        ]
-      ],
-      "spot": "Justice Palace / Adlieh / Beit al-Mohami",
-      "note_ar": "الجيش أقفل الطريق المؤدية إلى بيت المحامي قبيل الاعتصام أمام قصر العدل، مع إبقاء مسلك واحد باتجاه النفق.",
-      "precision": "spot",
-      "since": "2026-12-15T17:43:01Z",
-      "checked": "2026-12-15T17:43:01Z",
-      "checks": 1,
-      "traffic_check": "clear"
     }
   ]
 }

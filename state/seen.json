@@ -1,7 +1,7 @@
 {
   "telegram": {
-    "bintjbeilnews": 203647,
-    "nabatiehchannel": 209380
+    "bintjbeilnews": 203649,
+    "nabatiehchannel": 209381
   },
   "rss": [
     "https://www.lbcgroup.tv/news/world-news/972658/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
@@ -104,7 +104,8 @@
     "https://www.lbcgroup.tv/news/news-reports/972753/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/news-reports/972756/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/news-reports/972755/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-    "https://www.lbcgroup.tv/news/lebanon-security/972757/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
+    "https://www.lbcgroup.tv/news/lebanon-security/972757/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+    "https://www.lbcgroup.tv/news/news-reports/972758/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
   ],
   "errors": {}
 }
