@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:38:40Z",
+  "generated_at": "2026-12-15T21:03:40Z",
   "window_hours": 12,
   "entries": [
     {
@@ -78,52 +78,6 @@
         "src": "photos/nabatiehchannel-209383.jpg",
         "url": "https://t.me/nabatiehchannel/209383"
       }
-    },
-    {
-      "id": "salim-salam-road-and-tunnel-2026-12-15T1702",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "طريق ونفق سليم سلام",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-15T17:02:07Z",
-      "note": "Salim Salam road blocked near Kabalan carpets.",
-      "note_ar": "قطع طريق سليم سلام قرب قبلان للسجاد.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209361"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203635"
-        },
-        {
-          "name": "LBCI",
-          "url": "https://www.lbcgroup.tv/news/latest-news/972745/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "checked": "2026-12-15T20:03:39Z",
-      "checks": 1,
-      "since": "2026-12-15T20:03:39Z",
-      "traffic_check": "none"
     }
   ]
 }
