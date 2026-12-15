@@ -417,21 +417,26 @@ def main() -> int:
     gaz = load(GAZ, {})
     seen = load(SEEN, {"telegram": {}, "rss": []})
 
-    posts = []
+    posts, errors = [], {}
     for ch, label in TELEGRAM.items():
         try:
             posts += fetch_telegram(ch, label, seen["telegram"])
         except Exception as exc:  # one bad source should not stop the others
             print(f"telegram {ch}: {exc}", file=sys.stderr)
+            errors[ch] = str(exc)[:200]
     for url, label in RSS:
         try:
             posts += fetch_rss(url, label, seen["rss"])
         except Exception as exc:
             print(f"rss {url}: {exc}", file=sys.stderr)
+            errors[label] = str(exc)[:200]
     try:
         posts += fetch_nna(seen)
     except Exception as exc:
         print(f"nna: {exc}", file=sys.stderr)
+        errors["NNA"] = str(exc)[:200]
+    # kept in seen.json so a failing source is visible without opening the Actions log
+    seen["errors"] = errors
     by_src = {}
     for p_ in posts:
         by_src[p_["source"]] = by_src.get(p_["source"], 0) + 1
