@@ -1,12 +1,19 @@
 name: Scan road closures
 
+# GitHub's own schedule for short intervals is unreliable (runs are often skipped), so this job
+# loops by itself: it scans every ~5 minutes for almost 6 hours (the job limit), then starts the
+# next run of itself. The hourly schedule only restarts the loop if it ever stops. Free on public repos.
 on:
   schedule:
-    - cron: "*/5 * * * *"   # GitHub runs this roughly every 5-15 minutes
+    - cron: "7 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/scan.yml]
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: scan
@@ -15,7 +22,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,15 +31,28 @@ jobs:
           cache: pip
           cache-dependency-path: scanner/requirements.txt
       - run: pip install -r scanner/requirements.txt
-      - name: Build place list if missing
-        run: |
-          if [ "$(stat -c%s scanner/places.json)" -lt 100 ]; then python scanner/build_places.py || echo "place list build failed; will retry next run"; fi
-      - run: python scanner/scan.py
-      - name: Commit changes
+      - name: Scan every 5 minutes
         run: |
           git config user.name "road-closures-bot"
           git config user.email "road-closures-bot@users.noreply.github.com"
-          git add docs/data.json state/seen.json state/unmatched.json scanner/places.json
-          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "Update road closures"
-          git pull --rebase && git push
+          end=$(( $(date +%s) + 345*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            start=$(date +%s)
+            # pick up edits from the hourly review first
+            git pull -q --rebase || { git rebase --abort 2>/dev/null; git reset -q --hard origin/main; }
+            if [ "$(stat -c%s scanner/places.json)" -lt 100 ]; then
+              python scanner/build_places.py || echo "place list build failed; will retry next round"
+            fi
+            python scanner/scan.py || echo "scan failed; will retry next round"
+            git add docs/data.json state/seen.json state/unmatched.json scanner/places.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Update road closures"
+              git pull -q --rebase && git push -q || { echo "push failed; resetting"; git rebase --abort 2>/dev/null; git reset -q --hard origin/main; }
+            fi
+            sleep $(( 300 - ($(date +%s) - start) > 30 ? 300 - ($(date +%s) - start) : 30 ))
+          done
+      - name: Start the next run
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run scan.yml --ref main
