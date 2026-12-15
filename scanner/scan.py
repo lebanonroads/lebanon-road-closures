@@ -175,6 +175,12 @@ JAM_RE = re.compile(
     r"زحمة|زحمه|ازدحام|اكتظاظ|حركة (?:ال)?(?:مرور|سير) كثيفة|كثافة (?:في )?(?:ال)?سير|(?:ال)?سير بطيء|"
     r"heavy traffic|congestion|traffic jam|gridlock", re.I)
 TRAFFIC_WINDOW = timedelta(hours=2)
+REOPEN_WINDOW = timedelta(hours=1)  # a reopened road shows green for an hour, then leaves the map
+
+
+def fresh(e: dict) -> bool:
+    age = now() - parse_iso(e["t"])
+    return age < {"traffic": TRAFFIC_WINDOW, "reopened": REOPEN_WINDOW}.get(e.get("status"), WINDOW)
 CONFIRM_RE = re.compile(
     r"التحكم المروري|غرفة التحكم|الجيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
@@ -482,9 +488,7 @@ def main() -> int:
 
     cutoff = now() - WINDOW
     posts = [p for p in posts if parse_iso(p["time"]) >= cutoff and ROAD_WORDS.search(p["text"])]
-    tcut = now() - TRAFFIC_WINDOW
-    entries = [e for e in data.get("entries", [])
-               if parse_iso(e["t"]) >= (tcut if e.get("status") == "traffic" else cutoff)]
+    entries = [e for e in data.get("entries", []) if fresh(e)]
     changed = len(entries) != len(data.get("entries", []))
     print(f"{len(posts)} new road-related posts")
 
@@ -495,6 +499,9 @@ def main() -> int:
         changed |= apply_findings(entries, post, findings)
         if miss:
             unmatched.append(post)
+    kept = [e for e in entries if fresh(e)]  # e.g. a reopening reported more than an hour late
+    changed |= len(kept) != len(entries)
+    entries = kept
     unmatched = [p for p in unmatched if parse_iso(p["time"]) >= cutoff][-200:]
     save(UNMATCHED, unmatched)
     prune_photos(entries)
