@@ -1,44 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:54:24Z",
+  "generated_at": "2026-12-16T13:59:21Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "ouzai-road-2026-12-16T0958",
-      "spot": "Ouzai road",
-      "name": "Ouzai road",
-      "name_ar": "الأوزاعي",
-      "area": "Beirut southern suburbs",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-16T09:58:25Z",
-      "note": "Ouzai road has been cut.",
-      "note_ar": "قطع طريق الاوزاعي",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209429"
-        }
-      ],
-      "path": [
-        [
-          33.854,
-          35.481
-        ],
-        [
-          33.833,
-          35.485
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-209429.jpg",
-        "url": "https://t.me/nabatiehchannel/209429"
-      },
-      "checked": "2026-12-16T12:59:21Z",
-      "checks": 1,
-      "since": "2026-12-16T12:59:21Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
