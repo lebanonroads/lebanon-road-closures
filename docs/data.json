@@ -1,83 +1,131 @@
 {
-  "generated_at": "2026-12-16T19:59:31Z",
-  "window_hours": 12,
-  "entries": [
+ "generated_at": "2026-12-16T19:59:31Z",
+ "window_hours": 12,
+ "entries": [
+  {
+   "id": "ring-bridge-fouad-chehab-2026-12-16T1748",
+   "spot": "Ring Bridge (Fouad Chehab)",
+   "name": "Ring Bridge (Fouad Chehab)",
+   "name_ar": "جسر الرينغ",
+   "area": "Beirut",
+   "status": "closed",
+   "confirmed": false,
+   "cause": "Protest",
+   "precision": "spot",
+   "t": "2026-12-16T17:48:29Z",
+   "note": "The Ring Bridge was blocked in both directions.",
+   "note_ar": "قطع جسر الرينغ بالاتجاهين.",
+   "sources": [
     {
-      "id": "ring-bridge-fouad-chehab-2026-12-16T1748",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-16T17:48:29Z",
-      "note": "The Ring Bridge was blocked.",
-      "note_ar": "قطع جسر الرينغ.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203755"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ]
+     "name": "Bint Jbeil News (Telegram)",
+     "url": "https://t.me/bintjbeilnews/203755"
     },
     {
-      "id": "salim-salam-road-and-tunnel-2026-12-16T1723",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-16T17:23:07Z",
-      "note": "Protesters blocked the Salim Salam bridge in both directions.",
-      "note_ar": "محتجون يقطعون جسر سليم سلام بالاتجاهين ضمن الحراك الشعبي.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209488"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203753"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "last": "2026-12-16T17:30:59Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-203753.jpg",
-        "url": "https://t.me/bintjbeilnews/203753"
-      }
+     "name": "Bint Jbeil News (Telegram)",
+     "url": "https://t.me/bintjbeilnews/203761"
+    },
+    {
+     "name": "Nabatieh Online (Telegram)",
+     "url": "https://t.me/nabatiehchannel/209494"
     }
-  ]
+   ],
+   "path": [
+    [
+     33.8955,
+     35.4975
+    ],
+    [
+     33.8945,
+     35.504
+    ],
+    [
+     33.8925,
+     35.509
+    ]
+   ],
+   "last": "2026-12-16T18:48:00Z"
+  },
+  {
+   "id": "salim-salam-road-and-tunnel-2026-12-16T1723",
+   "spot": "Salim Salam road and tunnel",
+   "name": "Salim Salam road and tunnel",
+   "name_ar": "سليم سلام",
+   "area": "Beirut",
+   "status": "closed",
+   "confirmed": false,
+   "cause": "Protest",
+   "precision": "spot",
+   "t": "2026-12-16T17:23:07Z",
+   "note": "Protesters blocked the Salim Salam bridge in both directions.",
+   "note_ar": "محتجون يقطعون جسر سليم سلام بالاتجاهين ضمن الحراك الشعبي.",
+   "sources": [
+    {
+     "name": "Nabatieh Online (Telegram)",
+     "url": "https://t.me/nabatiehchannel/209488"
+    },
+    {
+     "name": "Bint Jbeil News (Telegram)",
+     "url": "https://t.me/bintjbeilnews/203753"
+    },
+    {
+     "name": "Nabatieh Online (Telegram)",
+     "url": "https://t.me/nabatiehchannel/209494"
+    }
+   ],
+   "path": [
+    [
+     33.893,
+     35.493
+    ],
+    [
+     33.884,
+     35.4905
+    ],
+    [
+     33.877,
+     35.488
+    ]
+   ],
+   "last": "2026-12-16T18:48:00Z",
+   "photo": {
+    "src": "photos/bintjbeilnews-203753.jpg",
+    "url": "https://t.me/bintjbeilnews/203753"
+   }
+  },
+  {
+   "id": "bechara-el-khoury-2026-12-16T1836",
+   "spot": "Bechara el-Khoury",
+   "name": "Bechara el-Khoury",
+   "name_ar": "بشارة الخوري",
+   "area": "Beirut",
+   "status": "closed",
+   "confirmed": false,
+   "cause": "Protest",
+   "precision": "spot",
+   "t": "2026-12-16T18:36:00Z",
+   "last": "2026-12-16T18:48:00Z",
+   "note": "The Finance Ministry ramp to Bechara el-Khoury, under the Ring Bridge, was blocked.",
+   "note_ar": "قطع أول طلعة المالية باتجاه بشارة الخوري أسفل جسر الرينغ.",
+   "sources": [
+    {
+     "name": "Bint Jbeil News (Telegram)",
+     "url": "https://t.me/bintjbeilnews/203761"
+    },
+    {
+     "name": "Nabatieh Online (Telegram)",
+     "url": "https://t.me/nabatiehchannel/209494"
+    }
+   ],
+   "path": [
+    [
+     33.889,
+     35.506
+    ],
+    [
+     33.88,
+     35.509
+    ]
+   ]
+  }
+ ]
 }
