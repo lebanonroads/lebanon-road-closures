@@ -7,13 +7,13 @@
       "spot": "Karantina - Jal El Dib road#traffic",
       "name": "Karantina - Jal El Dib road",
       "name_ar": "الكرنتينا - جل الديب",
-      "area": "",
+      "area": "Beirut - Metn",
       "status": "traffic",
       "confirmed": false,
       "cause": "Traffic",
       "precision": "between towns",
       "t": "2026-12-16T15:16:03Z",
-      "note": "زحمة سير من الصيفي باتجاه الكرنتينا وصولا الى جل الديب",
+      "note": "Heavy traffic from Saifi toward Karantina, all the way to Jal El Dib.",
       "note_ar": "زحمة سير من الصيفي باتجاه الكرنتينا وصولا الى جل الديب",
       "sources": [
         {
