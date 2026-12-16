@@ -144,5 +144,7 @@
     "https://www.lbcgroup.tv/news/world/972793/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/newspaper-secrets/972795/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
   ],
-  "errors": {}
+  "errors": {
+    "LBCI": "503 Server Error: Service Unavailable for url: https://www.lbcgroup.tv/Rss/latest-news/ar"
+  }
 }
