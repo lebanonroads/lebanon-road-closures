@@ -150,5 +150,7 @@
     "https://www.lbcgroup.tv/news/world-news/972800/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/world-news/972801/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
   ],
-  "errors": {}
+  "errors": {
+    "LBCI": "HTTPSConnectionPool(host='www.lbcgroup.tv', port=443): Read timed out. (read timeout=30)"
+  }
 }
