@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-16T17:34:35Z",
+  "generated_at": "2026-12-16T17:49:34Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-16T1748",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-16T17:48:29Z",
+      "note": "قطع جسر الرينغ",
+      "note_ar": "قطع جسر الرينغ",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203755"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-16T1723",
       "spot": "Salim Salam road and tunnel",
