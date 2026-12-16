@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:24:31Z",
+  "generated_at": "2026-12-16T20:34:31Z",
   "window_hours": 12,
   "entries": [
     {
@@ -9,11 +9,11 @@
       "name_ar": "بشارة الخوري",
       "area": "Beirut",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-16T18:36:00Z",
-      "last": "2026-12-16T18:48:00Z",
+      "last": "2026-12-16T20:32:06Z",
       "note": "The Finance Ministry ramp to Bechara el-Khoury, under the Ring Bridge, was blocked.",
       "note_ar": "قطع أول طلعة المالية باتجاه بشارة الخوري أسفل جسر الرينغ.",
       "sources": [
@@ -24,6 +24,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/209494"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209498"
         }
       ],
       "path": [
