@@ -1,6 +1,6 @@
 {
   "telegram": {
-    "bintjbeilnews": 203682,
+    "bintjbeilnews": 203683,
     "nabatiehchannel": 209427
   },
   "rss": [
@@ -149,9 +149,8 @@
     "https://www.lbcgroup.tv/news/latest-news/972799/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/world-news/972800/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
     "https://www.lbcgroup.tv/news/world-news/972801/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-    "https://www.lbcgroup.tv/news/world-news/972802/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
+    "https://www.lbcgroup.tv/news/world-news/972802/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+    "https://www.lbcgroup.tv/news/lebanon/972803/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss"
   ],
-  "errors": {
-    "LBCI": "HTTPSConnectionPool(host='www.lbcgroup.tv', port=443): Read timed out. (read timeout=30)"
-  }
+  "errors": {}
 }
