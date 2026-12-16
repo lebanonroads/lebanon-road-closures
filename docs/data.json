@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-16T14:49:22Z",
+  "generated_at": "2026-12-16T15:19:20Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "karantina-jal-el-dib-road-traffic-2026-12-16T1516",
+      "spot": "Karantina - Jal El Dib road#traffic",
+      "name": "Karantina - Jal El Dib road",
+      "name_ar": "الكرنتينا - جل الديب",
+      "area": "",
+      "status": "traffic",
+      "confirmed": false,
+      "cause": "Traffic",
+      "precision": "between towns",
+      "t": "2026-12-16T15:16:03Z",
+      "note": "زحمة سير من الصيفي باتجاه الكرنتينا وصولا الى جل الديب",
+      "note_ar": "زحمة سير من الصيفي باتجاه الكرنتينا وصولا الى جل الديب",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209470"
+        }
+      ],
+      "path": [
+        [
+          33.89984,
+          35.53218
+        ],
+        [
+          33.90854,
+          35.58187
+        ]
+      ]
+    }
+  ]
 }
