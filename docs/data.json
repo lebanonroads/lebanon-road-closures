@@ -1,5 +1,40 @@
 {
-  "generated_at": "2026-12-16T09:40:06Z",
+  "generated_at": "2026-12-16T09:59:07Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "ouzai-road-2026-12-16T0958",
+      "spot": "Ouzai road",
+      "name": "Ouzai road",
+      "name_ar": "الأوزاعي",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-16T09:58:25Z",
+      "note": "قطع طريق الاوزاعي",
+      "note_ar": "قطع طريق الاوزاعي",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209429"
+        }
+      ],
+      "path": [
+        [
+          33.854,
+          35.481
+        ],
+        [
+          33.833,
+          35.485
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-209429.jpg",
+        "url": "https://t.me/nabatiehchannel/209429"
+      }
+    }
+  ]
 }
