@@ -1,7 +1,50 @@
 {
-  "generated_at": "2026-12-17T21:16:05Z",
+  "generated_at": "2026-12-17T21:31:05Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-17T2127",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-17T21:27:56Z",
+      "note": "مراسل الجديد: مناصرو حزب الله يقطعون جسر الرينغ بالتزامن مع إطلاق رشقات نارية",
+      "note_ar": "مراسل الجديد: مناصرو حزب الله يقطعون جسر الرينغ بالتزامن مع إطلاق رشقات نارية",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209579"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203853"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-209579.jpg",
+        "url": "https://t.me/nabatiehchannel/209579"
+      },
+      "last": "2026-12-17T21:28:02Z"
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-17T2112",
       "spot": "Salim Salam road and tunnel",
