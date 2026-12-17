@@ -13,7 +13,7 @@
       "cause": "Traffic",
       "precision": "spot",
       "t": "2026-12-17T15:10:38Z",
-      "note": "زحمة سير خانقة على طريق الأوزاعي باتجاه خلدة",
+      "note": "Heavy traffic on Ouzai road towards Khaldeh.",
       "note_ar": "زحمة سير خانقة على طريق الأوزاعي باتجاه خلدة",
       "sources": [
         {
@@ -29,36 +29,6 @@
         [
           33.833,
           35.485
-        ]
-      ]
-    },
-    {
-      "id": "khaldeh-traffic-2026-12-17T1510",
-      "spot": "Khaldeh#traffic",
-      "name": "Khaldeh",
-      "name_ar": "خلدة",
-      "area": "Aley",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-17T15:10:38Z",
-      "note": "زحمة سير خانقة على طريق الأوزاعي باتجاه خلدة",
-      "note_ar": "زحمة سير خانقة على طريق الأوزاعي باتجاه خلدة",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209546"
-        }
-      ],
-      "path": [
-        [
-          33.788,
-          35.478
-        ],
-        [
-          33.775,
-          35.474
         ]
       ]
     }
