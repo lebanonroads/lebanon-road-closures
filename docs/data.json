@@ -3,18 +3,18 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "beirut-place-33-897-35-477-2026-12-17T2222",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
+      "id": "grand-serail-riad-al-solh-2026-12-17T2222",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السرايا الحكومي / رياض الصلح",
+      "area": "Beirut",
       "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
-      "precision": "town",
+      "precision": "spot",
       "t": "2026-12-17T22:22:02Z",
-      "note": "Placed at the town centre; the exact road is not known. 🚨إعادة فتح الطرقات وعودة الهدوء إلى محيط السرايا الحكومي في وسط بيروت",
-      "note_ar": "🚨إعادة فتح الطرقات وعودة الهدوء إلى محيط السرايا الحكومي في وسط بيروت",
+      "note": "Roads around the Grand Serail in downtown Beirut reopened and calm returned.",
+      "note_ar": "إعادة فتح الطرقات وعودة الهدوء إلى محيط السرايا الحكومي في وسط بيروت.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -23,12 +23,12 @@
       ],
       "path": [
         [
-          33.89712,
-          35.47723
+          33.897,
+          35.501
         ],
         [
-          33.89472,
-          35.47963
+          33.8955,
+          35.505
         ]
       ]
     },
