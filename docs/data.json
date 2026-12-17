@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:05:42Z",
+  "generated_at": "2026-12-17T17:10:45Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "ouzai-road-traffic-2026-12-17T1510",
-      "spot": "Ouzai road#traffic",
-      "name": "Ouzai road",
-      "name_ar": "الأوزاعي",
-      "area": "Beirut southern suburbs",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-17T15:10:38Z",
-      "note": "Heavy traffic on Ouzai road towards Khaldeh.",
-      "note_ar": "زحمة سير خانقة على طريق الأوزاعي باتجاه خلدة",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209546"
-        }
-      ],
-      "path": [
-        [
-          33.854,
-          35.481
-        ],
-        [
-          33.833,
-          35.485
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
