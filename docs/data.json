@@ -1,53 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:29:42Z",
+  "generated_at": "2026-12-17T00:34:42Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "bechara-el-khoury-2026-12-16T1836",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-16T18:36:00Z",
-      "last": "2026-12-16T20:32:06Z",
-      "note": "The Finance Ministry ramp to Bechara el-Khoury, under the Ring Bridge, was blocked.",
-      "note_ar": "قطع أول طلعة المالية باتجاه بشارة الخوري أسفل جسر الرينغ.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203761"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209494"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209498"
-        },
-        {
-          "name": "LBCI (NNA)",
-          "url": "https://www.lbcgroup.tv/news/latest-news/972951/title/ar"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
-        ]
-      ],
-      "checked": "2026-12-16T23:34:41Z",
-      "checks": 1,
-      "since": "2026-12-16T23:34:41Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
