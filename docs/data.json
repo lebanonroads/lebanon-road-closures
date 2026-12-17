@@ -1,40 +1,5 @@
 {
   "generated_at": "2026-12-17T10:00:29Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "costa-brava-road-2026-12-17T0925",
-      "spot": "Costa Brava road",
-      "name": "Costa Brava road",
-      "name_ar": "الكوستا برافا",
-      "area": "Aley",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-17T09:25:19Z",
-      "note": "هذه حقيقة إقفال مكب الكوستابرافا",
-      "note_ar": "هذه حقيقة إقفال مكب الكوستابرافا",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209512"
-        }
-      ],
-      "path": [
-        [
-          33.813,
-          35.483
-        ],
-        [
-          33.807,
-          35.481
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-209512.jpg",
-        "url": "https://t.me/nabatiehchannel/209512"
-      }
-    }
-  ]
+  "entries": []
 }
