@@ -1,14 +1,44 @@
 {
-  "generated_at": "2026-12-18T19:47:19Z",
+  "generated_at": "2026-12-18T20:08:38Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-18T2006",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-18T20:06:03Z",
+      "note": "🚨عودة الهدوء إلى محيط السراي الحكومي وجميع الطرقات سالكة في بيروت",
+      "note_ar": "🚨عودة الهدوء إلى محيط السراي الحكومي وجميع الطرقات سالكة في بيروت",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209682"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "sodeco-2026-12-18T1703",
       "spot": "Sodeco",
       "name": "Sodeco",
       "name_ar": "السوديكو",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Security closure near protest",
       "precision": "spot",
@@ -30,7 +60,11 @@
           33.8865,
           35.5135
         ]
-      ]
+      ],
+      "checked": "2026-12-18T20:08:38Z",
+      "checks": 1,
+      "since": "2026-12-18T20:08:38Z",
+      "traffic_check": "none"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-18T1637",
