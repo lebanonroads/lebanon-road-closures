@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:33:38Z",
+  "generated_at": "2026-12-18T20:48:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -64,49 +64,6 @@
       "checked": "2026-12-18T20:08:38Z",
       "checks": 1,
       "since": "2026-12-18T20:08:38Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "ring-bridge-fouad-chehab-2026-12-18T1637",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-18T16:37:04Z",
-      "note": "Protesters blocked the Ring Bridge.",
-      "note_ar": "قطع جسر الرينغ من قبل محتجين.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209638"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203910"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "last": "2026-12-18T16:44:59Z",
-      "checked": "2026-12-18T19:47:19Z",
-      "checks": 1,
-      "since": "2026-12-18T19:47:19Z",
       "traffic_check": "none"
     }
   ]
