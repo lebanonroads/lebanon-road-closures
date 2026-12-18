@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-18T17:12:03Z",
+  "generated_at": "2026-12-18T17:42:01Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "sodeco-2026-12-18T1703",
+      "spot": "Sodeco",
+      "name": "Sodeco",
+      "name_ar": "السوديكو",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Security closure near protest",
+      "precision": "spot",
+      "t": "2026-12-18T17:03:59Z",
+      "note": "The army closed the road towards Sodeco amid the Ring protest.",
+      "note_ar": "الجيش يغلق الطريق باتجاه السوديكو.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203913"
+        }
+      ],
+      "path": [
+        [
+          33.8925,
+          35.509
+        ],
+        [
+          33.8865,
+          35.5135
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-18T1637",
       "spot": "Ring Bridge (Fouad Chehab)",
@@ -40,36 +70,6 @@
         ]
       ],
       "last": "2026-12-18T16:44:59Z"
-    },
-    {
-      "id": "sodeco-2026-12-18T1703",
-      "spot": "Sodeco",
-      "name": "Sodeco",
-      "name_ar": "السوديكو",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Security closure near protest",
-      "precision": "spot",
-      "t": "2026-12-18T17:03:59Z",
-      "note": "The army closed the road towards Sodeco amid the Ring protest.",
-      "note_ar": "الجيش يغلق الطريق باتجاه السوديكو.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/203913"
-        }
-      ],
-      "path": [
-        [
-          33.8925,
-          35.509
-        ],
-        [
-          33.8865,
-          35.5135
-        ]
-      ]
     }
   ]
 }
