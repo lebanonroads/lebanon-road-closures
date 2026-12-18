@@ -1,96 +1,96 @@
 {
- "generated_at": "2026-12-18T11:11:47Z",
- "window_hours": 12,
- "entries": [
-  {
-   "id": "cola-roundabout-traffic-2026-12-18T1043",
-   "spot": "Cola roundabout#traffic",
-   "name": "Cola roundabout",
-   "name_ar": "الكولا",
-   "area": "Beirut",
-   "status": "traffic",
-   "confirmed": true,
-   "cause": "Traffic",
-   "precision": "spot",
-   "t": "2026-12-18T10:43:41Z",
-   "note": "TMC reports heavy traffic at the Cola roundabout.",
-   "note_ar": "التحكم المروري: حركة المرور كثيفة على مستديرة الكولا.",
-   "sources": [
+  "generated_at": "2026-12-18T11:41:45Z",
+  "window_hours": 12,
+  "entries": [
     {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209617"
-    }
-   ],
-   "path": [
-    [
-     33.8795,
-     35.493
-    ],
-    [
-     33.878,
-     35.495
-    ]
-   ]
-  },
-  {
-   "id": "corniche-al-mazraa-traffic-2026-12-18T1043",
-   "spot": "Corniche al-Mazraa#traffic",
-   "name": "Corniche al-Mazraa",
-   "name_ar": "كورنيش المزرعة",
-   "area": "Beirut",
-   "status": "traffic",
-   "confirmed": true,
-   "cause": "Traffic",
-   "precision": "spot",
-   "t": "2026-12-18T10:43:41Z",
-   "note": "TMC reports heavy traffic on Corniche al-Mazraa in both directions.",
-   "note_ar": "التحكم المروري: حركة المرور كثيفة على كورنيش المزرعة بالاتجاهين.",
-   "sources": [
+      "id": "cola-roundabout-traffic-2026-12-18T1043",
+      "spot": "Cola roundabout#traffic",
+      "name": "Cola roundabout",
+      "name_ar": "الكولا",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-18T10:43:41Z",
+      "note": "TMC reports heavy traffic at the Cola roundabout.",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على مستديرة الكولا.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209617"
+        }
+      ],
+      "path": [
+        [
+          33.8795,
+          35.493
+        ],
+        [
+          33.878,
+          35.495
+        ]
+      ]
+    },
     {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209617"
-    }
-   ],
-   "path": [
-    [
-     33.883,
-     35.49
-    ],
-    [
-     33.8805,
-     35.505
-    ]
-   ]
-  },
-  {
-   "id": "sin-el-fil-traffic-2026-12-18T1043",
-   "spot": "Sin el-Fil#traffic",
-   "name": "Sin el-Fil",
-   "name_ar": "سن الفيل",
-   "area": "Metn",
-   "status": "traffic",
-   "confirmed": true,
-   "cause": "Traffic",
-   "precision": "spot",
-   "t": "2026-12-18T10:43:41Z",
-   "note": "TMC reports heavy traffic at Sin el-Fil boulevard.",
-   "note_ar": "التحكم المروري: حركة المرور كثيفة عند بولفار سن الفيل.",
-   "sources": [
+      "id": "corniche-al-mazraa-traffic-2026-12-18T1043",
+      "spot": "Corniche al-Mazraa#traffic",
+      "name": "Corniche al-Mazraa",
+      "name_ar": "كورنيش المزرعة",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-18T10:43:41Z",
+      "note": "TMC reports heavy traffic on Corniche al-Mazraa in both directions.",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على كورنيش المزرعة بالاتجاهين.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209617"
+        }
+      ],
+      "path": [
+        [
+          33.883,
+          35.49
+        ],
+        [
+          33.8805,
+          35.505
+        ]
+      ]
+    },
     {
-     "name": "Nabatieh Online (Telegram)",
-     "url": "https://t.me/nabatiehchannel/209617"
+      "id": "sin-el-fil-traffic-2026-12-18T1043",
+      "spot": "Sin el-Fil#traffic",
+      "name": "Sin el-Fil",
+      "name_ar": "سن الفيل",
+      "area": "Metn",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-18T10:43:41Z",
+      "note": "TMC reports heavy traffic at Sin el-Fil boulevard.",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة عند بولفار سن الفيل.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209617"
+        }
+      ],
+      "path": [
+        [
+          33.874,
+          35.535
+        ],
+        [
+          33.871,
+          35.542
+        ]
+      ]
     }
-   ],
-   "path": [
-    [
-     33.874,
-     35.535
-    ],
-    [
-     33.871,
-     35.542
-    ]
-   ]
-  }
- ]
+  ]
 }
