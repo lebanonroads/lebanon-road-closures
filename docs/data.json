@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-18T16:37:04Z",
-      "note": "قطع جسر الرينغ",
-      "note_ar": "قطع جسر الرينغ",
+      "note": "Protesters blocked the Ring Bridge.",
+      "note_ar": "قطع جسر الرينغ من قبل محتجين.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -40,6 +40,36 @@
         ]
       ],
       "last": "2026-12-18T16:44:59Z"
+    },
+    {
+      "id": "sodeco-2026-12-18T1703",
+      "spot": "Sodeco",
+      "name": "Sodeco",
+      "name_ar": "السوديكو",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Security closure near protest",
+      "precision": "spot",
+      "t": "2026-12-18T17:03:59Z",
+      "note": "The army closed the road towards Sodeco amid the Ring protest.",
+      "note_ar": "الجيش يغلق الطريق باتجاه السوديكو.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203913"
+        }
+      ],
+      "path": [
+        [
+          33.8925,
+          35.509
+        ],
+        [
+          33.8865,
+          35.5135
+        ]
+      ]
     }
   ]
 }
