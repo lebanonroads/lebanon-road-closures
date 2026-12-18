@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:51:05Z",
+  "generated_at": "2026-12-18T00:16:04Z",
   "window_hours": 12,
   "entries": [
     {
@@ -51,7 +51,7 @@
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -81,7 +81,11 @@
       "photo": {
         "src": "photos/bintjbeilnews-203851.jpg",
         "url": "https://t.me/bintjbeilnews/203851"
-      }
+      },
+      "checked": "2026-12-18T00:16:04Z",
+      "checks": 1,
+      "since": "2026-12-18T00:16:04Z",
+      "traffic_check": "none"
     }
   ]
 }
