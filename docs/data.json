@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:22:01Z",
+  "generated_at": "2026-12-18T19:47:19Z",
   "window_hours": 12,
   "entries": [
     {
@@ -38,7 +38,7 @@
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -69,7 +69,11 @@
           35.509
         ]
       ],
-      "last": "2026-12-18T16:44:59Z"
+      "last": "2026-12-18T16:44:59Z",
+      "checked": "2026-12-18T19:47:19Z",
+      "checks": 1,
+      "since": "2026-12-18T19:47:19Z",
+      "traffic_check": "none"
     }
   ]
 }
