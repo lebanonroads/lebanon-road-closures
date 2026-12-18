@@ -1,5 +1,40 @@
 {
-  "generated_at": "2026-12-18T16:17:00Z",
+  "generated_at": "2026-12-18T16:42:02Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-18T1637",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-18T16:37:04Z",
+      "note": "قطع جسر الرينغ",
+      "note_ar": "قطع جسر الرينغ",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209638"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    }
+  ]
 }
