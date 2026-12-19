@@ -1,5 +1,36 @@
 {
   "generated_at": "2026-12-19T09:09:15Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "zawtar-2026-12-19T0849",
+      "spot": "Zawtar",
+      "name": "Zawtar",
+      "name_ar": "زوطر",
+      "area": "Nabatieh",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-19T08:49:26Z",
+      "note": "Zawtar residents blocked the road in protest during Minister Fadi Makki's visit to the town school.",
+      "note_ar": "أهالي زوطر قطعوا الطريق احتجاجاً خلال زيارة الوزير فادي مكي لمدرسة البلدة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/203943"
+        }
+      ],
+      "path": [
+        [
+          33.324,
+          35.4705
+        ],
+        [
+          33.3232,
+          35.476
+        ]
+      ]
+    }
+  ]
 }
