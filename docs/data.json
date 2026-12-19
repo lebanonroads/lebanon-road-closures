@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:14:33Z",
+  "generated_at": "2026-12-19T14:24:31Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "ouzai-road-2026-12-19T1322",
-      "spot": "Ouzai road",
-      "name": "Ouzai – Costa Brava road",
-      "name_ar": "طريق الأوزاعي – الكوستابرافا",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-19T13:22:09Z",
-      "note": "Bulldozers began clearing earth barriers to temporarily reopen the Ouzai–Costa Brava road for Sunday's Riad al-Solh sit-in; it is to be closed again afterwards.",
-      "note_ar": "باشرت الجرافات إزالة السواتر لفتح طريق الأوزاعي – الكوستابرافا مؤقتاً للمشاركة في اعتصام رياض الصلح، على أن يُعاد قطعه بعد انتهائه.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209753"
-        }
-      ],
-      "path": [
-        [
-          33.854,
-          35.481
-        ],
-        [
-          33.833,
-          35.485
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
