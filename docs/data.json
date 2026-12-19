@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:49:16Z",
+  "generated_at": "2026-12-19T10:14:15Z",
   "window_hours": 12,
   "entries": [
     {
@@ -23,6 +23,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/209696"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209716"
         }
       ],
       "path": [
@@ -35,7 +39,7 @@
           35.476
         ]
       ],
-      "last": "2026-12-19T09:45:57Z",
+      "last": "2026-12-19T10:09:51Z",
       "photo": {
         "src": "photos/nabatiehchannel-209696.jpg",
         "url": "https://t.me/nabatiehchannel/209696"
