@@ -1234,5 +1234,25 @@
         35.476
       ]
     ]
+  },
+  "Hippodrome / Qasqas": {
+    "area": "Beirut",
+    "aliases": [
+      "سباق الخيل",
+      "قصقص",
+      "hippodrome",
+      "qasqas",
+      "kaskas"
+    ],
+    "path": [
+      [
+        33.8765,
+        35.5015
+      ],
+      [
+        33.8715,
+        35.4975
+      ]
+    ]
   }
 }

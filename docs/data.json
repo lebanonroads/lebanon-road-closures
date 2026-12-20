@@ -3,6 +3,36 @@
   "window_hours": 12,
   "entries": [
     {
+      "id": "hippodrome-qasqas-2026-12-20T1406",
+      "spot": "Hippodrome / Qasqas",
+      "name": "Hippodrome / Qasqas",
+      "name_ar": "سباق الخيل - قصقص",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Security closure (protest clashes)",
+      "precision": "spot",
+      "t": "2026-12-20T14:06:56Z",
+      "note": "The army closed the road at the Hippodrome junction in Qasqas after clashes with protesters.",
+      "note_ar": "الجيش يقطع الطريق عند سباق الخيل – قصقص ويعزّز انتشاره في المنطقة.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209995"
+        }
+      ],
+      "path": [
+        [
+          33.8765,
+          35.5015
+        ],
+        [
+          33.8715,
+          35.4975
+        ]
+      ]
+    },
+    {
       "id": "khaldeh-2026-12-20T1410",
       "spot": "Khaldeh",
       "name": "Khaldeh",
@@ -13,8 +43,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-20T14:10:20Z",
-      "note": "حركة السير سالكة على طريق خلدة بالاتجاهين\n\n\n\nــــــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
-      "note_ar": "حركة السير سالكة على طريق خلدة بالاتجاهين\n\n\n\nــــــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "note": "Traffic is flowing on the Khaldeh road in both directions.",
+      "note_ar": "حركة السير سالكة على طريق خلدة بالاتجاهين.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
