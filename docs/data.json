@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-20T10:45:21Z",
+  "generated_at": "2026-12-20T11:15:21Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "tayouneh-roundabout-traffic-2026-12-20T1115",
+      "spot": "Tayouneh roundabout#traffic",
+      "name": "Tayouneh roundabout",
+      "name_ar": "الطيونة",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": false,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-20T11:15:06Z",
+      "note": "🏴زحمة سير خانقة على طريق الطيونة بسبب العدد الكبير من الوافدين إلى ساحة رياض الصلح",
+      "note_ar": "🏴زحمة سير خانقة على طريق الطيونة بسبب العدد الكبير من الوافدين إلى ساحة رياض الصلح",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209917"
+        }
+      ],
+      "path": [
+        [
+          33.867,
+          35.512
+        ],
+        [
+          33.861,
+          35.515
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-209917.jpg",
+        "url": "https://t.me/nabatiehchannel/209917"
+      }
+    },
     {
       "id": "riad-al-solh-square-traffic-2026-12-20T1032",
       "spot": "Riad al-Solh Square#traffic",
@@ -23,6 +57,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/209877"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209917"
         }
       ],
       "path": [
@@ -35,7 +73,11 @@
           35.505
         ]
       ],
-      "last": "2026-12-20T10:42:03Z"
+      "last": "2026-12-20T11:15:06Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-209917.jpg",
+        "url": "https://t.me/nabatiehchannel/209917"
+      }
     }
   ]
 }
