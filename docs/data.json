@@ -3,40 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "airport-road-2026-12-20T1432",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-20T14:32:06Z",
-      "note": "🏴لا صحة للأنباء المتداولة عن اغلاق طريق المطار",
-      "note_ar": "🏴لا صحة للأنباء المتداولة عن اغلاق طريق المطار",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210000"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ]
-    },
-    {
       "id": "hippodrome-qasqas-2026-12-20T1406",
       "spot": "Hippodrome / Qasqas",
       "name": "Hippodrome / Qasqas",
