@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-20T17:35:54Z",
+  "generated_at": "2026-12-20T17:40:54Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "airport-road-2026-12-20T1739",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-20T17:39:32Z",
+      "note": "🚨قطع أوتوستراد زياد الرحباني - طريق المطار",
+      "note_ar": "🚨قطع أوتوستراد زياد الرحباني - طريق المطار",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204155"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-204155.jpg",
+        "url": "https://t.me/bintjbeilnews/204155"
+      }
+    },
     {
       "id": "corniche-al-mazraa-2026-12-20T1523",
       "spot": "Corniche al-Mazraa",
