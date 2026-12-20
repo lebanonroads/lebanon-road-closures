@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-20T20:21:08Z",
+  "generated_at": "2026-12-20T20:46:08Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "riad-al-solh-square-2026-12-20T2043",
+      "spot": "Riad al-Solh Square",
+      "name": "Riad al-Solh Square",
+      "name_ar": "ساحة رياض الصلح",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Rally",
+      "precision": "spot",
+      "t": "2026-12-20T20:43:25Z",
+      "note": "Rally here; roads into the square are likely closed. 🏴نفّذت فرق الخدمة المجتمعية في مفوضية بيروت، بمشاركة الأهالي، حملة لتنظيف ساحة رياض الصلح والطرقات المحيطة بها عقب التجمع الجماهيري، حفاظاً على النظافة العامة والمظهر الحضاري للعاصمة.",
+      "note_ar": "🏴نفّذت فرق الخدمة المجتمعية في مفوضية بيروت، بمشاركة الأهالي، حملة لتنظيف ساحة رياض الصلح والطرقات المحيطة بها عقب التجمع الجماهيري، حفاظاً على النظافة العامة والمظهر الحضاري للعاصمة.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210043"
+        }
+      ],
+      "path": [
+        [
+          33.8965,
+          35.5025
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-210043.jpg",
+        "url": "https://t.me/nabatiehchannel/210043"
+      }
+    },
     {
       "id": "jounieh-place-33-975-35-619-traffic-2026-12-20T1908",
       "spot": "Jounieh|place@33.975,35.619#traffic",
