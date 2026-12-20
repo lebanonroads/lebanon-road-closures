@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-20T15:15:54Z",
+  "generated_at": "2026-12-20T15:25:55Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "corniche-al-mazraa-2026-12-20T1523",
+      "spot": "Corniche al-Mazraa",
+      "name": "Corniche al-Mazraa",
+      "name_ar": "كورنيش المزرعة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-20T15:23:03Z",
+      "note": "الجيش اللبناني يغلق الطريق المؤدية من كورنيش المزرعة إلى الكولا كما أغلق مستديرة الكولا والطريق المؤدية إلى طريق الجديدة\n\n\n\n\nـــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "الجيش اللبناني يغلق الطريق المؤدية من كورنيش المزرعة إلى الكولا كما أغلق مستديرة الكولا والطريق المؤدية إلى طريق الجديدة\n\n\n\n\nـــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204143"
+        }
+      ],
+      "path": [
+        [
+          33.883,
+          35.49
+        ],
+        [
+          33.8805,
+          35.505
+        ]
+      ]
+    },
+    {
+      "id": "cola-roundabout-2026-12-20T1523",
+      "spot": "Cola roundabout",
+      "name": "Cola roundabout",
+      "name_ar": "الكولا",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-20T15:23:03Z",
+      "note": "الجيش اللبناني يغلق الطريق المؤدية من كورنيش المزرعة إلى الكولا كما أغلق مستديرة الكولا والطريق المؤدية إلى طريق الجديدة\n\n\n\n\nـــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "الجيش اللبناني يغلق الطريق المؤدية من كورنيش المزرعة إلى الكولا كما أغلق مستديرة الكولا والطريق المؤدية إلى طريق الجديدة\n\n\n\n\nـــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204143"
+        }
+      ],
+      "path": [
+        [
+          33.8795,
+          35.493
+        ],
+        [
+          33.878,
+          35.495
+        ]
+      ]
+    },
+    {
+      "id": "tariq-al-jdideh-2026-12-20T1523",
+      "spot": "Tariq al-Jdideh",
+      "name": "Tariq al-Jdideh",
+      "name_ar": "طريق الجديدة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-20T15:23:03Z",
+      "note": "الجيش اللبناني يغلق الطريق المؤدية من كورنيش المزرعة إلى الكولا كما أغلق مستديرة الكولا والطريق المؤدية إلى طريق الجديدة\n\n\n\n\nـــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "الجيش اللبناني يغلق الطريق المؤدية من كورنيش المزرعة إلى الكولا كما أغلق مستديرة الكولا والطريق المؤدية إلى طريق الجديدة\n\n\n\n\nـــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204143"
+        }
+      ],
+      "path": [
+        [
+          33.872,
+          35.496
+        ],
+        [
+          33.869,
+          35.5
+        ]
+      ]
+    },
     {
       "id": "hippodrome-qasqas-2026-12-20T1406",
       "spot": "Hippodrome / Qasqas",
