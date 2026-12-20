@@ -1,45 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:40:21Z",
+  "generated_at": "2026-12-20T09:50:21Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "sidon-place-33-565-35-374-traffic-2026-12-20T0745",
-      "spot": "Sidon|place@33.565,35.374#traffic",
-      "name": "Sidon",
-      "name_ar": "صيدا",
-      "area": "",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "town",
-      "t": "2026-12-20T07:45:40Z",
-      "note": "Heavy traffic at the entrance to Sidon (placed at the town centre).",
-      "note_ar": "زحمة سير على مدخل صيدا",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204011"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209834"
-        }
-      ],
-      "path": [
-        [
-          33.56543,
-          35.37412
-        ],
-        [
-          33.56303,
-          35.37652
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-204011.jpg",
-        "url": "https://t.me/bintjbeilnews/204011"
-      },
-      "last": "2026-12-20T07:46:55Z"
-    }
-  ]
+  "entries": []
 }
