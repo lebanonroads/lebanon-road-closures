@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-20T10:20:21Z",
+  "generated_at": "2026-12-20T10:35:21Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "riad-al-solh-square-traffic-2026-12-20T1032",
+      "spot": "Riad al-Solh Square#traffic",
+      "name": "Riad al-Solh Square",
+      "name_ar": "ساحة رياض الصلح",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": false,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-20T10:32:26Z",
+      "note": "الحراك الشعبي ينشر | نداء عام وعاجل:\n\nندعو أهلنا العالقين داخل الباصات بسبب زحمة السير إلى النزول منها والتوجّه سيراً على الأقدام للوصول إلى ساحة رياض الصلح.",
+      "note_ar": "الحراك الشعبي ينشر | نداء عام وعاجل:\n\nندعو أهلنا العالقين داخل الباصات بسبب زحمة السير إلى النزول منها والتوجّه سيراً على الأقدام للوصول إلى ساحة رياض الصلح.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209864"
+        }
+      ],
+      "path": [
+        [
+          33.8965,
+          35.5025
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    }
+  ]
 }
