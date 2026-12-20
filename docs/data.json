@@ -1,34 +1,38 @@
 {
-  "generated_at": "2026-12-20T14:15:54Z",
+  "generated_at": "2026-12-20T14:35:53Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "hippodrome-qasqas-2026-12-20T1406",
-      "spot": "Hippodrome / Qasqas",
-      "name": "Hippodrome / Qasqas",
-      "name_ar": "سباق الخيل - قصقص",
-      "area": "Beirut",
+      "id": "airport-road-2026-12-20T1432",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
       "status": "closed",
       "confirmed": false,
-      "cause": "Security closure (protest clashes)",
+      "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-20T14:06:56Z",
-      "note": "The army closed the road at the Hippodrome junction in Qasqas after clashes with protesters.",
-      "note_ar": "الجيش يقطع الطريق عند سباق الخيل – قصقص ويعزّز انتشاره في المنطقة.",
+      "t": "2026-12-20T14:32:06Z",
+      "note": "🏴لا صحة للأنباء المتداولة عن اغلاق طريق المطار",
+      "note_ar": "🏴لا صحة للأنباء المتداولة عن اغلاق طريق المطار",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209995"
+          "url": "https://t.me/nabatiehchannel/210000"
         }
       ],
       "path": [
         [
-          33.8765,
-          35.5015
+          33.864,
+          35.497
         ],
         [
-          33.8715,
-          35.4975
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
         ]
       ]
     },
@@ -59,6 +63,36 @@
         [
           33.775,
           35.474
+        ]
+      ]
+    },
+    {
+      "id": "hippodrome-qasqas-2026-12-20T1406",
+      "spot": "Hippodrome / Qasqas",
+      "name": "Hippodrome / Qasqas",
+      "name_ar": "سباق الخيل - قصقص",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Security closure (protest clashes)",
+      "precision": "spot",
+      "t": "2026-12-20T14:06:56Z",
+      "note": "The army closed the road at the Hippodrome junction in Qasqas after clashes with protesters.",
+      "note_ar": "الجيش يقطع الطريق عند سباق الخيل – قصقص ويعزّز انتشاره في المنطقة.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209995"
+        }
+      ],
+      "path": [
+        [
+          33.8765,
+          35.5015
+        ],
+        [
+          33.8715,
+          35.4975
         ]
       ]
     },
