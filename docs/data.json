@@ -8,17 +8,21 @@
       "name": "Airport road",
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-20T17:39:32Z",
-      "note": "🚨قطع أوتوستراد زياد الرحباني - طريق المطار",
-      "note_ar": "🚨قطع أوتوستراد زياد الرحباني - طريق المطار",
+      "t": "2026-12-20T17:47:00Z",
+      "note": "The Ziad Rahbani highway on the airport road has reopened and is passable.",
+      "note_ar": "أوتوستراد زياد الرحباني - طريق المطار سالك.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204155"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204157"
         }
       ],
       "path": [
