@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:00:56Z",
+  "generated_at": "2026-12-20T15:10:55Z",
   "window_hours": 12,
   "entries": [
     {
@@ -33,36 +33,6 @@
         [
           33.83,
           35.491
-        ]
-      ]
-    },
-    {
-      "id": "khaldeh-2026-12-20T1410",
-      "spot": "Khaldeh",
-      "name": "Khaldeh",
-      "name_ar": "خلدة",
-      "area": "Aley",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-20T14:10:20Z",
-      "note": "Traffic is flowing on the Khaldeh road in both directions.",
-      "note_ar": "حركة السير سالكة على طريق خلدة بالاتجاهين.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204121"
-        }
-      ],
-      "path": [
-        [
-          33.788,
-          35.478
-        ],
-        [
-          33.775,
-          35.474
         ]
       ]
     },
