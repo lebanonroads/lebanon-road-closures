@@ -13,7 +13,7 @@
       "cause": "Traffic",
       "precision": "town",
       "t": "2026-12-20T07:45:40Z",
-      "note": "Placed at the town centre; the exact road is not known. زحمة سير على مدخل صيدا",
+      "note": "Heavy traffic at the entrance to Sidon (placed at the town centre).",
       "note_ar": "زحمة سير على مدخل صيدا",
       "sources": [
         {
@@ -40,36 +40,6 @@
         "url": "https://t.me/bintjbeilnews/204011"
       },
       "last": "2026-12-20T07:46:55Z"
-    },
-    {
-      "id": "riad-al-solh-square-traffic-2026-12-20T0617",
-      "spot": "Riad al-Solh Square#traffic",
-      "name": "Riad al-Solh Square",
-      "name_ar": "ساحة رياض الصلح",
-      "area": "Beirut",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-20T06:17:07Z",
-      "note": "Heavy traffic on the international highway toward Beirut since dawn as people head to the large rally in Riad al-Solh Square.",
-      "note_ar": "يشهد الأوتستراد الدولي باتجاه بيروت حركة سير كثيفة منذ الفجر للمشاركة في التجمع الشعبي في ساحة رياض الصلح.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204002"
-        }
-      ],
-      "path": [
-        [
-          33.8965,
-          35.5025
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ]
     }
   ]
 }
