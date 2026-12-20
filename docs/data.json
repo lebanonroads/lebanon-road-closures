@@ -13,8 +13,8 @@
       "cause": "Traffic",
       "precision": "spot",
       "t": "2026-12-20T11:15:06Z",
-      "note": "🏴زحمة سير خانقة على طريق الطيونة بسبب العدد الكبير من الوافدين إلى ساحة رياض الصلح",
-      "note_ar": "🏴زحمة سير خانقة على طريق الطيونة بسبب العدد الكبير من الوافدين إلى ساحة رياض الصلح",
+      "note": "Heavy traffic on the Tayouneh road from crowds heading to Riad al-Solh Square.",
+      "note_ar": "زحمة سير خانقة على طريق الطيونة بسبب الوافدين إلى ساحة رياض الصلح.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -47,8 +47,8 @@
       "cause": "Traffic",
       "precision": "spot",
       "t": "2026-12-20T10:32:26Z",
-      "note": "الحراك الشعبي ينشر | نداء عام وعاجل:\n\nندعو أهلنا العالقين داخل الباصات بسبب زحمة السير إلى النزول منها والتوجّه سيراً على الأقدام للوصول إلى ساحة رياض الصلح.",
-      "note_ar": "الحراك الشعبي ينشر | نداء عام وعاجل:\n\nندعو أهلنا العالقين داخل الباصات بسبب زحمة السير إلى النزول منها والتوجّه سيراً على الأقدام للوصول إلى ساحة رياض الصلح.",
+      "note": "Buses stuck in heavy traffic; organisers urged people to walk to Riad al-Solh Square.",
+      "note_ar": "زحمة سير خانقة تعلق الباصات ودعوة للتوجه سيراً إلى ساحة رياض الصلح.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -57,10 +57,6 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/209877"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209917"
         }
       ],
       "path": [
@@ -73,11 +69,7 @@
           35.505
         ]
       ],
-      "last": "2026-12-20T11:15:06Z",
-      "photo": {
-        "src": "photos/nabatiehchannel-209917.jpg",
-        "url": "https://t.me/nabatiehchannel/209917"
-      }
+      "last": "2026-12-20T11:15:06Z"
     }
   ]
 }
