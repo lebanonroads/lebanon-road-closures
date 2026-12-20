@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-20T14:10:54Z",
+  "generated_at": "2026-12-20T14:15:54Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "khaldeh-2026-12-20T1410",
+      "spot": "Khaldeh",
+      "name": "Khaldeh",
+      "name_ar": "خلدة",
+      "area": "Aley",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-20T14:10:20Z",
+      "note": "حركة السير سالكة على طريق خلدة بالاتجاهين\n\n\n\nــــــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "حركة السير سالكة على طريق خلدة بالاتجاهين\n\n\n\nــــــــــــــ\n\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204121"
+        }
+      ],
+      "path": [
+        [
+          33.788,
+          35.478
+        ],
+        [
+          33.775,
+          35.474
+        ]
+      ]
+    },
     {
       "id": "riad-al-solh-square-2026-12-20T1215",
       "spot": "Riad al-Solh Square",
