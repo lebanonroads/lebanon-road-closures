@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:26:10Z",
+  "generated_at": "2026-12-20T18:41:10Z",
   "window_hours": 12,
   "entries": [
     {
@@ -84,7 +84,7 @@
       "name": "Cola roundabout",
       "name_ar": "الكولا",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -115,7 +115,11 @@
       "photo": {
         "src": "photos/nabatiehchannel-210008.jpg",
         "url": "https://t.me/nabatiehchannel/210008"
-      }
+      },
+      "checked": "2026-12-20T18:41:10Z",
+      "checks": 1,
+      "since": "2026-12-20T18:41:10Z",
+      "traffic_check": "none"
     },
     {
       "id": "tariq-al-jdideh-2026-12-20T1523",
@@ -157,7 +161,7 @@
       "name": "Hippodrome / Qasqas",
       "name_ar": "سباق الخيل - قصقص",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Security closure (protest clashes)",
       "precision": "spot",
@@ -188,7 +192,11 @@
       "photo": {
         "src": "photos/nabatiehchannel-210008.jpg",
         "url": "https://t.me/nabatiehchannel/210008"
-      }
+      },
+      "checked": "2026-12-20T18:41:10Z",
+      "checks": 1,
+      "since": "2026-12-20T18:41:10Z",
+      "traffic_check": "none"
     }
   ]
 }
