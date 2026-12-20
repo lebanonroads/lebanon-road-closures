@@ -1,7 +1,7 @@
 """Scan public sources for protest road closures in Lebanon and update docs/data.json.
 
 Runs every few minutes from GitHub Actions, free. Reads the public Telegram web previews of
-two local news channels and LBCI's RSS feed, and matches closure/reopening words and known
+four Telegram news channels and LBCI's RSS feed, and matches closure/reopening words and known
 place names (scanner/gazetteer.json). Road posts it can't place go to state/unmatched.json,
 which an hourly Claude review reads to add new spots and fix mistakes.
 """
@@ -36,6 +36,9 @@ HEARTBEAT = timedelta(minutes=25)  # rewrite generated_at at most this often whe
 TELEGRAM = {
     "bintjbeilnews": "Bint Jbeil News (Telegram)",
     "nabatiehchannel": "Nabatieh Online (Telegram)",
+    # fast national outlets; their road posts usually credit "التحكم المروري" (TMC) or their own reporter
+    "lebanondebate": "Lebanon Debate (Telegram)",
+    "MTVLebanonNews": "MTV Lebanon (Telegram)",
 }
 RSS = [
     ("https://www.lbcgroup.tv/Rss/latest-news/ar", "LBCI"),  # Arabic feed is the live one; TMC alerts start "التحكم المروري"
@@ -177,8 +180,8 @@ OPEN_RE = re.compile(
     r"إعادة فتح|اعادة فتح|أعيد فتح|اعيد فتح|أعاد فتح|اعاد فتح|فتح الطريق|فتح طريق|سالكة|"
     r"\breopen|\bopened\b", re.I)
 IGNORE_RE = re.compile(
-    r"ثلوج|الثلج|الثلوج|تراكم|عاصفة|غارة|استهداف|"
-    r"snow|storm|air ?strike", re.I)
+    r"ثلوج|الثلج|الثلوج|تراكم|عاصفة|جليد|الجليد|صقيع|جنازير|رباعية الدفع|رباعي الدفع|غارة|استهداف|"
+    r"snow|storm|\bice\b|icy|air ?strike", re.I)
 # heavy traffic (any cause); shown in dark red for 2 hours
 JAM_RE = re.compile(
     r"زحمة|زحمه|ازدحام|اكتظاظ|حركة (?:ال)?(?:مرور|سير) كثيفة|كثافة (?:في )?(?:ال)?سير|(?:ال)?سير بطيء|"
@@ -468,7 +471,8 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     if speaker and not REPORTER_RE.search(speaker.group(1)):
         return [], False
     post_status = status_of(text)
-    confirmed = post["source"] in ("LBCI", "NNA") or bool(CONFIRM_RE.search(text))
+    # outlets often write "التحكّم المروريّ" with diacritics; match without them
+    confirmed = post["source"] in ("LBCI", "NNA") or bool(CONFIRM_RE.search(re.sub(r"[ً-ْـ]", "", text)))
     findings = []
     for line in re.split(r"[\n.،؛;]+|\s[-–]{2,}\s", text):
         jam = JAM_RE.search(line)
