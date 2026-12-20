@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:46:08Z",
+  "generated_at": "2026-12-20T21:11:08Z",
   "window_hours": 12,
   "entries": [
     {
@@ -35,41 +35,6 @@
         "src": "photos/nabatiehchannel-210043.jpg",
         "url": "https://t.me/nabatiehchannel/210043"
       }
-    },
-    {
-      "id": "jounieh-place-33-975-35-619-traffic-2026-12-20T1908",
-      "spot": "Jounieh|place@33.975,35.619#traffic",
-      "name": "Jounieh",
-      "name_ar": "جونيه",
-      "area": "",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "town",
-      "t": "2026-12-20T19:08:02Z",
-      "note": "TMC: heavy traffic on the westbound lane of the Jounieh highway.",
-      "note_ar": "التحكّم المروري: حركة المرور كثيفة على المسلك الغربي لأوتوستراد جونية.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQekdPSUduekJIaXhydVNIekVTOUtCQl8zUUNWVVlRNHRaVFBUekZqcHo3R19fbWNuX2NqV3hTbnR0WTdTNmRjWERsWUdBTWRrbUtNbm9VUllFVnhMbmhOMWgtc1Y4U09QUFdaMFZUSzlQTm9uRDkxX3hNaXNKdWhFTEVEWlR5aXFZSEh3R3U4RlBvSWhwQkNkUDUwWE5GV1RuTWJqelZ3eG1HYjdJXzhDYldvS1Q1bm9HaXdmWVlPOEM4MEdJUHl2M2YyM1Y2R0FmUlRXM1hnenVXN0tpeWZIdnRiaVhWa0diLVZRbUcxX29wbVg1ODdDRnZRSTNpRmsxSVJxR3l2ZGtiUEVWWEd2dEJEa2lnbWhUdEUyVnQ1c25qVTNLVldHX19OcFBwS2paS1RSZmpfVGNNR05hUjZ3T2RVdExQbnJKWkV1Uk1tV1VMc202eE1jMlpzaHpyR2VDZUxmRTYzVnFEUTRHQ0VLS3dzY2t5SVF6b0JnWmtDZndtc2pfQXAySHBncmFkcTBjamY4UXR2NnhJUU9FcE83OXFZeTZoZ3ZvMUZfblpTOXAySUxSaDQwb3U1aVoxTExMR3ZpNkpLYlUxckFFWmVGVTNDV1hsQlVXNTJ0M2EzenpMV19hM0tVREN6dUcyN0lJSzZXWm41dGJlSDJuUENhVVpFSm1qNkllc0g0UlRkejVTbFd5SDBuZjRPaHlkb18weTBmakRjU1FHTkU?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxObkdJWTFoQWpnMkF1cWVwVkhSOE9taVVSOVNrOFZuRVBuZW5fUXd0SXdwZUFFaC1RUnppSzlOUjljLWYzc3BLREZyaXZaVUp6TWlrSXM0RldsbXd3QWV3YVRlM1J5LVllNWJsZ1VqRjhhdWEwNjdTUkxUdDRoX1pXNUxEYXktXzNaNkJnRW5GTDgwNDRQQWplWkhrcUFpRExhUWw3MFpzNmNLTUdLSnRaeUwzVHBrS29JLWUwbldMaVBrY1BraGFOdHBselRnRkdtUjRyZVBmeFlIb1ptWnRJZFQyN0stNFBYZTd1MERyNEpEUmlzNW1SWmo1NXE3UjU1U2FoeEFKS05NTTF3RXlwRDZzNHRObjhBVGpuZXlEc1VSaWx0Ykc1ODhkYzV2NjFEN0lFMXp1RHNMVEE5bnNidm8zX2Jkc1BQT2pYTERfd3p5Ym9HaGl1ektuc1JxeUxfSjhjcFMweFMyc0VLbktjWVY0ek10VWgtMVo3RDFMSnNkQkNaWDZMZVFCYVZGX211R1ZYaWZEQmozdVlVLU9CUkJYeWZ5UUFPWXliVV9lSFpHYzk5LVF4dG9zLXJxNHo3VFV0ZzhkblZYR2VjZEJOeE83SzhEZmhlOGVyUEpYNVZNVWZSLVZ0aDc0V09KNGJoSXRvanBJNUlzVzRnRXJLSU9VRUFFUlZtdGFKQnJhUjhUbmtvTWJBQ09PbHVXRmhuSEs4cTZoLUpSMkZkOGMtc3NrYXE?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.97535,
-          35.61886
-        ],
-        [
-          33.97295,
-          35.62126
-        ]
-      ],
-      "last": "2026-12-20T19:22:06Z"
     }
   ]
 }
