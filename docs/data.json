@@ -1,41 +1,7 @@
 {
-  "generated_at": "2026-12-20T12:45:54Z",
+  "generated_at": "2026-12-20T13:15:55Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "tayouneh-roundabout-traffic-2026-12-20T1115",
-      "spot": "Tayouneh roundabout#traffic",
-      "name": "Tayouneh roundabout",
-      "name_ar": "الطيونة",
-      "area": "Beirut",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-20T11:15:06Z",
-      "note": "Heavy traffic on the Tayouneh road from crowds heading to Riad al-Solh Square.",
-      "note_ar": "زحمة سير خانقة على طريق الطيونة بسبب الوافدين إلى ساحة رياض الصلح.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/209917"
-        }
-      ],
-      "path": [
-        [
-          33.867,
-          35.512
-        ],
-        [
-          33.861,
-          35.515
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-209917.jpg",
-        "url": "https://t.me/nabatiehchannel/209917"
-      }
-    },
     {
       "id": "riad-al-solh-square-2026-12-20T1215",
       "spot": "Riad al-Solh Square",
