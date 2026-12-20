@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:25:55Z",
+  "generated_at": "2026-12-20T15:40:54Z",
   "window_hours": 12,
   "entries": [
     {
@@ -49,6 +49,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204143"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210008"
         }
       ],
       "path": [
@@ -60,7 +64,12 @@
           33.878,
           35.495
         ]
-      ]
+      ],
+      "last": "2026-12-20T15:39:58Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-210008.jpg",
+        "url": "https://t.me/nabatiehchannel/210008"
+      }
     },
     {
       "id": "tariq-al-jdideh-2026-12-20T1523",
@@ -109,6 +118,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/209995"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210008"
         }
       ],
       "path": [
@@ -120,7 +133,12 @@
           33.8715,
           35.4975
         ]
-      ]
+      ],
+      "last": "2026-12-20T15:39:58Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-210008.jpg",
+        "url": "https://t.me/nabatiehchannel/210008"
+      }
     },
     {
       "id": "riad-al-solh-square-2026-12-20T1215",
