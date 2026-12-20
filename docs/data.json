@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:06:08Z",
+  "generated_at": "2026-12-20T18:26:10Z",
   "window_hours": 12,
   "entries": [
     {
@@ -50,7 +50,7 @@
       "name": "Corniche al-Mazraa",
       "name_ar": "كورنيش المزرعة",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -72,7 +72,11 @@
           33.8805,
           35.505
         ]
-      ]
+      ],
+      "checked": "2026-12-20T18:26:10Z",
+      "checks": 1,
+      "since": "2026-12-20T18:26:10Z",
+      "traffic_check": "none"
     },
     {
       "id": "cola-roundabout-2026-12-20T1523",
@@ -119,7 +123,7 @@
       "name": "Tariq al-Jdideh",
       "name_ar": "طريق الجديدة",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -141,7 +145,11 @@
           33.869,
           35.5
         ]
-      ]
+      ],
+      "checked": "2026-12-20T18:26:10Z",
+      "checks": 1,
+      "since": "2026-12-20T18:26:10Z",
+      "traffic_check": "none"
     },
     {
       "id": "hippodrome-qasqas-2026-12-20T1406",
