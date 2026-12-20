@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:10:55Z",
+  "generated_at": "2026-12-20T15:15:54Z",
   "window_hours": 12,
   "entries": [
     {
@@ -72,7 +72,7 @@
       "name": "Riad al-Solh Square",
       "name_ar": "ساحة رياض الصلح",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Rally",
       "precision": "spot",
@@ -103,7 +103,11 @@
           33.8955,
           35.505
         ]
-      ]
+      ],
+      "checked": "2026-12-20T15:15:54Z",
+      "checks": 1,
+      "since": "2026-12-20T15:15:54Z",
+      "traffic_check": "none"
     }
   ]
 }
