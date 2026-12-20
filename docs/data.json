@@ -70,6 +70,45 @@
         ]
       ],
       "last": "2026-12-20T11:15:06Z"
+    },
+    {
+      "id": "riad-al-solh-square-2026-12-20T1215",
+      "spot": "Riad al-Solh Square",
+      "name": "Riad al-Solh Square",
+      "name_ar": "ساحة رياض الصلح",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Rally",
+      "precision": "spot",
+      "t": "2026-12-20T10:32:26Z",
+      "last": "2026-12-20T12:15:00Z",
+      "note": "Mass rally in Riad al-Solh Square; roads into downtown Beirut are packed and likely closed. Army deployed around Qasqas after stone-throwing.",
+      "note_ar": "تجمّع حاشد في ساحة رياض الصلح؛ الطرقات المؤدية إلى وسط بيروت مكتظة ومقطوعة على الأرجح. انتشار للجيش في محيط قصقص.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209864"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/209917"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204082"
+        }
+      ],
+      "path": [
+        [
+          33.8965,
+          35.5025
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
     }
   ]
 }

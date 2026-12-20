@@ -40,6 +40,9 @@ TELEGRAM = {
 RSS = [
     ("https://www.lbcgroup.tv/Rss/latest-news/ar", "LBCI"),  # Arabic feed is the live one; TMC alerts start "التحكم المروري"
     ("https://www.lbcgroup.tv/Rss/latest-news/en", "LBCI"),
+    # TMC alerts as republished by any Lebanese outlet, in case LBCI's feed turns GitHub away
+    ("https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85+%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A%22"
+     "+when:1d&hl=ar&gl=LB&ceid=LB:ar", "Google News"),
 ]
 NNA_API = "https://nna-leb.gov.lb/api/proxy/v2/ar/news/latest?page={page}"  # state news agency, JSON behind its site
 
@@ -48,6 +51,11 @@ ROAD_WORDS = re.compile(
     r"\broad|\bhighway|blocked|reopen|tmc\b|bridge|tunnel|roundabout|زحم|ازدحام|كثيف|traffic|congestion",
     re.I,
 )
+
+# A rally at a square closes the roads into it even when no post says "road closed".
+RALLY_RE = re.compile(
+    r"تجمع|تجمّع|حشد|حشود|الحاشد|احتشاد|توافد|يتوافد|تتوافد|الحراك|المشهد الآن|المحتشدين|اعتصام|تظاهر|مظاهرة|المتظاهرين|مسيرة|الوافدين|المحتجين|"
+    r"\brally|sit-in|demonstrat|protesters|crowds?\b", re.I)
 
 UA = {"User-Agent": "road-closures-map/1.0 (+github actions)"}
 
@@ -340,7 +348,7 @@ class Matcher:
                 continue
             self.recs.append({"key": key, "name": key, "area": v.get("area", ""), "kind": "spot",
                               "path": v["path"], "name_ar": next((a for a in v.get("aliases", []) if re.search(r"[؀-ۿ]", a)), ""),
-                              "aliases": v.get("aliases", [])})
+                              "aliases": v.get("aliases", []), "rally": bool(v.get("rally"))})
         for p in places:
             p = dict(p, key=f"{p['name']}|{p['kind']}", area="")
             self.recs.append(p)
@@ -374,7 +382,7 @@ class Matcher:
                 if r["key"] not in seen:
                     seen.add(r["key"])
                     out.append({"key": r["key"], "name": r["name"], "name_ar": r["name_ar"], "area": r["area"],
-                                "path": r["path"], "precision": "spot"})
+                                "path": r["path"], "precision": "spot", "rally": r.get("rally", False)})
             return out
         # towns are looked up on their own too, so "Jounieh highway" still yields Jounieh as an anchor
         nl = norm(line)
@@ -472,6 +480,11 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
                 continue
             for place in matcher.find(part):
                 findings.append({**place, "status": status, "confirmed": confirmed})
+    # a rally at a known rally square: the square and the roads into it are closed
+    if RALLY_RE.search(text) and post_status != "reopened":
+        for place in matcher.find(text):
+            if place.get("rally") and not any(f["key"] == place["key"] and f["status"] != "traffic" for f in findings):
+                findings.append({**place, "status": "closed", "confirmed": confirmed, "cause": "Rally"})
     unmatched = not findings and post_status is not None
     return findings, unmatched
 
@@ -534,6 +547,8 @@ def apply_findings(entries: list, post: dict, findings: list) -> bool:
         if cur:
             entries.remove(cur)
         note = post["text"][:280]
+        if f.get("cause") == "Rally":
+            note = "Rally here; roads into the square are likely closed. " + note
         if f["precision"] == "town":
             note = "Placed at the town centre; the exact road is not known. " + note
         entries.append({
@@ -544,7 +559,7 @@ def apply_findings(entries: list, post: dict, findings: list) -> bool:
             "area": f["area"],
             "status": f["status"],
             "confirmed": f["confirmed"],
-            "cause": "Traffic" if f["status"] == "traffic" else "Protest",
+            "cause": "Traffic" if f["status"] == "traffic" else f.get("cause", "Protest"),
             "precision": f["precision"],
             "t": post["time"],
             "note": note,
@@ -574,7 +589,7 @@ def main() -> int:
             posts += fetch_rss(url, label, seen["rss"])
         except Exception as exc:
             print(f"rss {url}: {exc}", file=sys.stderr)
-            errors[label] = str(exc)[:200]
+            errors[f"{label} {url.split('/')[-1][:12]}" if label == "LBCI" else label] = str(exc)[:200]
     # NNA's site turns away GitHub's servers (403), so the hourly Claude review reads NNA instead.
     # kept in seen.json so a failing source is visible without opening the Actions log
     seen["errors"] = errors
@@ -584,7 +599,8 @@ def main() -> int:
     print("new posts by source:", by_src)
 
     cutoff = now() - WINDOW
-    posts = [p for p in posts if parse_iso(p["time"]) >= cutoff and ROAD_WORDS.search(p["text"])]
+    posts = [p for p in posts if parse_iso(p["time"]) >= cutoff
+             and (ROAD_WORDS.search(p["text"]) or RALLY_RE.search(p["text"]))]
     entries = [e for e in data.get("entries", []) if fresh(e)]
     changed = len(entries) != len(data.get("entries", []))
     print(f"{len(posts)} new road-related posts")
