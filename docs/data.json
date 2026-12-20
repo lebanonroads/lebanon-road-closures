@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:11:11Z",
+  "generated_at": "2026-12-20T19:31:11Z",
   "window_hours": 12,
   "entries": [
     {
@@ -31,40 +31,6 @@
           35.62126
         ]
       ]
-    },
-    {
-      "id": "corniche-al-mazraa-2026-12-20T1523",
-      "spot": "Corniche al-Mazraa",
-      "name": "Corniche al-Mazraa",
-      "name_ar": "كورنيش المزرعة",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-20T15:23:03Z",
-      "note": "The army closed the road from Corniche al-Mazraa to Cola, the Cola roundabout and the road to Tariq al-Jdideh.",
-      "note_ar": "الجيش يغلق الطريق من كورنيش المزرعة إلى الكولا، ومستديرة الكولا والطريق المؤدية إلى طريق الجديدة.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204143"
-        }
-      ],
-      "path": [
-        [
-          33.883,
-          35.49
-        ],
-        [
-          33.8805,
-          35.505
-        ]
-      ],
-      "checked": "2026-12-20T18:26:10Z",
-      "checks": 1,
-      "since": "2026-12-20T18:26:10Z",
-      "traffic_check": "none"
     },
     {
       "id": "cola-roundabout-2026-12-20T1523",
@@ -107,40 +73,6 @@
       "checked": "2026-12-20T18:41:10Z",
       "checks": 1,
       "since": "2026-12-20T18:41:10Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "tariq-al-jdideh-2026-12-20T1523",
-      "spot": "Tariq al-Jdideh",
-      "name": "Tariq al-Jdideh",
-      "name_ar": "طريق الجديدة",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-20T15:23:03Z",
-      "note": "The army closed the road from Corniche al-Mazraa to Cola, the Cola roundabout and the road to Tariq al-Jdideh.",
-      "note_ar": "الجيش يغلق الطريق من كورنيش المزرعة إلى الكولا، ومستديرة الكولا والطريق المؤدية إلى طريق الجديدة.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204143"
-        }
-      ],
-      "path": [
-        [
-          33.872,
-          35.496
-        ],
-        [
-          33.869,
-          35.5
-        ]
-      ],
-      "checked": "2026-12-20T18:26:10Z",
-      "checks": 1,
-      "since": "2026-12-20T18:26:10Z",
       "traffic_check": "none"
     },
     {
