@@ -1,49 +1,7 @@
 {
-  "generated_at": "2026-12-20T18:41:10Z",
+  "generated_at": "2026-12-20T18:51:10Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "airport-road-2026-12-20T1739",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-20T17:47:00Z",
-      "note": "The Ziad Rahbani highway on the airport road has reopened and is passable.",
-      "note_ar": "أوتوستراد زياد الرحباني - طريق المطار سالك.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204155"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204157"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-204155.jpg",
-        "url": "https://t.me/bintjbeilnews/204155"
-      }
-    },
     {
       "id": "corniche-al-mazraa-2026-12-20T1523",
       "spot": "Corniche al-Mazraa",
