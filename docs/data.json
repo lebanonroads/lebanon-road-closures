@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-21T16:42:12Z",
+  "generated_at": "2026-12-21T17:02:27Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-21T1658",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-21T16:58:10Z",
+      "note": "قطع طريق جسر الرينغ",
+      "note_ar": "قطع طريق جسر الرينغ",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204299"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    },
     {
       "id": "bechara-el-khoury-2026-12-21T1637",
       "spot": "Bechara el-Khoury",
