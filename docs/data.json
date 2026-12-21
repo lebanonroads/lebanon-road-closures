@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:07:27Z",
+  "generated_at": "2026-12-21T21:17:28Z",
   "window_hours": 12,
   "entries": [
     {
@@ -162,40 +162,6 @@
       "checked": "2026-12-21T21:07:27Z",
       "checks": 1,
       "since": "2026-12-21T21:07:27Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "martyrs-square-2026-12-21T1716",
-      "spot": "Martyrs' Square",
-      "name": "Martyrs' Square",
-      "name_ar": "ساحة الشهداء",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T17:16:50Z",
-      "note": "Protesters on motorcycles blocked the road down to Martyrs' Square.",
-      "note_ar": "قطع طريق نزلة ساحة الشهداء بالدراجات النارية.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204304"
-        }
-      ],
-      "path": [
-        [
-          33.896,
-          35.507
-        ],
-        [
-          33.8935,
-          35.5075
-        ]
-      ],
-      "checked": "2026-12-21T20:17:27Z",
-      "checks": 1,
-      "since": "2026-12-21T20:17:27Z",
       "traffic_check": "none"
     },
     {
