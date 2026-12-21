@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-21T17:57:27Z",
+  "generated_at": "2026-12-21T18:07:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "burj-al-murr-2026-12-21T1805",
+      "spot": "Burj al-Murr",
+      "name": "Burj al-Murr",
+      "name_ar": "برج المر",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-21T18:05:52Z",
+      "note": "من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
+      "note_ar": "من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8975,
+          35.495
+        ],
+        [
+          33.898,
+          35.5005
+        ]
+      ]
+    },
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-21T1805",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-21T18:05:52Z",
+      "note": "Placed at the town centre; the exact road is not known. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
+      "note_ar": "من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-21T1658",
       "spot": "Ring Bridge (Fouad Chehab)",
@@ -23,6 +83,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210085"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
         }
       ],
       "path": [
@@ -39,7 +103,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-21T17:23:04Z",
+      "last": "2026-12-21T18:05:52Z",
       "photo": {
         "src": "photos/nabatiehchannel-210085.jpg",
         "url": "https://t.me/nabatiehchannel/210085"
