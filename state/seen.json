@@ -1,7 +1,7 @@
 {
   "telegram": {
     "bintjbeilnews": 204221,
-    "nabatiehchannel": 210056
+    "nabatiehchannel": 210057
   },
   "rss": [
     "https://www.lbcgroup.tv/news/world-news/972658/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
@@ -224,6 +224,7 @@
   ],
   "errors": {
     "LBCI ar": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/ar",
-    "LBCI en": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/en"
+    "LBCI en": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/en",
+    "Google News": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85+%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A%22+when:1d&hl=ar&gl=LB&ceid=LB:ar"
   }
 }
