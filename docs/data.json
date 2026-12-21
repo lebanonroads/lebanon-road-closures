@@ -6,15 +6,15 @@
       "id": "justice-palace-adlieh-beit-al-mohami-traffic-2026-12-21T0933",
       "spot": "Justice Palace / Adlieh / Beit al-Mohami#traffic",
       "name": "Justice Palace / Adlieh / Beit al-Mohami",
-      "name_ar": "بيت المحامي",
+      "name_ar": "العدلية / بيت المحامي",
       "area": "Beirut",
       "status": "traffic",
       "confirmed": true,
       "cause": "Traffic",
       "precision": "spot",
       "t": "2026-12-21T09:33:19Z",
-      "note": "التحكم المروري: حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية اليها - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية اليها  https://www.akhbaralyawm.com/",
-      "note_ar": "التحكم المروري: حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية اليها - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية اليها  https://www.akhbaralyawm.com/",
+      "note": "TMC: heavy traffic at the Adlieh roundabout and the roads leading to it.",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية إليها.",
       "sources": [
         {
           "name": "Google News",
