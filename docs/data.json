@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:32:30Z",
+  "generated_at": "2026-12-21T20:02:26Z",
   "window_hours": 12,
   "entries": [
     {
@@ -89,36 +89,6 @@
         [
           33.9008,
           35.4945
-        ]
-      ]
-    },
-    {
-      "id": "bechara-el-khoury-2026-12-21T1900",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T19:00:01Z",
-      "note": "Bechara el-Khoury road reopened.",
-      "note_ar": "فتح طريق بشارة الخوري.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204324"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
         ]
       ]
     },
