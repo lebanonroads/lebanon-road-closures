@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-21T18:05:52Z",
-      "note": "من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
-      "note_ar": "من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
+      "note": "Roads closed in Beirut from the Ring to Burj al-Murr.",
+      "note_ar": "طرقات مقطوعة في بيروت من الرينغ إلى برج المرّ.",
       "sources": [
         {
           "name": "Google News",
@@ -29,36 +29,6 @@
         [
           33.898,
           35.5005
-        ]
-      ]
-    },
-    {
-      "id": "beirut-place-33-897-35-477-2026-12-21T1805",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-21T18:05:52Z",
-      "note": "Placed at the town centre; the exact road is not known. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
-      "note_ar": "من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت - Lebanon Debate. من الرينغ إلى برج المرّ... طرقات مقطوعة في بيروت  Lebanon Debate",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
         ]
       ]
     },
@@ -142,6 +112,36 @@
         "src": "photos/bintjbeilnews-204294.jpg",
         "url": "https://t.me/bintjbeilnews/204294"
       }
+    },
+    {
+      "id": "martyrs-square-2026-12-21T1716",
+      "spot": "Martyrs' Square",
+      "name": "Martyrs' Square",
+      "name_ar": "ساحة الشهداء",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-21T17:16:50Z",
+      "note": "Protesters on motorcycles blocked the road down to Martyrs' Square.",
+      "note_ar": "قطع طريق نزلة ساحة الشهداء بالدراجات النارية.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204304"
+        }
+      ],
+      "path": [
+        [
+          33.896,
+          35.507
+        ],
+        [
+          33.8935,
+          35.5075
+        ]
+      ]
     }
   ]
 }
