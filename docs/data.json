@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:27:11Z",
+  "generated_at": "2026-12-21T12:37:11Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "mirna-chalouhi-highway-traffic-2026-12-21T1033",
-      "spot": "Mirna Chalouhi highway#traffic",
-      "name": "Mirna Chalouhi highway",
-      "name_ar": "ميرنا الشالوحي",
-      "area": "Metn",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-21T10:33:19Z",
-      "note": "TMC: heavy traffic at the junctions from Mirna Chalouhi towards Nahr al-Mot.",
-      "note_ar": "التحكم المروري: حركة المرور كثيفة على التقاطعات من ميرنا الشالوحي باتجاه نهر الموت.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQcjJaSGpBR1hIbFNmRGQzU2FsZ1d2M2RmN0xkb0sxYjNBcFllbkRqU3ZfTDE5RkdpYjZNaXVaLS1jRmdqUGpQXzhzUUplOWZHM2xlTGZrNDBid2k4OXdoOXBrTTlrdmpZcVJnNzZXTF8zbkM4QTFBV2dQNlBkU3lJS1FvdDVKR2VyNjZIODAtbzgzc252d2tlejM1Vmx6YjRPMk5GUDNMYTZhdUdtd19vUHF4TV9BYnkxTVZYU0NIOUl3eDYzMlZqTDl4djMxWEVqVS1HNTBxOGdBVUN0N2pKUnRVc1p6bHlDMmllTkR3bjBjZU9SdndMeHU0dktPV1RyQmI5MkwwdUFGckhvc2E0ZDVEMzhHbkRmUEJlZGFBRnJpUHlmQy1sdE9lZW5MTEJKM29IcXlaY2JuWFlTbDZwbEJrNmlyeFVyVnd3Ujl5R3ZMRzluZFYxWkpVamw4bElWVVdtaGhZM2VPaTdIYmtFRHYzQ0RNQlRzMENtd2xEM1Z0NUxRQkxEODlHTmY2eEpUd1YxNXVvT19KMmtBU3Q0SnNpX0xpOTlBWThZUldlVVlrdWxKU0FzUEJOLVYxamxsUHh6SVQ1cTJBTmx4M0JhOERoY3VINTVVa0Y0OEtlbnNLNmdiM1Z3Mm1RZDNJTHNmS0tpdjlseHctRlF3Sk1wcGxJYmpqMHB0ckVPbXdJNGw4cmR5Tk42U3hCcXh0eWdXN0lJMXd5SnlxZWJtT2M3eGRBY2pZM2d6OVlkZzU0M01HWnllUm52cTc5dDVUTUxRUlBscFlsRlVtQ244NktVc1duQ2Y4X3FCM2xNOUlpMjUyZVpZcXpQT01FcTFCazFMVUEzc0VCMVV2cDM3?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.545
-        ],
-        [
-          33.89,
-          35.56
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
