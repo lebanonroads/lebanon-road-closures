@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:02:26Z",
+  "generated_at": "2026-12-21T20:17:27Z",
   "window_hours": 12,
   "entries": [
     {
@@ -128,7 +128,7 @@
       "name": "Martyrs' Square",
       "name_ar": "ساحة الشهداء",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -150,7 +150,11 @@
           33.8935,
           35.5075
         ]
-      ]
+      ],
+      "checked": "2026-12-21T20:17:27Z",
+      "checks": 1,
+      "since": "2026-12-21T20:17:27Z",
+      "traffic_check": "none"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-21T1658",
