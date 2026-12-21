@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:02:45Z",
+  "generated_at": "2026-12-21T23:12:44Z",
   "window_hours": 12,
   "entries": [
     {
@@ -74,74 +74,6 @@
         ]
       ],
       "last": "2026-12-21T21:26:00Z"
-    },
-    {
-      "id": "al-nabi-shayth-place-33-874-36-11-2026-12-21T1909",
-      "spot": "Nabi Chit junction (Baalbek highway)",
-      "name": "Nabi Chit junction (Baalbek highway)",
-      "name_ar": "مفرق النبي شيت",
-      "area": "Bekaa",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T19:09:39Z",
-      "note": "Protesters blocked the Baalbek highway at the Nabi Chit junction.",
-      "note_ar": "قطع أوتوستراد بعلبك عند مفرق النبي شيت.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210092"
-        }
-      ],
-      "path": [
-        [
-          33.879,
-          36.093
-        ],
-        [
-          33.887,
-          36.099
-        ]
-      ],
-      "checked": "2026-12-21T22:12:28Z",
-      "checks": 1,
-      "since": "2026-12-21T22:12:28Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "ayn-el-mrayseh-place-33-902-35-488-2026-12-21T1908",
-      "spot": "Ain el-Mreisseh",
-      "name": "Ain el-Mreisseh",
-      "name_ar": "عين المريسة",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T19:08:51Z",
-      "note": "Protesters blocked the road in Ain el-Mreisseh near Furn al-Khabbaz.",
-      "note_ar": "قطع طريق عين المريسة قرب فرن الخباز.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210091"
-        }
-      ],
-      "path": [
-        [
-          33.9012,
-          35.487
-        ],
-        [
-          33.9008,
-          35.4945
-        ]
-      ],
-      "checked": "2026-12-21T22:12:28Z",
-      "checks": 1,
-      "since": "2026-12-21T22:12:28Z",
-      "traffic_check": "none"
     }
   ]
 }
