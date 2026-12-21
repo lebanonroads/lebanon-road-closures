@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-21T18:32:29Z",
+  "generated_at": "2026-12-21T19:02:27Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "bechara-el-khoury-2026-12-21T1900",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-21T19:00:01Z",
+      "note": "فتح طريق بشارة الخوري",
+      "note_ar": "فتح طريق بشارة الخوري",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204324"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ]
+    },
     {
       "id": "burj-al-murr-2026-12-21T1805",
       "spot": "Burj al-Murr",
@@ -107,40 +137,6 @@
       "photo": {
         "src": "photos/nabatiehchannel-210085.jpg",
         "url": "https://t.me/nabatiehchannel/210085"
-      }
-    },
-    {
-      "id": "bechara-el-khoury-2026-12-21T1637",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T16:37:17Z",
-      "note": "Protesters blocked Bechara el-Khoury road with burning tyres.",
-      "note_ar": "قطع طريق بشارة الخوري بالإطارات المشتعلة.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204294"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-204294.jpg",
-        "url": "https://t.me/bintjbeilnews/204294"
       }
     }
   ]
