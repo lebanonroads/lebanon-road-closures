@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-21T19:12:28Z",
+  "generated_at": "2026-12-21T19:32:30Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-21T1932",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Rally",
+      "precision": "spot",
+      "t": "2026-12-21T19:32:09Z",
+      "note": "Rally here; roads into the square are likely closed. 🚨مناوشات في زقاق البلاط محيط السراي الحكومي، تخلّلها إلقاء قنبلة صوتية وإطلاق نار في محيط السراي، بالتزامن مع إطلاق قنابل مسيّلة للدموع باتجاه المتظاهرين",
+      "note_ar": "🚨مناوشات في زقاق البلاط محيط السراي الحكومي، تخلّلها إلقاء قنبلة صوتية وإطلاق نار في محيط السراي، بالتزامن مع إطلاق قنابل مسيّلة للدموع باتجاه المتظاهرين",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204326"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "al-nabi-shayth-place-33-874-36-11-2026-12-21T1909",
       "spot": "Nabi Chit junction (Baalbek highway)",
