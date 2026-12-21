@@ -1,70 +1,70 @@
 {
- "generated_at": "2026-12-21T06:56:54Z",
- "window_hours": 12,
- "entries": [
-  {
-   "id": "cola-roundabout-traffic-2026-12-21T0626",
-   "spot": "Cola roundabout#traffic",
-   "name": "Cola roundabout",
-   "name_ar": "الكولا",
-   "area": "Beirut",
-   "status": "traffic",
-   "confirmed": true,
-   "cause": "Traffic",
-   "precision": "spot",
-   "t": "2026-12-21T06:26:31Z",
-   "note": "TMC: heavy traffic from the Sports City towards the Cola bridge up to the Salim Salam tunnel.",
-   "note_ar": "التحكم المروري: حركة سير كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولاً إلى نفق سليم سلام.",
-   "sources": [
+  "generated_at": "2026-12-21T07:21:54Z",
+  "window_hours": 12,
+  "entries": [
     {
-     "name": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNbGJ5eVFWbEJmR3FGa3A4NUtKXy04eWQxaC1uSlZBM0tNWjctNGtZYVhPajhZeV9heDR2Mk52QWFIQVk2ZVdyUXd0RWpHV3hCNWhSelYydV9lbzdlVV9HRG1UNXZXbTlqNmRDbUpVXzBxM0xpdm5pUzYzdlZ0WUd5MG5UZFZfZlM1TElwZjhtaW9ZUHJaTG9SOGM0U2tJTEVDR3FTTkRIVmdSWHB4eU42YUZtbUdoLV9RTFhlRkRSRF80ak5iUVdtWFZkb2pHa2NfUlBWbU9rT0luaU1GTTRBcFhVYl8xd0NQZ0hBRjhfc1ZOS25BSVBaeHM3ckFHeGxjZzZqTWxWSWd1SlBMWW1OQThGMkVkQWJhRzFsdjNlOUZVV2VBM0dZeGRCRW5UOEpIN1JVUGpCSVhzU21jeWFOczVZbzV2Z3NVUjlMb01pMHhvTUQ0MjdZRi1tbTNTMTdXN0JlWEZubzVnV1IxQnhybE94akMxWUpnMnVZeGd6VTdNMmRPSjlSTER1N1lXSFU0dFMwQ2E1T3V4T1dKLUVmWGkwX1RiVG0tZmFtalhEVExvNWRjenJpM2hZRkhCdmFOZEJ4RWJFd2l6MHljSHhwcVNNOHNTMWtwclFRdGtQQmpCTFBXTFJPNGNyQ0RiMXY5bVdCNTVzZk9yUGZLdzBNaERBVUR2OTMyejBkQ3p0aUtfd2Z3eldtanVlajRYYk43VjlGcFZpb1RqZ1FYTGREU2hJb1BCbWl6MTRyeElHUjlpMFd2TVk4ZDVieTFsZjVWQUVSazlEUFFoQmFOcmNUSmtxMFd4ck1YZlNlVzI4V1NPaGZMZlpDbGkzTmdmN3dIMy1hWXNGbEM?oc=5"
-    }
-   ],
-   "path": [
-    [
-     33.8795,
-     35.493
-    ],
-    [
-     33.878,
-     35.495
-    ]
-   ]
-  },
-  {
-   "id": "salim-salam-road-and-tunnel-traffic-2026-12-21T0626",
-   "spot": "Salim Salam road and tunnel#traffic",
-   "name": "Salim Salam road and tunnel",
-   "name_ar": "سليم سلام",
-   "area": "Beirut",
-   "status": "traffic",
-   "confirmed": true,
-   "cause": "Traffic",
-   "precision": "spot",
-   "t": "2026-12-21T06:26:31Z",
-   "note": "TMC: heavy traffic from the Sports City towards the Cola bridge up to the Salim Salam tunnel.",
-   "note_ar": "التحكم المروري: حركة سير كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولاً إلى نفق سليم سلام.",
-   "sources": [
+      "id": "cola-roundabout-traffic-2026-12-21T0626",
+      "spot": "Cola roundabout#traffic",
+      "name": "Cola roundabout",
+      "name_ar": "الكولا",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-21T06:26:31Z",
+      "note": "TMC: heavy traffic from the Sports City towards the Cola bridge up to the Salim Salam tunnel.",
+      "note_ar": "التحكم المروري: حركة سير كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولاً إلى نفق سليم سلام.",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNbGJ5eVFWbEJmR3FGa3A4NUtKXy04eWQxaC1uSlZBM0tNWjctNGtZYVhPajhZeV9heDR2Mk52QWFIQVk2ZVdyUXd0RWpHV3hCNWhSelYydV9lbzdlVV9HRG1UNXZXbTlqNmRDbUpVXzBxM0xpdm5pUzYzdlZ0WUd5MG5UZFZfZlM1TElwZjhtaW9ZUHJaTG9SOGM0U2tJTEVDR3FTTkRIVmdSWHB4eU42YUZtbUdoLV9RTFhlRkRSRF80ak5iUVdtWFZkb2pHa2NfUlBWbU9rT0luaU1GTTRBcFhVYl8xd0NQZ0hBRjhfc1ZOS25BSVBaeHM3ckFHeGxjZzZqTWxWSWd1SlBMWW1OQThGMkVkQWJhRzFsdjNlOUZVV2VBM0dZeGRCRW5UOEpIN1JVUGpCSVhzU21jeWFOczVZbzV2Z3NVUjlMb01pMHhvTUQ0MjdZRi1tbTNTMTdXN0JlWEZubzVnV1IxQnhybE94akMxWUpnMnVZeGd6VTdNMmRPSjlSTER1N1lXSFU0dFMwQ2E1T3V4T1dKLUVmWGkwX1RiVG0tZmFtalhEVExvNWRjenJpM2hZRkhCdmFOZEJ4RWJFd2l6MHljSHhwcVNNOHNTMWtwclFRdGtQQmpCTFBXTFJPNGNyQ0RiMXY5bVdCNTVzZk9yUGZLdzBNaERBVUR2OTMyejBkQ3p0aUtfd2Z3eldtanVlajRYYk43VjlGcFZpb1RqZ1FYTGREU2hJb1BCbWl6MTRyeElHUjlpMFd2TVk4ZDVieTFsZjVWQUVSazlEUFFoQmFOcmNUSmtxMFd4ck1YZlNlVzI4V1NPaGZMZlpDbGkzTmdmN3dIMy1hWXNGbEM?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8795,
+          35.493
+        ],
+        [
+          33.878,
+          35.495
+        ]
+      ]
+    },
     {
-     "name": "Google News",
-     "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNbGJ5eVFWbEJmR3FGa3A4NUtKXy04eWQxaC1uSlZBM0tNWjctNGtZYVhPajhZeV9heDR2Mk52QWFIQVk2ZVdyUXd0RWpHV3hCNWhSelYydV9lbzdlVV9HRG1UNXZXbTlqNmRDbUpVXzBxM0xpdm5pUzYzdlZ0WUd5MG5UZFZfZlM1TElwZjhtaW9ZUHJaTG9SOGM0U2tJTEVDR3FTTkRIVmdSWHB4eU42YUZtbUdoLV9RTFhlRkRSRF80ak5iUVdtWFZkb2pHa2NfUlBWbU9rT0luaU1GTTRBcFhVYl8xd0NQZ0hBRjhfc1ZOS25BSVBaeHM3ckFHeGxjZzZqTWxWSWd1SlBMWW1OQThGMkVkQWJhRzFsdjNlOUZVV2VBM0dZeGRCRW5UOEpIN1JVUGpCSVhzU21jeWFOczVZbzV2Z3NVUjlMb01pMHhvTUQ0MjdZRi1tbTNTMTdXN0JlWEZubzVnV1IxQnhybE94akMxWUpnMnVZeGd6VTdNMmRPSjlSTER1N1lXSFU0dFMwQ2E1T3V4T1dKLUVmWGkwX1RiVG0tZmFtalhEVExvNWRjenJpM2hZRkhCdmFOZEJ4RWJFd2l6MHljSHhwcVNNOHNTMWtwclFRdGtQQmpCTFBXTFJPNGNyQ0RiMXY5bVdCNTVzZk9yUGZLdzBNaERBVUR2OTMyejBkQ3p0aUtfd2Z3eldtanVlajRYYk43VjlGcFZpb1RqZ1FYTGREU2hJb1BCbWl6MTRyeElHUjlpMFd2TVk4ZDVieTFsZjVWQUVSazlEUFFoQmFOcmNUSmtxMFd4ck1YZlNlVzI4V1NPaGZMZlpDbGkzTmdmN3dIMy1hWXNGbEM?oc=5"
+      "id": "salim-salam-road-and-tunnel-traffic-2026-12-21T0626",
+      "spot": "Salim Salam road and tunnel#traffic",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-21T06:26:31Z",
+      "note": "TMC: heavy traffic from the Sports City towards the Cola bridge up to the Salim Salam tunnel.",
+      "note_ar": "التحكم المروري: حركة سير كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولاً إلى نفق سليم سلام.",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNbGJ5eVFWbEJmR3FGa3A4NUtKXy04eWQxaC1uSlZBM0tNWjctNGtZYVhPajhZeV9heDR2Mk52QWFIQVk2ZVdyUXd0RWpHV3hCNWhSelYydV9lbzdlVV9HRG1UNXZXbTlqNmRDbUpVXzBxM0xpdm5pUzYzdlZ0WUd5MG5UZFZfZlM1TElwZjhtaW9ZUHJaTG9SOGM0U2tJTEVDR3FTTkRIVmdSWHB4eU42YUZtbUdoLV9RTFhlRkRSRF80ak5iUVdtWFZkb2pHa2NfUlBWbU9rT0luaU1GTTRBcFhVYl8xd0NQZ0hBRjhfc1ZOS25BSVBaeHM3ckFHeGxjZzZqTWxWSWd1SlBMWW1OQThGMkVkQWJhRzFsdjNlOUZVV2VBM0dZeGRCRW5UOEpIN1JVUGpCSVhzU21jeWFOczVZbzV2Z3NVUjlMb01pMHhvTUQ0MjdZRi1tbTNTMTdXN0JlWEZubzVnV1IxQnhybE94akMxWUpnMnVZeGd6VTdNMmRPSjlSTER1N1lXSFU0dFMwQ2E1T3V4T1dKLUVmWGkwX1RiVG0tZmFtalhEVExvNWRjenJpM2hZRkhCdmFOZEJ4RWJFd2l6MHljSHhwcVNNOHNTMWtwclFRdGtQQmpCTFBXTFJPNGNyQ0RiMXY5bVdCNTVzZk9yUGZLdzBNaERBVUR2OTMyejBkQ3p0aUtfd2Z3eldtanVlajRYYk43VjlGcFZpb1RqZ1FYTGREU2hJb1BCbWl6MTRyeElHUjlpMFd2TVk4ZDVieTFsZjVWQUVSazlEUFFoQmFOcmNUSmtxMFd4ck1YZlNlVzI4V1NPaGZMZlpDbGkzTmdmN3dIMy1hWXNGbEM?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
     }
-   ],
-   "path": [
-    [
-     33.893,
-     35.493
-    ],
-    [
-     33.884,
-     35.4905
-    ],
-    [
-     33.877,
-     35.488
-    ]
-   ]
-  }
- ]
+  ]
 }
