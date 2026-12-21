@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:42:28Z",
+  "generated_at": "2026-12-21T22:07:28Z",
   "window_hours": 12,
   "entries": [
     {
@@ -129,95 +129,6 @@
           35.4945
         ]
       ]
-    },
-    {
-      "id": "burj-al-murr-2026-12-21T1805",
-      "spot": "Burj al-Murr",
-      "name": "Burj al-Murr",
-      "name_ar": "برج المر",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T18:05:52Z",
-      "note": "Roads closed in Beirut from the Ring to Burj al-Murr.",
-      "note_ar": "طرقات مقطوعة في بيروت من الرينغ إلى برج المرّ.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8975,
-          35.495
-        ],
-        [
-          33.898,
-          35.5005
-        ]
-      ],
-      "checked": "2026-12-21T21:07:27Z",
-      "checks": 1,
-      "since": "2026-12-21T21:07:27Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "ring-bridge-fouad-chehab-2026-12-21T1658",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-21T16:58:10Z",
-      "note": "Protesters blocked the road on the Ring Bridge.",
-      "note_ar": "قطع طريق جسر الرينغ.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204299"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210085"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQTEM2ZjRfSHdqVnREN3lQVHduSzNpeFlNc01QNjZCN0x2c0RnMUU4YXQ2cE1pYzNvaFhKWHhMVUpkbklpdUl0cmxycUNPWG5yd2RBUHptcVJlZlllUlhfMkp1cVNqMWZZSTM4VTVkMGdlQWdwcW5tcDI5NVY1Umc0TmJXaEhVdmJJNHNOSGc5bEo1Z0Y1Z2pJSVNRZ3ZrUmJxZWwxdS1iWVFJQi12bS02eXpZVGJNZGxnMUxVOWdGSGp0Ti1ESVdma2xJR2FoMlk4Vl83VVFUaFpKbG1xbjJ0eUktNGxNWlM3VW1EeVhlQVNrb1M4dEg3YUI4ai0yYzlDb0FQT0JZanBpWTRFY205ZDFzVC0xbnVuSWJ1bjJPdHlnQkd4ODY4MFowT1hMbXF6aEx3bkVDUnkydXFVc2ttR1NLcnMwRnMyUldTQ01xeWNtVW5OWVdMME9tWldaRnVLRnNDQk1SWnR4ZVlkUGdMLVpqVHdwLXF2TW1lODRZLUxXRmo4Q1dtV2x3NWdCMmMtSVU4Y2VvV25KalBOX3ZQV2FqanFMMURrVWRGdFlSUzJZTERpUWgxMzBNandraFpkMVdPZTFlREdqTHpGWWRLbDBpeUJOb1ZRWm4tVGJ3UVR1a0ljaDhqNVFQLVBIUXliYnBYd1RPVS1vOC1PYUI0c0twRExYblNjZGRQWjJn?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "last": "2026-12-21T18:05:52Z",
-      "photo": {
-        "src": "photos/nabatiehchannel-210085.jpg",
-        "url": "https://t.me/nabatiehchannel/210085"
-      },
-      "checked": "2026-12-21T21:07:27Z",
-      "checks": 1,
-      "since": "2026-12-21T21:07:27Z",
-      "traffic_check": "none"
     }
   ]
 }
