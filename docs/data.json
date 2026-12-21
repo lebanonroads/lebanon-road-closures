@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:27:11Z",
+  "generated_at": "2026-12-21T11:37:10Z",
   "window_hours": 12,
   "entries": [
     {
@@ -29,36 +29,6 @@
         [
           33.89,
           35.56
-        ]
-      ]
-    },
-    {
-      "id": "justice-palace-adlieh-beit-al-mohami-traffic-2026-12-21T0933",
-      "spot": "Justice Palace / Adlieh / Beit al-Mohami#traffic",
-      "name": "Justice Palace / Adlieh / Beit al-Mohami",
-      "name_ar": "العدلية / بيت المحامي",
-      "area": "Beirut",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-21T09:33:19Z",
-      "note": "TMC: heavy traffic at the Adlieh roundabout and the roads leading to it.",
-      "note_ar": "التحكم المروري: حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية إليها.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxPMGxlV2NlUlBfUGpadnRxSmRsc1ZoTDBGd2haeEtMbjgtUnVCWDZPZTBfLXlFdVRQSnM0N1pDeXZxc05OUFJxSHZtNVBWUFRRekM4blR4d3lrWFZJak9DT2d3b2ZVSF84QjNlUC1wUjVqZnZneUJ1c0phRW9sSVdWLXdFeUVDSTNCa09ROXA5Z1RKYkI5aUVhNWI0bzk5aHd6VTNjbEZQQU4takU2UW0taUVPOE9FcVJIQVVBZjhYUjY0OGZmODMxWTNZb3RWSjRWd1A4ZzdIc1g5N1dRcFpYdVE2V2t3QmlIbExtQm43UFVJY3JrblMxSEVJVmhDYTFfZXo5WVJwMllfcmhkYVJBbHhmdU1fdVk5QXY2RkdjbC1nNzlqbUR5b1NWVDlVeTJsQ0JhcDg2TjNuTF9rYVFYdVFuaXR0aWhUZDRKc2VYVFE5di1PYTZ0QVVpQWZGLWtmMEpZOWdFOHhKekZiN1R5ZHFOYVNYYjZ4YldCWkpnWGJEelp3S3hmbHhkNWhheFg3ZmdnVENKd1BxR1E2NGdabDkxN0RKS0w5dTJCNkoyeGFYaXk0RVl1VU01bmx2RU40bFRpOHZlZHZBc1h4bUZwNmpOdkpBZVZtMjZOeEQ1czZLMmZuZ0dTdnNPdE9BbGJlSTJheEMyV2k0T1psZ3Y2MjhlSnFXUlBLdzVVaUhsYVRzTDNWZzVEaGt5d0wyUDNEMUowM2RndXNMVTh2VkcyVmVxMkVCNGFNTmhvbVh2TnpwUXZyQVlsNkJZaWFnTnh2MWxlNUg0NDNzVGVoaHpLWnlZYm14RGpmdEE?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.88,
-          35.512
-        ],
-        [
-          33.877,
-          35.515
         ]
       ]
     }
