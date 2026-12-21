@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-21T19:02:27Z",
+  "generated_at": "2026-12-21T19:12:28Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "al-nabi-shayth-place-33-874-36-11-2026-12-21T1909",
+      "spot": "Al Nabi Shayth|place@33.874,36.11",
+      "name": "Al Nabi Shayth",
+      "name_ar": "النبي شيث",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-21T19:09:39Z",
+      "note": "Placed at the town centre; the exact road is not known. 🏴قطع اوتستراد بعلبك عند مفرق النبي شيت",
+      "note_ar": "🏴قطع اوتستراد بعلبك عند مفرق النبي شيت",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210092"
+        }
+      ],
+      "path": [
+        [
+          33.87388,
+          36.10969
+        ],
+        [
+          33.87148,
+          36.11209
+        ]
+      ]
+    },
+    {
+      "id": "ayn-el-mrayseh-place-33-902-35-488-2026-12-21T1908",
+      "spot": "Ayn El Mrayseh|place@33.902,35.488",
+      "name": "Ayn El Mrayseh",
+      "name_ar": "عين المريسة",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-21T19:08:51Z",
+      "note": "Placed at the town centre; the exact road is not known. 🏴قطع طريق عين المريسة قرب فرن الخباز",
+      "note_ar": "🏴قطع طريق عين المريسة قرب فرن الخباز",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210091"
+        }
+      ],
+      "path": [
+        [
+          33.90165,
+          35.4882
+        ],
+        [
+          33.89925,
+          35.4906
+        ]
+      ]
+    },
     {
       "id": "bechara-el-khoury-2026-12-21T1900",
       "spot": "Bechara el-Khoury",
@@ -99,7 +159,7 @@
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-21T16:58:10Z",
@@ -117,6 +177,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNajlPaGh3UHBsenl1ejM2U29lWkZDdXZmQXotYXhsU2NrQ3J2Zjk0ZnNja0xKNTcyQnFhSm5TQ2lYSFFsamN1ZmhxTXhZdWp2dG84LVFqZzgxd1NmblVZWWkteERTUndYOEVvQXNjZFFOZFZQTU1aa2hvVW0wYzFhY1RYUFdzcC01TEZCUDRaVjNyalpSUHU3U2szcEExc2dHTVBCV2FEWDNVaVMya3p3a0pYWEFIX1R5U2xsMDZqdmNJWVBMMTVGajFvOEY4SG1yRTBNSVBzOENFNnI4NXhaNDl1M25uTVFHdGdSeVJ2aWw3T0ZMLWJIS0hnc3k5amxENEhkdmRpdzhjb1NGeEZWNDJvbmtXQ29vbHhDWlBJQzlnUGpOazJKc0JmRTRtaUlDSzJfaTZ4Z3pXU0xpMU5tdG5fVi14cVpSMWJzZzlPMS1uelRxMGozYVpGZndiVzVaYW4zS3NSbHUzTXlfeTg3NGxaTWYtVjVRMVBuT3Z1NmRrY1E?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQTEM2ZjRfSHdqVnREN3lQVHduSzNpeFlNc01QNjZCN0x2c0RnMUU4YXQ2cE1pYzNvaFhKWHhMVUpkbklpdUl0cmxycUNPWG5yd2RBUHptcVJlZlllUlhfMkp1cVNqMWZZSTM4VTVkMGdlQWdwcW5tcDI5NVY1Umc0TmJXaEhVdmJJNHNOSGc5bEo1Z0Y1Z2pJSVNRZ3ZrUmJxZWwxdS1iWVFJQi12bS02eXpZVGJNZGxnMUxVOWdGSGp0Ti1ESVdma2xJR2FoMlk4Vl83VVFUaFpKbG1xbjJ0eUktNGxNWlM3VW1EeVhlQVNrb1M4dEg3YUI4ai0yYzlDb0FQT0JZanBpWTRFY205ZDFzVC0xbnVuSWJ1bjJPdHlnQkd4ODY4MFowT1hMbXF6aEx3bkVDUnkydXFVc2ttR1NLcnMwRnMyUldTQ01xeWNtVW5OWVdMME9tWldaRnVLRnNDQk1SWnR4ZVlkUGdMLVpqVHdwLXF2TW1lODRZLUxXRmo4Q1dtV2x3NWdCMmMtSVU4Y2VvV25KalBOX3ZQV2FqanFMMURrVWRGdFlSUzJZTERpUWgxMzBNandraFpkMVdPZTFlREdqTHpGWWRLbDBpeUJOb1ZRWm4tVGJ3UVR1a0ljaDhqNVFQLVBIUXliYnBYd1RPVS1vOC1PYUI0c0twRExYblNjZGRQWjJn?oc=5"
         }
       ],
       "path": [
