@@ -1255,5 +1255,43 @@
         35.4975
       ]
     ]
+  },
+  "Ain el-Mreisseh": {
+    "area": "Beirut",
+    "aliases": [
+      "عين المريسة",
+      "عين المريسه",
+      "ain el mreisseh",
+      "ain el-mreisseh"
+    ],
+    "path": [
+      [
+        33.9012,
+        35.487
+      ],
+      [
+        33.9008,
+        35.4945
+      ]
+    ]
+  },
+  "Nabi Chit junction (Baalbek highway)": {
+    "area": "Bekaa",
+    "aliases": [
+      "مفرق النبي شيت",
+      "مفرق النبي شيث",
+      "nabi chit junction",
+      "nabi sheet junction"
+    ],
+    "path": [
+      [
+        33.879,
+        36.093
+      ],
+      [
+        33.887,
+        36.099
+      ]
+    ]
   }
 }

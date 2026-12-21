@@ -4,17 +4,17 @@
   "entries": [
     {
       "id": "al-nabi-shayth-place-33-874-36-11-2026-12-21T1909",
-      "spot": "Al Nabi Shayth|place@33.874,36.11",
-      "name": "Al Nabi Shayth",
-      "name_ar": "النبي شيث",
-      "area": "",
+      "spot": "Nabi Chit junction (Baalbek highway)",
+      "name": "Nabi Chit junction (Baalbek highway)",
+      "name_ar": "مفرق النبي شيت",
+      "area": "Bekaa",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
-      "precision": "town",
+      "precision": "spot",
       "t": "2026-12-21T19:09:39Z",
-      "note": "Placed at the town centre; the exact road is not known. 🏴قطع اوتستراد بعلبك عند مفرق النبي شيت",
-      "note_ar": "🏴قطع اوتستراد بعلبك عند مفرق النبي شيت",
+      "note": "Protesters blocked the Baalbek highway at the Nabi Chit junction.",
+      "note_ar": "قطع أوتوستراد بعلبك عند مفرق النبي شيت.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -23,28 +23,28 @@
       ],
       "path": [
         [
-          33.87388,
-          36.10969
+          33.879,
+          36.093
         ],
         [
-          33.87148,
-          36.11209
+          33.887,
+          36.099
         ]
       ]
     },
     {
       "id": "ayn-el-mrayseh-place-33-902-35-488-2026-12-21T1908",
-      "spot": "Ayn El Mrayseh|place@33.902,35.488",
-      "name": "Ayn El Mrayseh",
+      "spot": "Ain el-Mreisseh",
+      "name": "Ain el-Mreisseh",
       "name_ar": "عين المريسة",
-      "area": "",
+      "area": "Beirut",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
-      "precision": "town",
+      "precision": "spot",
       "t": "2026-12-21T19:08:51Z",
-      "note": "Placed at the town centre; the exact road is not known. 🏴قطع طريق عين المريسة قرب فرن الخباز",
-      "note_ar": "🏴قطع طريق عين المريسة قرب فرن الخباز",
+      "note": "Protesters blocked the road in Ain el-Mreisseh near Furn al-Khabbaz.",
+      "note_ar": "قطع طريق عين المريسة قرب فرن الخباز.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -53,12 +53,12 @@
       ],
       "path": [
         [
-          33.90165,
-          35.4882
+          33.9012,
+          35.487
         ],
         [
-          33.89925,
-          35.4906
+          33.9008,
+          35.4945
         ]
       ]
     },
@@ -73,8 +73,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-21T19:00:01Z",
-      "note": "فتح طريق بشارة الخوري",
-      "note_ar": "فتح طريق بشارة الخوري",
+      "note": "Bechara el-Khoury road reopened.",
+      "note_ar": "فتح طريق بشارة الخوري.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
