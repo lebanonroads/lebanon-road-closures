@@ -1,36 +1,24 @@
 {
-  "generated_at": "2026-12-22T20:59:04Z",
+  "generated_at": "2026-12-22T21:24:03Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "salim-salam-road-and-tunnel-2026-12-22T2031",
+      "id": "salim-salam-road-and-tunnel-2026-12-22T2118",
       "spot": "Salim Salam road and tunnel",
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-22T20:31:54Z",
-      "note": "Hezbollah supporters blocked the Salim Salam road in Beirut with garbage containers.",
-      "note_ar": "مناصرو حزب الله يقطعون طريق سليم سلام في بيروت بمستوعبات النفايات.",
+      "t": "2026-12-22T21:18:45Z",
+      "note": "🚨طريق سليم سلام اصبحت سالكة امام حركة السير",
+      "note_ar": "🚨طريق سليم سلام اصبحت سالكة امام حركة السير",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210182"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204460"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204468"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/310991"
+          "url": "https://t.me/nabatiehchannel/210187"
         }
       ],
       "path": [
@@ -46,12 +34,7 @@
           33.877,
           35.488
         ]
-      ],
-      "last": "2026-12-22T20:44:29Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-204468.jpg",
-        "url": "https://t.me/bintjbeilnews/204468"
-      }
+      ]
     },
     {
       "id": "grand-serail-riad-al-solh-2026-12-22T1821",
