@@ -1,48 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:24:22Z",
+  "generated_at": "2026-12-22T22:49:23Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "grand-serail-riad-al-solh-2026-12-22T1821",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي الحكومي / رياض الصلح",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Rally",
-      "precision": "spot",
-      "t": "2026-12-22T21:48:38Z",
-      "note": "All Beirut roads are open again, Al Jadeed's reporter says.",
-      "note_ar": "جميع طرقات بيروت سالكة، بحسب مراسل الجديد.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210188"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/310934"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204441"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210177"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
