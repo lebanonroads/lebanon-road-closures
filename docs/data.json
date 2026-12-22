@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-22T21:24:03Z",
+  "generated_at": "2026-12-22T21:49:21Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-22T2148",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-22T21:48:38Z",
+      "note": "Placed at the town centre; the exact road is not known. 🚨 مراسل \"الجديد\": جميع طرقات بيروت سالكة",
+      "note_ar": "🚨 مراسل \"الجديد\": جميع طرقات بيروت سالكة",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210188"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ]
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-22T2118",
       "spot": "Salim Salam road and tunnel",
