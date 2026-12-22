@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-22T20:19:03Z",
+  "generated_at": "2026-12-22T20:34:03Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-22T2031",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-22T20:31:54Z",
+      "note": "🚨 مراسل الجديد: قطع طريق سليم سلام بمستوعبات النفايات",
+      "note_ar": "🚨 مراسل الجديد: قطع طريق سليم سلام بمستوعبات النفايات",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210182"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204460"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ],
+      "last": "2026-12-22T20:33:26Z"
+    },
     {
       "id": "grand-serail-riad-al-solh-2026-12-22T1821",
       "spot": "Grand Serail / Riad al-Solh",
