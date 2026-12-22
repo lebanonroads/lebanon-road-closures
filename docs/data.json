@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:18:44Z",
+  "generated_at": "2026-12-22T10:38:43Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "sassine-achrafieh-traffic-2026-12-22T0833",
-      "spot": "Sassine / Achrafieh#traffic",
-      "name": "Sassine / Achrafieh",
-      "name_ar": "ساسين",
-      "area": "Beirut",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-22T08:33:44Z",
-      "note": "Traffic control: heavy traffic on Charles Malek Avenue in Achrafieh and on the Emile Lahoud highway towards Karantina.",
-      "note_ar": "التحكم المروري: حركة المرور كثيفة على جادة شارل مالك في الأشرفية وعلى أوتوستراد الرئيس لحود باتجاه الكرنتينا.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMisAZBVV95cUxPUXlNSUNrd05kbDJjX1NFUWlvRExKcHFqelRqTEFMaDZ2WmdkNlZwMG9sRmlCMy1NS1dtZjJiVTY4ZnFISzNJcDd4azVuLXNJbEMwVGVwMmVYOU5NTVhYUC0xdVpNZTBEN1lmS19SdExvTjE5SXVjWVh0NXpZejEtZ1BEZzVqRkUzN2Y2LXRXVFJDU2NUUWo0cE84Qjl4SVc0RHRqQzNFN211dHc3VzZsTjY4Wmc3V0lwTkxQSy1fTlJPd1FEWUsxOUN4c1NXSVdCcHAwNlZrUGV4N0RFNGttcjFZLVlhOXpZTzNRMDFEcTFJUUF1cWwtVk94MHBiZk5acUpjMTlwZ1VFMTdMQTA2dERlc1g2Wkk0VUxKamliSVZqNU9JYlVTalZDVzVETkVUYnkwVkNpSXZaTzZRZDRHN0t5NmVONEt3R0hEd3J4OUNKd1hfZmg4RDUtdjVha1ZMd3oyd2NjQjlZV2MwMTB1QkxaVjNGd1hFZ3VWZ1FvU1JVNm00dWQteVdlbmxsa19wU2VWN2l1S3hPUmNnRVh4dGpVU2lIMm5xQzVRaG1XMDZfcHBISDNzZzRTelBpQzJqNnUxbEVNVGhpcWFRR3F1NU1TSk14ajRRWGJsUC12VTRoQmVOXzlsZnNycUQ4MXI1cEVoMzF1SzJQQjNGdHptM3dpLWNWY3Fidm4xc1M2U1F5a0tqWmFXN2plMkpCd3JXQzNIOVllckxKbW9tbUpZOThZUzZGOXFqU1Z2UDRDZXNfYi1kd1hacTFCOTlYX2lLaV9COGRFcFAxU2xnZElCSHlhc0U5aWVXTTA0YzR0Z0JfdTY5dTRVQ2xHU1o1cTMzbW1WakRWdHQxWjZpcjlKelQ2clBQQ0NzX3FQUXVmY1Z0N0tCS0ZzdHNMa2lNMGg0Z2lrS2ZteWlFS3U0NVZnckZHa2x3Q2lpX0wxUjFXandQanM5MDV3bFdBX0RvRmJfbXFUREJQckxBemRBRFRnYUJNRWZMU3EyX0dfdENub3dJS2FvNHh5UHphYmxodmQ2aXdEQTJfWUdVSG9fRHBiOFNKV29FcW9ya2FzYXlCRnY?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8875,
-          35.52
-        ],
-        [
-          33.8855,
-          35.524
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
