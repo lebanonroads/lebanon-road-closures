@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:49:04Z",
+  "generated_at": "2026-12-22T20:59:04Z",
   "window_hours": 12,
   "entries": [
     {
@@ -94,7 +94,7 @@
       "name": "Bechara el-Khoury",
       "name_ar": "بشارة الخوري",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -129,7 +129,11 @@
           35.509
         ]
       ],
-      "last": "2026-12-22T17:54:13Z"
+      "last": "2026-12-22T17:54:13Z",
+      "checked": "2026-12-22T20:59:04Z",
+      "checks": 1,
+      "since": "2026-12-22T20:59:04Z",
+      "traffic_check": "none"
     }
   ]
 }
