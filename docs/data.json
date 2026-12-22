@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-22T20:31:54Z",
-      "note": "🚨 مراسل الجديد: قطع طريق سليم سلام بمستوعبات النفايات",
-      "note_ar": "🚨 مراسل الجديد: قطع طريق سليم سلام بمستوعبات النفايات",
+      "note": "Hezbollah supporters blocked the Salim Salam road in Beirut with garbage containers.",
+      "note_ar": "مناصرو حزب الله يقطعون طريق سليم سلام في بيروت بمستوعبات النفايات.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -27,6 +27,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204468"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/310991"
         }
       ],
       "path": [
