@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:49:21Z",
+  "generated_at": "2026-12-22T21:59:21Z",
   "window_hours": 12,
   "entries": [
     {
@@ -104,53 +104,6 @@
         ]
       ],
       "last": "2026-12-22T20:13:00Z"
-    },
-    {
-      "id": "bechara-el-khoury-2026-12-22T1628",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-22T16:28:37Z",
-      "note": "Hezbollah supporters blocked the Bechara el-Khoury intersection in Beirut.",
-      "note_ar": "مناصرو حزب الله يقطعون الطريق عند تقاطع بشارة الخوري في بيروت.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204408"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210146"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/310887"
-        },
-        {
-          "name": "LBCI",
-          "url": "https://www.lbcgroup.tv/news/latest-news/973946/title/ar"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
-        ]
-      ],
-      "last": "2026-12-22T17:54:13Z",
-      "checked": "2026-12-22T20:59:04Z",
-      "checks": 1,
-      "since": "2026-12-22T20:59:04Z",
-      "traffic_check": "none"
     }
   ]
 }
