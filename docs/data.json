@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:29:03Z",
+  "generated_at": "2026-12-22T16:39:02Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204408"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210146"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.88,
           35.509
         ]
-      ]
+      ],
+      "last": "2026-12-22T16:35:49Z"
     }
   ]
 }
