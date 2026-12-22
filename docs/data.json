@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:37:44Z",
+  "generated_at": "2026-12-22T00:02:44Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -38,7 +38,11 @@
       "photo": {
         "src": "photos/nabatiehchannel-210101.jpg",
         "url": "https://t.me/nabatiehchannel/210101"
-      }
+      },
+      "checked": "2026-12-22T00:02:44Z",
+      "checks": 1,
+      "since": "2026-12-22T00:02:44Z",
+      "traffic_check": "none"
     },
     {
       "id": "grand-serail-riad-al-solh-2026-12-21T1932",
