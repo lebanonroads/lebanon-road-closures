@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:02:44Z",
+  "generated_at": "2026-12-22T00:27:44Z",
   "window_hours": 12,
   "entries": [
     {
@@ -50,7 +50,7 @@
       "name": "Grand Serail / Riad al-Solh",
       "name_ar": "السراي",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Rally",
       "precision": "spot",
@@ -77,7 +77,11 @@
           35.505
         ]
       ],
-      "last": "2026-12-21T21:26:00Z"
+      "last": "2026-12-21T21:26:00Z",
+      "checked": "2026-12-22T00:27:44Z",
+      "checks": 1,
+      "since": "2026-12-22T00:27:44Z",
+      "traffic_check": "none"
     }
   ]
 }
