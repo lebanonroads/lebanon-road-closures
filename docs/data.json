@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-23T19:15:14Z",
+  "generated_at": "2026-12-23T19:40:15Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "corniche-al-mazraa-2026-12-23T1937",
+      "spot": "Corniche al-Mazraa",
+      "name": "Corniche al-Mazraa",
+      "name_ar": "كورنيش المزرعة",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T19:37:36Z",
+      "note": "فتح طريق عائشة بكار وكورنيش المزرعة واستمرار قطع طريق قصقص",
+      "note_ar": "فتح طريق عائشة بكار وكورنيش المزرعة واستمرار قطع طريق قصقص",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204603"
+        }
+      ],
+      "path": [
+        [
+          33.883,
+          35.49
+        ],
+        [
+          33.8805,
+          35.505
+        ]
+      ]
+    },
+    {
+      "id": "hippodrome-qasqas-2026-12-23T1937",
+      "spot": "Hippodrome / Qasqas",
+      "name": "Hippodrome / Qasqas",
+      "name_ar": "سباق الخيل",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T19:37:36Z",
+      "note": "فتح طريق عائشة بكار وكورنيش المزرعة واستمرار قطع طريق قصقص",
+      "note_ar": "فتح طريق عائشة بكار وكورنيش المزرعة واستمرار قطع طريق قصقص",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204603"
+        }
+      ],
+      "path": [
+        [
+          33.8765,
+          35.5015
+        ],
+        [
+          33.8715,
+          35.4975
+        ]
+      ]
+    },
     {
       "id": "aicha-bakkar-place-33-891-35-486-2026-12-23T1909",
       "spot": "Aicha Bakkar|place@33.891,35.486",
@@ -35,84 +95,6 @@
           35.4888
         ]
       ]
-    },
-    {
-      "id": "corniche-al-mazraa-2026-12-23T1909",
-      "spot": "Corniche al-Mazraa",
-      "name": "Corniche al-Mazraa",
-      "name_ar": "كورنيش المزرعة",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T19:09:42Z",
-      "note": "Residents blocked Corniche al-Mazraa over army arrests in the Cola shooting case.",
-      "note_ar": "قطع أهالي المنطقة كورنيش المزرعة احتجاجًا على توقيفات الجيش في قضية الكولا.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204599"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210292"
-        }
-      ],
-      "path": [
-        [
-          33.883,
-          35.49
-        ],
-        [
-          33.8805,
-          35.505
-        ]
-      ],
-      "last": "2026-12-23T19:09:49Z"
-    },
-    {
-      "id": "hippodrome-qasqas-2026-12-23T1847",
-      "spot": "Hippodrome / Qasqas",
-      "name": "Hippodrome / Qasqas",
-      "name_ar": "سباق الخيل",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T18:47:39Z",
-      "note": "Tariq al-Jdideh residents blocked the Qasqas road, demanding the release of those arrested over the Cola shooting.",
-      "note_ar": "قطع أهالي طريق الجديدة طريق قصقص للمطالبة بالإفراج عن الموقوفين في قضية إطلاق النار في الكولا.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210286"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204595"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311361"
-        }
-      ],
-      "path": [
-        [
-          33.8765,
-          35.5015
-        ],
-        [
-          33.8715,
-          35.4975
-        ]
-      ],
-      "last": "2026-12-23T19:08:00Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-204595.jpg",
-        "url": "https://t.me/bintjbeilnews/204595"
-      }
     }
   ]
 }
