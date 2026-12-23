@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:50:13Z",
+  "generated_at": "2026-12-23T19:00:17Z",
   "window_hours": 12,
   "entries": [
     {
@@ -49,6 +49,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210286"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204595"
         }
       ],
       "path": [
@@ -60,7 +64,12 @@
           33.8715,
           35.4975
         ]
-      ]
+      ],
+      "last": "2026-12-23T18:55:38Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-204595.jpg",
+        "url": "https://t.me/bintjbeilnews/204595"
+      }
     },
     {
       "id": "cola-roundabout-2026-12-23T1847",
@@ -79,6 +88,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210286"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204595"
         }
       ],
       "path": [
@@ -90,7 +103,12 @@
           33.878,
           35.495
         ]
-      ]
+      ],
+      "last": "2026-12-23T18:55:38Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-204595.jpg",
+        "url": "https://t.me/bintjbeilnews/204595"
+      }
     }
   ]
 }
