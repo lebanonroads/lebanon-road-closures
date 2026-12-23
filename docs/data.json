@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T11:14:55Z",
+  "generated_at": "2026-12-23T11:19:56Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "nahr-el-mawt-highway-traffic-2026-12-23T1115",
+      "spot": "Nahr el-Mawt highway#traffic",
+      "name": "Nahr el-Mawt highway",
+      "name_ar": "نهر الموت",
+      "area": "Metn",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-23T11:15:19Z",
+      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت  www.akhbaralyawm.com",
+      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت  www.akhbaralyawm.com",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxQZHN1QnVyUmZzeGo1WFc5alZyMmRKcll1UHh0QjI0ZGgwT2FwdkV4Ym82WmZSWFlRQ0hJR1hDdmVXNU5KTGxjZ1RXM2F4VTF6OC1yTnp0eEVmeGJTTmlvbGtGR0pBNXJWXzd5cndGc2ttYVNGMlFFVmliTDVSMnNMVDliOERpNWdHT0ZKSHFXZHFYM1Z0TXZrVFRtRkV2WEVudzZwZWhBNmJXM256aHUxOHJzbm9IdFJqQzN6NExYZlFjUHBEUzNZTHd1RW1BZ0Z4VHFJME03U1diY0YwaGZRMEVEMjctdDE4VTVfa3hpVjNocjVPUDU3NURJcVpOM2pWV2VSVWNGbC1pRWpkZ3JjTFB5SzMzbFNCV3N6OUVySkZKU2hQdksyMmxrYkxWVU5ZRVU5N1J3akpDU01LLWdJblBqbkdlWTBvQ1JLQ2Ywa3N6LWFWRG5iUGtVTzJwT3RZRHd1bnM0bnN0TnhEX0dPQ0N0bF82UXFhaTJ6MUVJRV9vdmE3czQ5UERNaWFIaTNPVXlfTEhzeEh2cU4zVzY2S2VfNldCaFo0V2ZTLXFKTWl1N0FVZ2VCcHh2N1hlRzVJYkFYYTdyYmltWlNJT1YzNkd4N2NwNFgtR3ZJdGFuZ3JmV2NFSWUzNFgxa3ZYclFGZ2c1OGZ1Z1QyNmFJMGg4OEcwSWczWGdVcl90UjNlM0tIRW5SeVlRZmlxT1BTUGl0SXV6R1RHRmc3S1ZiTUNfWTlOWWtRQ0h1TnNiNmE4NHZobW9XNTRGbVE0TmI0enVNVGphUXRSbzFVNjJHWDRyN0x0N3JKWFhZMWRWdmNnUzJvM1hpTTFOZE95Z2EtbWgta3pFd0swSGVKd2FrdE1aZmdiVGZUV2hhdGZMdFRfVEN4c0tpY1J6QTM4b2FsRVQ1LWhid2FoY2NFQXlQZzlROVNUX3c0c1pCS1lHazhxWVFHclNKVzExRktEajlKdVRHdGNJSEw5WUVJRV9HUjV2MzVQd2hEa3NPRTZtTnVrR3B1OFM4aWJpc3VMNk1jMVltS042a0J5TlZUalZqWmNiTWZ6NTMxSUhnUFRMeExXMm5xc1BiWGZmSmFzY3l3SnJtYi05WlQ4NmdSYU1YOEtCX3Rn?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8961,
+          35.5641
+        ],
+        [
+          33.8985,
+          35.5679
+        ]
+      ]
+    },
     {
       "id": "jounieh-place-33-975-35-619-traffic-2026-12-23T1106",
       "spot": "Jounieh|place@33.975,35.619#traffic",
@@ -254,53 +284,6 @@
       "checked": "2026-12-23T10:24:58Z",
       "checks": 1,
       "since": "2026-12-23T10:24:58Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "dakhliyeh-intersection-bourj-hammoud-2026-12-23T0715",
-      "spot": "Dakhliyeh intersection (Bourj Hammoud)",
-      "name": "Dakhliyeh intersection (Bourj Hammoud)",
-      "name_ar": "تقاطع الدخولية - برج حمود",
-      "area": "Metn",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T07:15:49Z",
-      "note": "The Dakhliyeh intersection in Bourj Hammoud is blocked with burning tyres (traffic control).",
-      "note_ar": "تقاطع الدخولية في برج حمود مقطوع بالإطارات المشتعلة (التحكم المروري).",
-      "sources": [
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355872"
-        },
-        {
-          "name": "VDL News (Google News)",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44TWRJZGlFc0J6SWJfZHlTSXoxWjNnSnpfd1AtaHhscEdrcVFEMVVTVExCZ2R1VDlWd0N5amdCdU9OU01kRjBHZHBxMA?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPRjVqbXRWb3lMVkJTWEZ6bWQzUVE5dFBYalBhM1dvUGM2azRiWnJaYUwtOXJ6bnhLYkdrWmoxZlc2LWVORGVYRVlXcGlHUnZrTDdtMzd6LTk5VExkWHdvbVlrZzVIWlBDZXZZTUNJSnc0S0ZMWjFmejFaazVXOTdyTVN4OUVIRk1JWnZjSFlhQjBvRFNYLU5Sd3RDd2FTOS1wN1RZYnhza05GSFlxdUhOT2ZZcTltaWlweEdGcWRQeDB1dEpMbFRlMTJrSGpMQ0duSDJIYVRraU5oc2plQm84MXdrdlZnWk1kZWJHX2VLQkowU0QtUXdNT2g5bm1xeFdBRVljSF9aQ0daMk4zSFJMTUhXcHZ6MjdJOHEwVUxSd2diNmZJLW9uVk5Id0pWTGdkS1VLbTdBbEdJRHV6YXZ0eXFqNG5fWjh6ZThETWJwQ2wxdGdoN3Vlazd3LVh0M1VYSEYwZVZtNm1HU09pRmVzTnhfR1hDbmpjREhVcVVMZGNpWUowa1ljR2ZqMkttbkdSb2daZ21nQ1ZINlZyT3FhN1BYOXlnWFR2Q3dKUms4TFVtd1dqeFBaYXhpMTFpRXVNWFBIdXAteTlWT1QxTkNJVWZhMzhDXzZlRXY0RkkwNndtWWVMY0h0RF8xRjlRTEsxUmVrTzN2UGZ1ajZSelllcTJyd0lTdnRKYWpaUm1UTjYwa3VsZHhmbnBpUE5haUV6bHNqTUV0ZFBJR3pidVRsb0lxd2lrdmhya0ktMkc2OGdNa3lLZUtpbmlFNFdwbDBhY0dr?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kVEN3S2tibk5xMTFhVWR1S1lhNU1xa2dXSlNoc1I0MUhDLWFlV001MDlPQnZiMVJOVnFWR3lYQTd5eGdZVFZiMG01TQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8965,
-          35.5355
-        ],
-        [
-          33.8945,
-          35.5365
-        ]
-      ],
-      "last": "2026-12-23T07:19:54Z",
-      "checked": "2026-12-23T10:19:55Z",
-      "checks": 1,
-      "since": "2026-12-23T10:19:55Z",
       "traffic_check": "none"
     },
     {
