@@ -13,8 +13,8 @@
       "cause": "Traffic",
       "precision": "spot",
       "t": "2026-12-23T11:15:19Z",
-      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت  www.akhbaralyawm.com",
-      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد جونية عند المسلك الشرقي وعلى اوتوستراد النقاش باتجاه نهر الموت  www.akhbaralyawm.com",
+      "note": "Heavy traffic on the Naccache highway toward Nahr el-Mawt (traffic control).",
+      "note_ar": "حركة سير كثيفة على أوتوستراد النقاش باتجاه نهر الموت (التحكم المروري).",
       "sources": [
         {
           "name": "Google News",
@@ -43,8 +43,8 @@
       "cause": "Traffic",
       "precision": "town",
       "t": "2026-12-23T11:06:26Z",
-      "note": "Placed at the town centre; the exact road is not known. التحكم المروري: حركة سير كثيفة على المسلك الشرقي لأوتوستراد جونية - Lebanon ON. التحكم المروري: حركة سير كثيفة على المسلك الشرقي لأوتوستراد جونية  Lebanon ON",
-      "note_ar": "التحكم المروري: حركة سير كثيفة على المسلك الشرقي لأوتوستراد جونية - Lebanon ON. التحكم المروري: حركة سير كثيفة على المسلك الشرقي لأوتوستراد جونية  Lebanon ON",
+      "note": "Heavy traffic on the eastbound side of the Jounieh highway (traffic control).",
+      "note_ar": "حركة سير كثيفة على المسلك الشرقي لأوتوستراد جونية (التحكم المروري).",
       "sources": [
         {
           "name": "Google News",
@@ -63,37 +63,7 @@
       ]
     },
     {
-      "id": "beirut-place-33-897-35-477-2026-12-23T1042",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-23T10:42:10Z",
-      "note": "Placed at the town centre; the exact road is not known. 🚨بعد دقائق من فتحها، إعادة إغلاق طريق مطار بيروت من قبل مناصري الحزب",
-      "note_ar": "🚨بعد دقائق من فتحها، إعادة إغلاق طريق مطار بيروت من قبل مناصري الحزب",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210246"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ]
-    },
-    {
-      "id": "airport-road-2026-12-23T1025",
+      "id": "airport-road-2026-12-23T1046",
       "spot": "Airport road",
       "name": "Airport road",
       "name_ar": "طريق المطار",
@@ -102,10 +72,18 @@
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T10:25:43Z",
-      "note": "العمل على فتح طريق المطار",
-      "note_ar": "العمل على فتح طريق المطار",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reported open, a minute after a report that the way out of the airport was still closed.",
+      "note_ar": "أُفيد بفتح الطريق، بعد دقيقة من خبر عن بقاء طريق الخروج من المطار مقفلة.",
       "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204533"
@@ -133,29 +111,32 @@
           35.491
         ]
       ],
-      "last": "2026-12-23T10:45:49Z",
       "photo": {
         "src": "photos/bintjbeilnews-204535.jpg",
         "url": "https://t.me/bintjbeilnews/204535"
       }
     },
     {
-      "id": "nahr-el-mawt-highway-2026-12-23T0810",
+      "id": "nahr-el-mawt-highway-2026-12-23T1046",
       "spot": "Nahr el-Mawt highway",
       "name": "Nahr el-Mawt highway",
       "name_ar": "نهر الموت",
       "area": "Metn",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T08:10:00Z",
-      "note": "The highway at Nahr el-Mawt is closed toward Jounieh.",
-      "note_ar": "الأوتوستراد عند نهر الموت مقطوع باتجاه جونية.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -167,30 +148,29 @@
           33.8985,
           35.5679
         ]
-      ],
-      "last": "2026-12-23T08:10:00Z",
-      "checked": "2026-12-23T11:14:55Z",
-      "checks": 1,
-      "since": "2026-12-23T11:14:55Z",
-      "traffic_check": "none"
+      ]
     },
     {
-      "id": "karm-el-zeitoun-achrafieh-2026-12-23T0807",
+      "id": "karm-el-zeitoun-achrafieh-2026-12-23T1046",
       "spot": "Karm el-Zeitoun (Achrafieh)",
       "name": "Karm el-Zeitoun (Achrafieh)",
       "name_ar": "كرم الزيتون",
       "area": "Beirut",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T08:07:00Z",
-      "note": "Protesters have closed the Achrafieh - Karm el-Zeitoun road.",
-      "note_ar": "محتجون قطعوا طريق الأشرفية - كرم الزيتون.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355884"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -202,42 +182,29 @@
           33.8905,
           35.5315
         ]
-      ],
-      "last": "2026-12-23T08:07:00Z",
-      "checked": "2026-12-23T11:09:56Z",
-      "checks": 1,
-      "since": "2026-12-23T11:09:56Z",
-      "traffic_check": "none"
+      ]
     },
     {
-      "id": "choueifat-main-road-2026-12-23T0730",
+      "id": "choueifat-main-road-2026-12-23T1046",
       "spot": "Choueifat main road",
       "name": "Choueifat main road",
       "name_ar": "الشويفات",
       "area": "Aley",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T07:30:23Z",
-      "note": "The road in Choueifat is closed near the Dsouqi station.",
-      "note_ar": "الطريق في الشويفات مقطوعة قرب محطة الدسوقي.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311073"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -249,26 +216,29 @@
           33.8,
           35.51
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "jisr-al-wati-place-33-881-35-532-2026-12-23T0722",
+      "id": "jisr-al-wati-place-33-881-35-532-2026-12-23T1046",
       "spot": "Jisr al Wati|place@33.881,35.532",
       "name": "Jisr al Wati",
       "name_ar": "جسر الواطي",
       "area": "",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "town",
-      "t": "2026-12-23T07:22:23Z",
-      "note": "The road at Jisr al-Wati is closed near Souk al-Ahad.",
-      "note_ar": "الطريق عند جسر الواطي مقطوعة قرب سوق الأحد.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210225"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -280,45 +250,29 @@
           33.87864,
           35.53398
         ]
-      ],
-      "checked": "2026-12-23T10:24:58Z",
-      "checks": 1,
-      "since": "2026-12-23T10:24:58Z",
-      "traffic_check": "none"
+      ]
     },
     {
-      "id": "fanar-road-2026-12-23T0601",
+      "id": "fanar-road-2026-12-23T1046",
       "spot": "Fanar road",
       "name": "Fanar road",
       "name_ar": "الفنار",
       "area": "Metn",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T06:01:36Z",
-      "note": "The Fanar road is closed near the Carmelite.",
-      "note_ar": "طريق الفنار مقطوعة قرب الكرمليت.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -330,50 +284,29 @@
           33.876,
           35.569
         ]
-      ],
-      "last": "2026-12-23T08:10:00Z",
-      "checked": "2026-12-23T11:14:55Z",
-      "checks": 1,
-      "since": "2026-12-23T11:14:55Z",
-      "traffic_check": "none"
+      ]
     },
     {
-      "id": "raouche-2026-12-23T0601",
+      "id": "raouche-2026-12-23T1046",
       "spot": "Raouche",
       "name": "Raouche",
       "name_ar": "الروشة",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T06:01:36Z",
-      "note": "The road at Raouche is closed near KFC.",
-      "note_ar": "الطريق في الروشة مقطوعة قرب KFC.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -385,46 +318,29 @@
           33.8865,
           35.4725
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "biel-naval-base-road-2026-12-23T0601",
+      "id": "biel-naval-base-road-2026-12-23T1046",
       "spot": "Biel / Naval Base road",
       "name": "Biel / Naval Base road",
       "name_ar": "البيال - القاعدة البحرية",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T06:01:36Z",
-      "note": "The main road near the naval base at Biel is closed.",
-      "note_ar": "الطريق العام قرب القاعدة البحرية في البيال مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -436,46 +352,29 @@
           33.9025,
           35.511
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "bliss-street-hamra-2026-12-23T0601",
+      "id": "bliss-street-hamra-2026-12-23T1046",
       "spot": "Bliss Street (Hamra)",
       "name": "Bliss Street (Hamra)",
       "name_ar": "شارع بلس",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T06:01:36Z",
-      "note": "Bliss Street in Hamra is closed.",
-      "note_ar": "شارع بلس في الحمرا مقطوع.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -487,50 +386,29 @@
           33.8987,
           35.4855
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "bourj-hammoud-achrafieh-bridge-2026-12-23T0557",
+      "id": "bourj-hammoud-achrafieh-bridge-2026-12-23T1046",
       "spot": "Bourj Hammoud - Achrafieh bridge",
       "name": "Bourj Hammoud - Achrafieh bridge",
       "name_ar": "جسر برج حمود - الأشرفية",
       "area": "Beirut",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T05:57:39Z",
-      "note": "The bridge from Bourj Hammoud to Achrafieh is closed in both directions.",
-      "note_ar": "الجسر المؤدي من برج حمود إلى الأشرفية مقطوع بالاتجاهين.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210213"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311033"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -542,54 +420,29 @@
           33.8905,
           35.527
         ]
-      ],
-      "last": "2026-12-23T08:10:00Z",
-      "checked": "2026-12-23T11:14:55Z",
-      "checks": 1,
-      "since": "2026-12-23T11:14:55Z",
-      "traffic_check": "none"
+      ]
     },
     {
-      "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
+      "id": "salim-salam-road-and-tunnel-2026-12-23T1046",
       "spot": "Salim Salam road and tunnel",
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T05:07:00Z",
-      "note": "The Salim Salam road is blocked with trucks.",
-      "note_ar": "طريق سليم سلام مقطوعة بالشاحنات.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355834"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -605,50 +458,29 @@
           33.877,
           35.488
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "hazmieh-2026-12-23T0503",
+      "id": "hazmieh-2026-12-23T1046",
       "spot": "Hazmieh",
       "name": "Hazmieh",
       "name_ar": "الحازمية",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T05:03:00Z",
-      "note": "The Hazmieh road under the bridge is closed.",
-      "note_ar": "طريق الحازمية تحت الجسر مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311006"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -660,50 +492,29 @@
           33.854,
           35.544
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-23T0503",
+      "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-23T1046",
       "spot": "Camille Chamoun Boulevard (Galerie Semaan)",
       "name": "Camille Chamoun Boulevard (Galerie Semaan)",
       "name_ar": "بوليفار كميل شمعون",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T05:03:00Z",
-      "note": "Camille Chamoun Boulevard is closed near Abu Arab.",
-      "note_ar": "بوليفار كميل شمعون مقطوع قرب أبو عرب.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311006"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -715,50 +526,29 @@
           33.85501,
           35.52735
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "grand-serail-riad-al-solh-2026-12-23T0457",
+      "id": "grand-serail-riad-al-solh-2026-12-23T1046",
       "spot": "Grand Serail / Riad al-Solh",
       "name": "Grand Serail / Riad al-Solh",
       "name_ar": "محيط السراي",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:57:00Z",
-      "note": "Protesters are burning tyres and blocking roads around the Grand Serail.",
-      "note_ar": "محتجون يشعلون الإطارات ويقطعون الطرقات في محيط السراي.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355832"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -770,50 +560,29 @@
           33.8955,
           35.505
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "burj-al-murr-2026-12-23T0454",
+      "id": "burj-al-murr-2026-12-23T1046",
       "spot": "Burj al-Murr",
       "name": "Burj al-Murr",
       "name_ar": "برج المر",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:54:00Z",
-      "note": "Protesters have closed the Burj al-Murr road.",
-      "note_ar": "محتجون قطعوا طريق برج المر.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
+        },
+        {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311001"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -825,46 +594,29 @@
           33.898,
           35.5005
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "banks-street-downtown-2026-12-23T0452",
+      "id": "banks-street-downtown-2026-12-23T1046",
       "spot": "Banks Street (Downtown)",
       "name": "Banks Street (Downtown)",
       "name_ar": "شارع المصارف",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:52:00Z",
-      "note": "Banks Street in downtown Beirut is closed.",
-      "note_ar": "شارع المصارف في وسط بيروت مقفل.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204479"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -876,58 +628,29 @@
           33.89612,
           35.50288
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "old-airport-road-2026-12-23T0422",
+      "id": "old-airport-road-2026-12-23T1046",
       "spot": "Old Airport road",
       "name": "Old Airport road",
       "name_ar": "طريق المطار القديمة",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:22:00Z",
-      "note": "The old airport road is closed at Kokodi with concrete blocks.",
-      "note_ar": "طريق المطار القديمة مقطوعة عند الكوكودي بمكعبات إسمنتية.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355826"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311008"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311011"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -939,50 +662,29 @@
           33.842,
           35.502
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "hamra-st-central-bank-2026-12-23T0415",
+      "id": "hamra-st-central-bank-2026-12-23T1046",
       "spot": "Hamra St / Central Bank",
       "name": "Hamra St / Central Bank",
       "name_ar": "الحمرا",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The road in Hamra is closed.",
-      "note_ar": "الطريق في الحمرا مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -994,50 +696,29 @@
           33.8965,
           35.4855
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "ain-el-mreisseh-2026-12-23T0415",
+      "id": "ain-el-mreisseh-2026-12-23T1046",
       "spot": "Ain el-Mreisseh",
       "name": "Ain el-Mreisseh",
       "name_ar": "عين المريسة",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The road at Ain el-Mreisseh is closed.",
-      "note_ar": "الطريق في عين المريسة مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1049,54 +730,29 @@
           33.9008,
           35.4945
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "saint-therese-hadath-2026-12-23T0415",
+      "id": "saint-therese-hadath-2026-12-23T1046",
       "spot": "Saint Therese (Hadath)",
       "name": "Saint Therese (Hadath)",
       "name_ar": "السان تيريز - الحدث",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The Saint Therese road in Hadath is closed.",
-      "note_ar": "طريق السان تيريز في الحدث مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311008"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1108,58 +764,29 @@
           33.841,
           35.523
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "assad-highway-bir-hassan-airport-2026-12-23T0415",
+      "id": "assad-highway-bir-hassan-airport-2026-12-23T1046",
       "spot": "Assad Highway (Bir Hassan - airport)",
       "name": "Assad Highway (Bir Hassan - airport)",
       "name_ar": "أوتوستراد الأسد",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The Assad Highway is closed.",
-      "note_ar": "أوتوستراد الأسد مقطوع.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311004"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204477"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1171,42 +798,29 @@
           33.847,
           35.4925
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "salloumi-roundabout-2026-12-23T0415",
+      "id": "salloumi-roundabout-2026-12-23T1046",
       "spot": "Salloumi roundabout",
       "name": "Salloumi roundabout",
       "name_ar": "الصالومي",
       "area": "Metn",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The road at Salloumi is closed.",
-      "note_ar": "الطريق عند الصالومي مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210211"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1218,70 +832,33 @@
           33.879,
           35.544
         ]
-      ],
-      "last": "2026-12-23T08:10:00Z",
-      "checked": "2026-12-23T11:14:55Z",
-      "checks": 1,
-      "since": "2026-12-23T11:14:55Z",
-      "traffic_check": "none"
+      ]
     },
     {
-      "id": "bechara-el-khoury-2026-12-23T0402",
+      "id": "bechara-el-khoury-2026-12-23T1033",
       "spot": "Bechara el-Khoury",
       "name": "Bechara el-Khoury",
       "name_ar": "تقاطع بشارة الخوري",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:02:00Z",
-      "note": "The Bechara el-Khoury intersection is closed in all directions.",
-      "note_ar": "تقاطع بشارة الخوري مقطوع من كل الاتجاهات.",
+      "t": "2026-12-23T10:33:00Z",
+      "note": "The road has reopened.",
+      "note_ar": "أُعيد فتح الطريق.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311150"
         },
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204471"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311001"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311004"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355827"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1293,58 +870,33 @@
           33.88,
           35.509
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "ring-bridge-fouad-chehab-2026-12-23T0402",
+      "id": "ring-bridge-fouad-chehab-2026-12-23T1046",
       "spot": "Ring Bridge (Fouad Chehab)",
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:02:00Z",
-      "note": "The Ring Bridge is closed in both directions with earth mounds.",
-      "note_ar": "جسر الرينغ مقطوع بالاتجاهين بالسواتر الترابية.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "The road has reopened.",
+      "note_ar": "أُعيد فتح الطريق.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311156"
         },
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204471"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311005"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1360,54 +912,33 @@
           33.8925,
           35.509
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "tayouneh-roundabout-2026-12-23T0402",
+      "id": "tayouneh-roundabout-2026-12-23T1046",
       "spot": "Tayouneh roundabout",
       "name": "Tayouneh roundabout",
       "name_ar": "تقاطع الطيونة",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:02:00Z",
-      "note": "The Tayouneh intersection is closed.",
-      "note_ar": "تقاطع الطيونة مقطوع.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "The road has reopened.",
+      "note_ar": "أُعيد فتح الطريق.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311156"
         },
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204471"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1419,62 +950,29 @@
           33.861,
           35.515
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "kfarshima-bridge-2026-12-23T0402",
+      "id": "kfarshima-bridge-2026-12-23T1046",
       "spot": "Kfarshima bridge",
       "name": "Kfarshima bridge",
       "name_ar": "جسر كفرشيما",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:02:00Z",
-      "note": "The road at Kfarshima bridge is closed.",
-      "note_ar": "الطريق عند جسر كفرشيما مقطوعة.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204471"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311002"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355827"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1486,62 +984,29 @@
           33.8185,
           35.529
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     },
     {
-      "id": "galerie-semaan-2026-12-23T0402",
+      "id": "galerie-semaan-2026-12-23T1046",
       "spot": "Galerie Semaan",
       "name": "Galerie Semaan",
       "name_ar": "تقاطع غاليري سمعان",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:02:00Z",
-      "note": "The Galerie Semaan intersection is closed.",
-      "note_ar": "تقاطع غاليري سمعان مقطوع.",
+      "t": "2026-12-23T10:46:00Z",
+      "note": "Reopened: all roads were reported open as protesters left the streets.",
+      "note_ar": "أُعيد فتحها: أُفيد بفتح جميع الطرقات مع مغادرة المتظاهرين الشارع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204471"
+          "url": "https://t.me/bintjbeilnews/204536"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311002"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355827"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
+          "url": "https://t.me/lebanondebate/311157"
         }
       ],
       "path": [
@@ -1553,8 +1018,7 @@
           33.862,
           35.529
         ]
-      ],
-      "last": "2026-12-23T09:08:40Z"
+      ]
     }
   ]
 }
