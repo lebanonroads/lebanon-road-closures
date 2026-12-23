@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:09:57Z",
+  "generated_at": "2026-12-23T10:19:55Z",
   "window_hours": 12,
   "entries": [
     {
@@ -182,7 +182,7 @@
       "name": "Dakhliyeh intersection (Bourj Hammoud)",
       "name_ar": "تقاطع الدخولية - برج حمود",
       "area": "Metn",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -217,7 +217,11 @@
           35.5365
         ]
       ],
-      "last": "2026-12-23T07:19:54Z"
+      "last": "2026-12-23T07:19:54Z",
+      "checked": "2026-12-23T10:19:55Z",
+      "checks": 1,
+      "since": "2026-12-23T10:19:55Z",
+      "traffic_check": "none"
     },
     {
       "id": "fanar-road-2026-12-23T0601",
