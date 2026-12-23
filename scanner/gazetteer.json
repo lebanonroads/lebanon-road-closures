@@ -1546,5 +1546,42 @@
         35.5365
       ]
     ]
+  },
+  "Nahr el-Mawt highway": {
+    "area": "Metn",
+    "aliases": [
+      "نهر الموت",
+      "nahr el mawt",
+      "nahr al-mawt",
+      "nahr el mot"
+    ],
+    "path": [
+      [
+        33.8961,
+        35.5641
+      ],
+      [
+        33.8985,
+        35.5679
+      ]
+    ]
+  },
+  "Karm el-Zeitoun (Achrafieh)": {
+    "area": "Beirut",
+    "aliases": [
+      "كرم الزيتون",
+      "karm el zeitoun",
+      "karm al-zeitoun"
+    ],
+    "path": [
+      [
+        33.8926,
+        35.5292
+      ],
+      [
+        33.8905,
+        35.5315
+      ]
+    ]
   }
 }
