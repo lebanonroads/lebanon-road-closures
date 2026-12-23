@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-23T20:40:36Z",
+  "generated_at": "2026-12-23T20:45:36Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "barja-place-33-646-35-432-2026-12-23T2040",
+      "spot": "Barja|place@33.646,35.432",
+      "name": "Barja",
+      "name_ar": "برجا",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-23T20:40:49Z",
+      "note": "Placed at the town centre; the exact road is not known. 🚨 قطع طريق برجا (لا علاقة للحراك)",
+      "note_ar": "🚨 قطع طريق برجا (لا علاقة للحراك)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210311"
+        }
+      ],
+      "path": [
+        [
+          33.646,
+          35.43182
+        ],
+        [
+          33.6436,
+          35.43422
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-210311.jpg",
+        "url": "https://t.me/nabatiehchannel/210311"
+      }
+    },
     {
       "id": "jiyeh-coastal-highway-2026-12-23T2035",
       "spot": "Jiyeh coastal highway",
