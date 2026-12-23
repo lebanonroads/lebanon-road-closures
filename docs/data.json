@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T05:39:38Z",
+  "generated_at": "2026-12-23T05:59:38Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "sassine-achrafieh-2026-12-23T0557",
+      "spot": "Sassine / Achrafieh",
+      "name": "Sassine / Achrafieh",
+      "name_ar": "ساسين",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T05:57:39Z",
+      "note": "قطع الجسر المؤدي من برج حمود الى الاشرفية بالاتجاهين",
+      "note_ar": "قطع الجسر المؤدي من برج حمود الى الاشرفية بالاتجاهين",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210213"
+        }
+      ],
+      "path": [
+        [
+          33.8875,
+          35.52
+        ],
+        [
+          33.8855,
+          35.524
+        ]
+      ]
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
       "spot": "Salim Salam road and tunnel",
