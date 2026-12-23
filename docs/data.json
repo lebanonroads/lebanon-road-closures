@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-23T20:10:14Z",
+  "generated_at": "2026-12-23T20:35:36Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "jiyeh-coastal-highway-2026-12-23T2035",
+      "spot": "Jiyeh coastal highway",
+      "name": "Jiyeh coastal highway",
+      "name_ar": "الجية",
+      "area": "Chouf",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T20:35:14Z",
+      "note": "قطع أوتوستراد الجية - مفرق برجا من قبل أهالي المنطقة\n\n\n\n____\nقناة موقع بنت جبيل على واتساب",
+      "note_ar": "قطع أوتوستراد الجية - مفرق برجا من قبل أهالي المنطقة\n\n\n\n____\nقناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204614"
+        }
+      ],
+      "path": [
+        [
+          33.655,
+          35.42
+        ],
+        [
+          33.635,
+          35.41
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-204614.jpg",
+        "url": "https://t.me/bintjbeilnews/204614"
+      }
+    },
     {
       "id": "naameh-highway-2026-12-23T2014",
       "spot": "Naameh highway",
