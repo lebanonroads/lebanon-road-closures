@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T19:00:17Z",
+  "generated_at": "2026-12-23T19:10:13Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "corniche-al-mazraa-2026-12-23T1909",
+      "spot": "Corniche al-Mazraa",
+      "name": "Corniche al-Mazraa",
+      "name_ar": "كورنيش المزرعة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T19:09:42Z",
+      "note": "قطع طريق عائشة بكار وكورنيش المزرعة من قبل أهالي المنطقة احتجاجًا على توقيفات الجيش على خلفية قضية الكولا",
+      "note_ar": "قطع طريق عائشة بكار وكورنيش المزرعة من قبل أهالي المنطقة احتجاجًا على توقيفات الجيش على خلفية قضية الكولا",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204599"
+        }
+      ],
+      "path": [
+        [
+          33.883,
+          35.49
+        ],
+        [
+          33.8805,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "tariq-al-jdideh-2026-12-23T1847",
       "spot": "Tariq al-Jdideh",
@@ -78,7 +108,7 @@
       "name_ar": "الكولا",
       "area": "Beirut",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T18:47:39Z",
@@ -92,6 +122,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204595"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204599"
         }
       ],
       "path": [
@@ -104,7 +138,7 @@
           35.495
         ]
       ],
-      "last": "2026-12-23T18:55:38Z",
+      "last": "2026-12-23T19:09:42Z",
       "photo": {
         "src": "photos/bintjbeilnews-204595.jpg",
         "url": "https://t.me/bintjbeilnews/204595"
