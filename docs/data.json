@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:14:38Z",
+  "generated_at": "2026-12-23T08:29:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -498,7 +498,7 @@
       "name": "Qantari",
       "name_ar": "القنطاري",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -521,7 +521,11 @@
           35.4942
         ]
       ],
-      "last": "2026-12-23T05:27:00Z"
+      "last": "2026-12-23T05:27:00Z",
+      "checked": "2026-12-23T08:29:38Z",
+      "checks": 1,
+      "since": "2026-12-23T08:29:38Z",
+      "traffic_check": "none"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
@@ -828,41 +832,6 @@
         ]
       ],
       "last": "2026-12-23T08:10:00Z"
-    },
-    {
-      "id": "sin-el-fil-2026-12-23T0427",
-      "spot": "Sin el-Fil",
-      "name": "Sin el-Fil",
-      "name_ar": "سن الفيل",
-      "area": "Metn",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T04:27:00Z",
-      "note": "The road at Sin el-Fil is closed.",
-      "note_ar": "الطريق في سن الفيل مقطوعة.",
-      "sources": [
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355827"
-        }
-      ],
-      "path": [
-        [
-          33.874,
-          35.535
-        ],
-        [
-          33.871,
-          35.542
-        ]
-      ],
-      "last": "2026-12-23T04:27:00Z",
-      "checked": "2026-12-23T07:29:37Z",
-      "checks": 1,
-      "since": "2026-12-23T07:29:37Z",
-      "traffic_check": "none"
     },
     {
       "id": "old-airport-road-2026-12-23T0422",
