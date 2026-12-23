@@ -1,49 +1,7 @@
 {
-  "generated_at": "2026-12-23T21:45:36Z",
+  "generated_at": "2026-12-23T22:05:36Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "jiyeh-coastal-highway-2026-12-23T2035",
-      "spot": "Jiyeh coastal highway",
-      "name": "Jiyeh coastal highway",
-      "name_ar": "الجية",
-      "area": "Chouf",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T21:05:00Z",
-      "note": "Jiyeh highway at the Barja junction has reopened.",
-      "note_ar": "إعادة فتح أوتوستراد الجية عند مفرق برجا.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210312"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204614"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210311"
-        }
-      ],
-      "path": [
-        [
-          33.655,
-          35.42
-        ],
-        [
-          33.635,
-          35.41
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-204614.jpg",
-        "url": "https://t.me/bintjbeilnews/204614"
-      }
-    },
     {
       "id": "khaldeh-2026-12-23T2012",
       "spot": "Khaldeh",
