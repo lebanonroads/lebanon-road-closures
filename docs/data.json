@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:49:57Z",
+  "generated_at": "2026-12-23T11:04:56Z",
   "window_hours": 12,
   "entries": [
     {
@@ -78,37 +78,6 @@
         "src": "photos/bintjbeilnews-204535.jpg",
         "url": "https://t.me/bintjbeilnews/204535"
       }
-    },
-    {
-      "id": "zahle-karak-2026-12-23T0415",
-      "spot": "Zahle / Karak",
-      "name": "Zahle / Karak",
-      "name_ar": "زحلة",
-      "area": "Bekaa",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T10:01:08Z",
-      "note": "All roads in the central Bekaa have reopened, including Karak - Zahle.",
-      "note_ar": "إعادة فتح جميع الطرقات في البقاع الأوسط، ومنها الكرك - زحلة.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210245"
-        }
-      ],
-      "path": [
-        [
-          33.835,
-          35.895
-        ],
-        [
-          33.855,
-          35.91
-        ]
-      ],
-      "last": "2026-12-23T10:01:08Z"
     },
     {
       "id": "nahr-el-mawt-highway-2026-12-23T0810",
