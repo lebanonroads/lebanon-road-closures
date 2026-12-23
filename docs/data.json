@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:04:55Z",
+  "generated_at": "2026-12-23T13:09:55Z",
   "window_hours": 12,
   "entries": [
     {
@@ -29,36 +29,6 @@
         [
           33.8985,
           35.5679
-        ]
-      ]
-    },
-    {
-      "id": "jounieh-place-33-975-35-619-traffic-2026-12-23T1106",
-      "spot": "Jounieh|place@33.975,35.619#traffic",
-      "name": "Jounieh",
-      "name_ar": "جونيه",
-      "area": "",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "town",
-      "t": "2026-12-23T11:06:26Z",
-      "note": "Heavy traffic on the eastbound side of the Jounieh highway (traffic control).",
-      "note_ar": "حركة سير كثيفة على المسلك الشرقي لأوتوستراد جونية (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95QmNIR3F1XzBmZTNFaHpvZUpDZEwzV0s2ZVlkd29uLUw5YWxncGdUQ3RLa0kxUWNjdVdvU0ZZTDNXT1NSUHNwXzlpVUdJQQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.97535,
-          35.61886
-        ],
-        [
-          33.97295,
-          35.62126
         ]
       ]
     }
