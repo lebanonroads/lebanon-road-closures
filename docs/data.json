@@ -3,56 +3,30 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "barja-place-33-646-35-432-2026-12-23T2040",
-      "spot": "Barja|place@33.646,35.432",
-      "name": "Barja",
-      "name_ar": "برجا",
-      "area": "",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-23T20:40:49Z",
-      "note": "Placed at the town centre; the exact road is not known. 🚨 قطع طريق برجا (لا علاقة للحراك)",
-      "note_ar": "🚨 قطع طريق برجا (لا علاقة للحراك)",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210311"
-        }
-      ],
-      "path": [
-        [
-          33.646,
-          35.43182
-        ],
-        [
-          33.6436,
-          35.43422
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-210311.jpg",
-        "url": "https://t.me/nabatiehchannel/210311"
-      }
-    },
-    {
       "id": "jiyeh-coastal-highway-2026-12-23T2035",
       "spot": "Jiyeh coastal highway",
       "name": "Jiyeh coastal highway",
       "name_ar": "الجية",
       "area": "Chouf",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T20:35:14Z",
-      "note": "قطع أوتوستراد الجية - مفرق برجا من قبل أهالي المنطقة\n\n\n\n____\nقناة موقع بنت جبيل على واتساب",
-      "note_ar": "قطع أوتوستراد الجية - مفرق برجا من قبل أهالي المنطقة\n\n\n\n____\nقناة موقع بنت جبيل على واتساب",
+      "t": "2026-12-23T21:05:00Z",
+      "note": "Jiyeh highway at the Barja junction has reopened.",
+      "note_ar": "إعادة فتح أوتوستراد الجية عند مفرق برجا.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210312"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204614"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210311"
         }
       ],
       "path": [
@@ -69,6 +43,41 @@
         "src": "photos/bintjbeilnews-204614.jpg",
         "url": "https://t.me/bintjbeilnews/204614"
       }
+    },
+    {
+      "id": "khaldeh-2026-12-23T2012",
+      "spot": "Khaldeh",
+      "name": "Khaldeh",
+      "name_ar": "خلدة",
+      "area": "Aley",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T20:12:00Z",
+      "last": "2026-12-23T21:00:00Z",
+      "note": "Highway blocked toward Beirut in protest at arrests over the Cola incident (NNA).",
+      "note_ar": "قطع الأوتوستراد باتجاه بيروت احتجاجاً على توقيفات حادثة الكولا (الوكالة الوطنية).",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355992"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311396"
+        }
+      ],
+      "path": [
+        [
+          33.788,
+          35.478
+        ],
+        [
+          33.775,
+          35.474
+        ]
+      ]
     }
   ]
 }
