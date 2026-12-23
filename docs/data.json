@@ -89,6 +89,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204513"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210236"
         }
       ],
       "path": [
@@ -101,7 +105,7 @@
           35.51
         ]
       ],
-      "last": "2026-12-23T08:10:00Z"
+      "last": "2026-12-23T09:08:40Z"
     },
     {
       "id": "jisr-al-wati-place-33-881-35-532-2026-12-23T0722",
@@ -437,13 +441,13 @@
       "name": "Mirna Chalouhi highway",
       "name_ar": "ميرنا الشالوحي",
       "area": "Metn",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T05:34:00Z",
-      "note": "Closed at Mirna Chalouhi; the army is trying to reopen the road (NNA).",
-      "note_ar": "الطريق مقطوعة عند ميرنا الشالوحي والجيش يحاول فتحها (الوكالة الوطنية).",
+      "t": "2026-12-23T09:02:00Z",
+      "note": "Sin el-Fil boulevard near Mirna Chalouhi has reopened (traffic control).",
+      "note_ar": "أعيد فتح السير على بولفار سن الفيل قرب ميرنا الشالوحي (التحكم المروري).",
       "sources": [
         {
           "name": "Lebanon Debate (Telegram)",
@@ -452,6 +456,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/355851"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355895"
         }
       ],
       "path": [
@@ -464,11 +472,7 @@
           35.56
         ]
       ],
-      "last": "2026-12-23T05:47:00Z",
-      "checked": "2026-12-23T08:49:37Z",
-      "checks": 1,
-      "since": "2026-12-23T08:49:37Z",
-      "traffic_check": "none"
+      "last": "2026-12-23T09:02:00Z"
     },
     {
       "id": "qantari-2026-12-23T0527",
@@ -1246,13 +1250,13 @@
       "name": "Metn Expressway",
       "name_ar": "المتن السريع",
       "area": "Metn",
-      "status": "closed",
-      "confirmed": false,
+      "status": "reopened",
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The Metn Expressway is closed in both directions.",
-      "note_ar": "أوتوستراد المتن السريع مقطوع بالاتجاهين.",
+      "t": "2026-12-23T09:07:00Z",
+      "note": "The Metn Expressway has reopened to traffic (traffic control).",
+      "note_ar": "أعيد فتح السير على أوتوستراد المتن السريع (التحكم المروري).",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -1293,6 +1297,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204513"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355898"
         }
       ],
       "path": [
@@ -1309,21 +1317,21 @@
           35.656
         ]
       ],
-      "last": "2026-12-23T08:10:00Z"
+      "last": "2026-12-23T09:07:00Z"
     },
     {
-      "id": "chtaura-2026-12-23T0415",
+      "id": "chtaura-2026-12-23T0907",
       "spot": "Chtaura",
       "name": "Chtaura",
       "name_ar": "ساحة شتورا",
       "area": "Bekaa",
-      "status": "likely_open",
+      "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "Chtaura square is closed.",
-      "note_ar": "ساحة شتورا مقطوعة.",
+      "t": "2026-12-23T09:07:00Z",
+      "note": "Protesters have blocked Chtaura square in both directions with earth barriers.",
+      "note_ar": "محتجون قطعوا ساحة شتورا بالاتجاهين بالسواتر الترابية.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -1332,6 +1340,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210211"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355897"
         }
       ],
       "path": [
@@ -1344,11 +1356,7 @@
           35.865
         ]
       ],
-      "last": "2026-12-23T05:51:00Z",
-      "checked": "2026-12-23T08:54:38Z",
-      "checks": 1,
-      "since": "2026-12-23T08:54:38Z",
-      "traffic_check": "none"
+      "last": "2026-12-23T09:07:00Z"
     },
     {
       "id": "zahle-karak-2026-12-23T0415",
@@ -1361,8 +1369,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:15:00Z",
-      "note": "Protesters have closed the international road at Karak in both directions.",
-      "note_ar": "محتجون قطعوا الطريق الدولي في الكرك بالاتجاهين.",
+      "note": "The Karak - Ferzol highway is closed in both directions, with traffic diverted to side roads.",
+      "note_ar": "أوتوستراد الكرك - الفرزل مقطوع بالاتجاهين والسير محوّل إلى طرقات فرعية.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -1395,6 +1403,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210236"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311103"
         }
       ],
       "path": [
