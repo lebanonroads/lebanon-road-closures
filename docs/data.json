@@ -3,64 +3,30 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "beirut-place-33-897-35-477-2026-12-23T1001",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-23T10:01:08Z",
-      "note": "Placed at the town centre; the exact road is not known. البدء بفتح الطرقات في بيروت \n\nكما تم إعادة فتح جميع الطرقات في البقاع  الاوسط",
-      "note_ar": "البدء بفتح الطرقات في بيروت \n\nكما تم إعادة فتح جميع الطرقات في البقاع  الاوسط",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210245"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-210245.jpg",
-        "url": "https://t.me/nabatiehchannel/210245"
-      }
-    },
-    {
       "id": "chtaura-2026-12-23T0907",
       "spot": "Chtaura",
       "name": "Chtaura",
       "name_ar": "ساحة شتورا",
       "area": "Bekaa",
-      "status": "closed",
-      "confirmed": false,
+      "status": "reopened",
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T09:07:00Z",
-      "note": "Protesters have blocked Chtaura square in both directions with earth barriers.",
-      "note_ar": "محتجون قطعوا ساحة شتورا بالاتجاهين بالسواتر الترابية.",
+      "t": "2026-12-23T09:42:00Z",
+      "note": "The Chtaura road has reopened (National News Agency).",
+      "note_ar": "إعادة فتح طريق شتورا (الوكالة الوطنية للإعلام).",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355907"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311142"
         },
         {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210211"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355897"
+          "url": "https://t.me/nabatiehchannel/210245"
         }
       ],
       "path": [
@@ -73,7 +39,7 @@
           35.865
         ]
       ],
-      "last": "2026-12-23T09:07:00Z"
+      "last": "2026-12-23T09:42:00Z"
     },
     {
       "id": "nahr-el-mawt-highway-2026-12-23T0810",
@@ -1249,49 +1215,17 @@
       "name": "Zahle / Karak",
       "name_ar": "زحلة",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T04:15:00Z",
-      "note": "The Karak - Ferzol highway is closed in both directions, with traffic diverted to side roads.",
-      "note_ar": "أوتوستراد الكرك - الفرزل مقطوع بالاتجاهين والسير محوّل إلى طرقات فرعية.",
+      "t": "2026-12-23T10:01:08Z",
+      "note": "All roads in the central Bekaa have reopened, including Karak - Zahle.",
+      "note_ar": "إعادة فتح جميع الطرقات في البقاع الأوسط، ومنها الكرك - زحلة.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
-        },
-        {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311049"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210236"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311103"
+          "url": "https://t.me/nabatiehchannel/210245"
         }
       ],
       "path": [
@@ -1304,7 +1238,7 @@
           35.91
         ]
       ],
-      "last": "2026-12-23T09:08:40Z"
+      "last": "2026-12-23T10:01:08Z"
     },
     {
       "id": "bechara-el-khoury-2026-12-23T0402",
