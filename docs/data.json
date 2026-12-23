@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:09:55Z",
+  "generated_at": "2026-12-23T13:19:55Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "nahr-el-mawt-highway-traffic-2026-12-23T1115",
-      "spot": "Nahr el-Mawt highway#traffic",
-      "name": "Nahr el-Mawt highway",
-      "name_ar": "نهر الموت",
-      "area": "Metn",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-23T11:15:19Z",
-      "note": "Heavy traffic on the Naccache highway toward Nahr el-Mawt (traffic control).",
-      "note_ar": "حركة سير كثيفة على أوتوستراد النقاش باتجاه نهر الموت (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxQZHN1QnVyUmZzeGo1WFc5alZyMmRKcll1UHh0QjI0ZGgwT2FwdkV4Ym82WmZSWFlRQ0hJR1hDdmVXNU5KTGxjZ1RXM2F4VTF6OC1yTnp0eEVmeGJTTmlvbGtGR0pBNXJWXzd5cndGc2ttYVNGMlFFVmliTDVSMnNMVDliOERpNWdHT0ZKSHFXZHFYM1Z0TXZrVFRtRkV2WEVudzZwZWhBNmJXM256aHUxOHJzbm9IdFJqQzN6NExYZlFjUHBEUzNZTHd1RW1BZ0Z4VHFJME03U1diY0YwaGZRMEVEMjctdDE4VTVfa3hpVjNocjVPUDU3NURJcVpOM2pWV2VSVWNGbC1pRWpkZ3JjTFB5SzMzbFNCV3N6OUVySkZKU2hQdksyMmxrYkxWVU5ZRVU5N1J3akpDU01LLWdJblBqbkdlWTBvQ1JLQ2Ywa3N6LWFWRG5iUGtVTzJwT3RZRHd1bnM0bnN0TnhEX0dPQ0N0bF82UXFhaTJ6MUVJRV9vdmE3czQ5UERNaWFIaTNPVXlfTEhzeEh2cU4zVzY2S2VfNldCaFo0V2ZTLXFKTWl1N0FVZ2VCcHh2N1hlRzVJYkFYYTdyYmltWlNJT1YzNkd4N2NwNFgtR3ZJdGFuZ3JmV2NFSWUzNFgxa3ZYclFGZ2c1OGZ1Z1QyNmFJMGg4OEcwSWczWGdVcl90UjNlM0tIRW5SeVlRZmlxT1BTUGl0SXV6R1RHRmc3S1ZiTUNfWTlOWWtRQ0h1TnNiNmE4NHZobW9XNTRGbVE0TmI0enVNVGphUXRSbzFVNjJHWDRyN0x0N3JKWFhZMWRWdmNnUzJvM1hpTTFOZE95Z2EtbWgta3pFd0swSGVKd2FrdE1aZmdiVGZUV2hhdGZMdFRfVEN4c0tpY1J6QTM4b2FsRVQ1LWhid2FoY2NFQXlQZzlROVNUX3c0c1pCS1lHazhxWVFHclNKVzExRktEajlKdVRHdGNJSEw5WUVJRV9HUjV2MzVQd2hEa3NPRTZtTnVrR3B1OFM4aWJpc3VMNk1jMVltS042a0J5TlZUalZqWmNiTWZ6NTMxSUhnUFRMeExXMm5xc1BiWGZmSmFzY3l3SnJtYi05WlQ4NmdSYU1YOEtCX3Rn?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8961,
-          35.5641
-        ],
-        [
-          33.8985,
-          35.5679
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
