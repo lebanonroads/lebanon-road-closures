@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T19:10:13Z",
+  "generated_at": "2026-12-23T19:15:14Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "aicha-bakkar-place-33-891-35-486-2026-12-23T1909",
+      "spot": "Aicha Bakkar|place@33.891,35.486",
+      "name": "Aicha Bakkar",
+      "name_ar": "عائشة بكار",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-23T19:09:49Z",
+      "note": "Placed at the town centre; the exact road is not known. قطع طريق عائشة بكار\nقطع طريق كورنيش المزرعة\n\nايضا لا علاقة لحراك المقاومة بهذا القطع",
+      "note_ar": "قطع طريق عائشة بكار\nقطع طريق كورنيش المزرعة\n\nايضا لا علاقة لحراك المقاومة بهذا القطع",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210292"
+        }
+      ],
+      "path": [
+        [
+          33.89113,
+          35.4864
+        ],
+        [
+          33.88873,
+          35.4888
+        ]
+      ]
+    },
     {
       "id": "corniche-al-mazraa-2026-12-23T1909",
       "spot": "Corniche al-Mazraa",
@@ -19,6 +49,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204599"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210292"
         }
       ],
       "path": [
@@ -30,7 +64,8 @@
           33.8805,
           35.505
         ]
-      ]
+      ],
+      "last": "2026-12-23T19:09:49Z"
     },
     {
       "id": "tariq-al-jdideh-2026-12-23T1847",
