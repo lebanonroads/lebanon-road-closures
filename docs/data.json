@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T10:29:55Z",
+  "generated_at": "2026-12-23T10:44:56Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-23T1042",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-23T10:42:10Z",
+      "note": "Placed at the town centre; the exact road is not known. 🚨بعد دقائق من فتحها، إعادة إغلاق طريق مطار بيروت من قبل مناصري الحزب",
+      "note_ar": "🚨بعد دقائق من فتحها، إعادة إغلاق طريق مطار بيروت من قبل مناصري الحزب",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210246"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ]
+    },
     {
       "id": "airport-road-2026-12-23T1025",
       "spot": "Airport road",
@@ -66,45 +96,6 @@
         ]
       ],
       "last": "2026-12-23T10:01:08Z"
-    },
-    {
-      "id": "chtaura-2026-12-23T0907",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "ساحة شتورا",
-      "area": "Bekaa",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T09:42:00Z",
-      "note": "The Chtaura road has reopened (National News Agency).",
-      "note_ar": "إعادة فتح طريق شتورا (الوكالة الوطنية للإعلام).",
-      "sources": [
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355907"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311142"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210245"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2026-12-23T09:42:00Z"
     },
     {
       "id": "nahr-el-mawt-highway-2026-12-23T0810",
