@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-23T04:54:38Z",
+  "generated_at": "2026-12-23T05:14:38Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-23T0513",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-23T05:13:18Z",
+      "note": "Placed at the town centre; the exact road is not known. 🚨مدينة بيروت وضواحيها  اصبحت شبه مغلة بسبب قطع الطرقات",
+      "note_ar": "🚨مدينة بيروت وضواحيها  اصبحت شبه مغلة بسبب قطع الطرقات",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204482"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ]
+    },
+    {
+      "id": "martyrs-square-2026-12-23T0512",
+      "spot": "Martyrs' Square",
+      "name": "Martyrs' Square",
+      "name_ar": "ساحة الشهداء",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Rally",
+      "precision": "spot",
+      "t": "2026-12-23T05:12:34Z",
+      "note": "Rally here; roads into the square are likely closed. 🚨منظمو الحراك الشعبي عمدوا إلى إخماد الحريق في شجرة ساحة الشهداء بعدما أضرم مجهولون النار فيها فجراً",
+      "note_ar": "🚨منظمو الحراك الشعبي عمدوا إلى إخماد الحريق في شجرة ساحة الشهداء بعدما أضرم مجهولون النار فيها فجراً",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204481"
+        }
+      ],
+      "path": [
+        [
+          33.896,
+          35.507
+        ],
+        [
+          33.8935,
+          35.5075
+        ]
+      ]
+    },
     {
       "id": "hamra-st-central-bank-2026-12-23T0415",
       "spot": "Hamra St / Central Bank",
