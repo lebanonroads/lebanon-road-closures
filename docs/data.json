@@ -1,5 +1,96 @@
 {
-  "generated_at": "2026-12-23T18:30:14Z",
+  "generated_at": "2026-12-23T18:50:13Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "tariq-al-jdideh-2026-12-23T1847",
+      "spot": "Tariq al-Jdideh",
+      "name": "Tariq al-Jdideh",
+      "name_ar": "طريق الجديدة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T18:47:39Z",
+      "note": "🚨اهالي طريق الجديدة يغلقون طريق قصقص احتجاجا على توقيف بعض الاشخاص بسبب حادثة إطلاق النار في محلة الكولا",
+      "note_ar": "🚨اهالي طريق الجديدة يغلقون طريق قصقص احتجاجا على توقيف بعض الاشخاص بسبب حادثة إطلاق النار في محلة الكولا",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210286"
+        }
+      ],
+      "path": [
+        [
+          33.872,
+          35.496
+        ],
+        [
+          33.869,
+          35.5
+        ]
+      ]
+    },
+    {
+      "id": "hippodrome-qasqas-2026-12-23T1847",
+      "spot": "Hippodrome / Qasqas",
+      "name": "Hippodrome / Qasqas",
+      "name_ar": "سباق الخيل",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T18:47:39Z",
+      "note": "🚨اهالي طريق الجديدة يغلقون طريق قصقص احتجاجا على توقيف بعض الاشخاص بسبب حادثة إطلاق النار في محلة الكولا",
+      "note_ar": "🚨اهالي طريق الجديدة يغلقون طريق قصقص احتجاجا على توقيف بعض الاشخاص بسبب حادثة إطلاق النار في محلة الكولا",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210286"
+        }
+      ],
+      "path": [
+        [
+          33.8765,
+          35.5015
+        ],
+        [
+          33.8715,
+          35.4975
+        ]
+      ]
+    },
+    {
+      "id": "cola-roundabout-2026-12-23T1847",
+      "spot": "Cola roundabout",
+      "name": "Cola roundabout",
+      "name_ar": "الكولا",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T18:47:39Z",
+      "note": "🚨اهالي طريق الجديدة يغلقون طريق قصقص احتجاجا على توقيف بعض الاشخاص بسبب حادثة إطلاق النار في محلة الكولا",
+      "note_ar": "🚨اهالي طريق الجديدة يغلقون طريق قصقص احتجاجا على توقيف بعض الاشخاص بسبب حادثة إطلاق النار في محلة الكولا",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210286"
+        }
+      ],
+      "path": [
+        [
+          33.8795,
+          35.493
+        ],
+        [
+          33.878,
+          35.495
+        ]
+      ]
+    }
+  ]
 }
