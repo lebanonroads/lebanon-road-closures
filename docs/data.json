@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-23T07:34:37Z",
+  "generated_at": "2026-12-23T07:54:38Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "galerie-semaan-2026-12-23T0753",
+      "spot": "Galerie Semaan",
+      "name": "Galerie Semaan",
+      "name_ar": "غاليري سمعان",
+      "area": "Baabda",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T07:53:19Z",
+      "note": "متظاهرون سارعوا إلى فتح الطريق لسيارة إسعاف تابعة للصليب الأحمر في منطقة غاليري سمعان",
+      "note_ar": "متظاهرون سارعوا إلى فتح الطريق لسيارة إسعاف تابعة للصليب الأحمر في منطقة غاليري سمعان",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204511"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.524
+        ],
+        [
+          33.862,
+          35.529
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-204511.jpg",
+        "url": "https://t.me/bintjbeilnews/204511"
+      }
+    },
     {
       "id": "jisr-al-wati-place-33-881-35-532-2026-12-23T0722",
       "spot": "Jisr al Wati|place@33.881,35.532",
@@ -1480,65 +1514,6 @@
         ],
         [
           33.8185,
-          35.529
-        ]
-      ],
-      "last": "2026-12-23T07:30:23Z"
-    },
-    {
-      "id": "galerie-semaan-2026-12-23T0402",
-      "spot": "Galerie Semaan",
-      "name": "Galerie Semaan",
-      "name_ar": "تقاطع غاليري سمعان",
-      "area": "Baabda",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T04:02:00Z",
-      "note": "The Galerie Semaan intersection is closed.",
-      "note_ar": "تقاطع غاليري سمعان مقطوع.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204471"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311002"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355827"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.524
-        ],
-        [
-          33.862,
           35.529
         ]
       ],
