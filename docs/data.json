@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:44:56Z",
+  "generated_at": "2026-12-23T10:49:57Z",
   "window_hours": 12,
   "entries": [
     {
@@ -49,6 +49,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204533"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204535"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210247"
         }
       ],
       "path": [
@@ -64,7 +72,12 @@
           33.83,
           35.491
         ]
-      ]
+      ],
+      "last": "2026-12-23T10:45:49Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-204535.jpg",
+        "url": "https://t.me/bintjbeilnews/204535"
+      }
     },
     {
       "id": "zahle-karak-2026-12-23T0415",
