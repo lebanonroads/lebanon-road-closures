@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:45:36Z",
+  "generated_at": "2026-12-23T20:50:36Z",
   "window_hours": 12,
   "entries": [
     {
@@ -112,41 +112,6 @@
         "url": "https://t.me/nabatiehchannel/210302"
       },
       "last": "2026-12-23T20:14:14Z"
-    },
-    {
-      "id": "hippodrome-qasqas-2026-12-23T1950",
-      "spot": "Hippodrome / Qasqas",
-      "name": "Hippodrome / Qasqas",
-      "name_ar": "سباق الخيل",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T19:50:01Z",
-      "note": "The Qasqas road has reopened after a protest over the Cola case arrests.",
-      "note_ar": "أعيد فتح طريق قصقص بعد احتجاج على توقيفات حادثة الكولا.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210296"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210298"
-        }
-      ],
-      "path": [
-        [
-          33.8765,
-          35.5015
-        ],
-        [
-          33.8715,
-          35.4975
-        ]
-      ],
-      "last": "2026-12-23T19:51:07Z"
     }
   ]
 }
