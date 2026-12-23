@@ -278,6 +278,7 @@ def check_quiet_closures(entries: list, seen: dict, errors: dict) -> bool:
 SPEAKER_RE = re.compile(r"^\W*([^\n:]{2,40}):")
 REPORTER_RE = re.compile(
     r"التحكم|المرور|السير|الجيش|امن|أمن|مراسل|مندوب|عاجل|خاص|مصادر|\bTMC\b|army|traffic|urgent|breaking|police", re.I)
+ROAD_LIST_RE = re.compile(r"(?:الطرقات|الطرق) (?:المقطوعة|المقفلة|المغلقة)|(?:closed|blocked) roads|roads (?:closed|blocked)", re.I)
 CONFIRM_RE = re.compile(
     r"التحكم المروري|غرفة التحكم|(?:ال|لل|بال)جيش|الوكالة الوطنية|\bTMC\b|\barmy\b|\bNNA\b|traffic management", re.I)
 
@@ -465,7 +466,8 @@ def read_post(post: dict, matcher: Matcher) -> tuple[list[dict], bool]:
     if IGNORE_RE.search(text):
         return [], False
     speaker = SPEAKER_RE.match(text)
-    if speaker and not REPORTER_RE.search(speaker.group(1)):
+    # a heading such as "Roads closed so far:" opens a list of closures; it is not a speaker
+    if speaker and not REPORTER_RE.search(speaker.group(1)) and not ROAD_LIST_RE.search(speaker.group(1)):
         return [], False
     post_status = status_of(text)
     confirmed = post["source"] in ("LBCI", "NNA") or bool(CONFIRM_RE.search(text))
