@@ -1,7 +1,160 @@
 {
-  "generated_at": "2026-12-23T09:09:38Z",
+  "generated_at": "2026-12-23T09:29:55Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "metn-expressway-2026-12-23T0415",
+      "spot": "Metn Expressway",
+      "name": "Metn Expressway",
+      "name_ar": "المتن السريع",
+      "area": "Metn",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T09:07:00Z",
+      "note": "The Metn Expressway has reopened to traffic (traffic control).",
+      "note_ar": "أعيد فتح السير على أوتوستراد المتن السريع (التحكم المروري).",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355831"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311014"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210216"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311036"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311058"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210227"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204513"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355898"
+        }
+      ],
+      "path": [
+        [
+          33.892,
+          35.56
+        ],
+        [
+          33.899,
+          35.6
+        ],
+        [
+          33.9,
+          35.656
+        ]
+      ],
+      "last": "2026-12-23T09:07:00Z"
+    },
+    {
+      "id": "chtaura-2026-12-23T0907",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "ساحة شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T09:07:00Z",
+      "note": "Protesters have blocked Chtaura square in both directions with earth barriers.",
+      "note_ar": "محتجون قطعوا ساحة شتورا بالاتجاهين بالسواتر الترابية.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210211"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355897"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2026-12-23T09:07:00Z"
+    },
+    {
+      "id": "mirna-chalouhi-highway-2026-12-23T0534",
+      "spot": "Mirna Chalouhi highway",
+      "name": "Mirna Chalouhi highway",
+      "name_ar": "ميرنا الشالوحي",
+      "area": "Metn",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T09:02:00Z",
+      "note": "Sin el-Fil boulevard near Mirna Chalouhi has reopened (traffic control).",
+      "note_ar": "أعيد فتح السير على بولفار سن الفيل قرب ميرنا الشالوحي (التحكم المروري).",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311020"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355851"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355895"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.545
+        ],
+        [
+          33.89,
+          35.56
+        ]
+      ],
+      "last": "2026-12-23T09:02:00Z"
+    },
     {
       "id": "nahr-el-mawt-highway-2026-12-23T0810",
       "spot": "Nahr el-Mawt highway",
@@ -434,80 +587,6 @@
         ]
       ],
       "last": "2026-12-23T08:10:00Z"
-    },
-    {
-      "id": "mirna-chalouhi-highway-2026-12-23T0534",
-      "spot": "Mirna Chalouhi highway",
-      "name": "Mirna Chalouhi highway",
-      "name_ar": "ميرنا الشالوحي",
-      "area": "Metn",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T09:02:00Z",
-      "note": "Sin el-Fil boulevard near Mirna Chalouhi has reopened (traffic control).",
-      "note_ar": "أعيد فتح السير على بولفار سن الفيل قرب ميرنا الشالوحي (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311020"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355851"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355895"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.545
-        ],
-        [
-          33.89,
-          35.56
-        ]
-      ],
-      "last": "2026-12-23T09:02:00Z"
-    },
-    {
-      "id": "qantari-2026-12-23T0527",
-      "spot": "Qantari",
-      "name": "Qantari",
-      "name_ar": "القنطاري",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T05:27:00Z",
-      "note": "Protesters have closed the Qantari road.",
-      "note_ar": "محتجون أقفلوا طريق القنطاري.",
-      "sources": [
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355844"
-        }
-      ],
-      "path": [
-        [
-          33.8985,
-          35.4925
-        ],
-        [
-          33.8962,
-          35.4942
-        ]
-      ],
-      "last": "2026-12-23T05:27:00Z",
-      "checked": "2026-12-23T08:29:38Z",
-      "checks": 1,
-      "since": "2026-12-23T08:29:38Z",
-      "traffic_check": "none"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
@@ -1243,120 +1322,6 @@
         ]
       ],
       "last": "2026-12-23T08:10:00Z"
-    },
-    {
-      "id": "metn-expressway-2026-12-23T0415",
-      "spot": "Metn Expressway",
-      "name": "Metn Expressway",
-      "name_ar": "المتن السريع",
-      "area": "Metn",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T09:07:00Z",
-      "note": "The Metn Expressway has reopened to traffic (traffic control).",
-      "note_ar": "أعيد فتح السير على أوتوستراد المتن السريع (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355831"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311014"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311036"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311058"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210227"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204513"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355898"
-        }
-      ],
-      "path": [
-        [
-          33.892,
-          35.56
-        ],
-        [
-          33.899,
-          35.6
-        ],
-        [
-          33.9,
-          35.656
-        ]
-      ],
-      "last": "2026-12-23T09:07:00Z"
-    },
-    {
-      "id": "chtaura-2026-12-23T0907",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "ساحة شتورا",
-      "area": "Bekaa",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T09:07:00Z",
-      "note": "Protesters have blocked Chtaura square in both directions with earth barriers.",
-      "note_ar": "محتجون قطعوا ساحة شتورا بالاتجاهين بالسواتر الترابية.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204472"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210211"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355897"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2026-12-23T09:07:00Z"
     },
     {
       "id": "zahle-karak-2026-12-23T0415",
