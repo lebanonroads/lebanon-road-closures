@@ -1,7 +1,38 @@
 {
-  "generated_at": "2026-12-23T10:19:55Z",
+  "generated_at": "2026-12-23T10:24:58Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "zahle-karak-2026-12-23T0415",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T10:01:08Z",
+      "note": "All roads in the central Bekaa have reopened, including Karak - Zahle.",
+      "note_ar": "إعادة فتح جميع الطرقات في البقاع الأوسط، ومنها الكرك - زحلة.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210245"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ],
+      "last": "2026-12-23T10:01:08Z"
+    },
     {
       "id": "chtaura-2026-12-23T0907",
       "spot": "Chtaura",
@@ -152,7 +183,7 @@
       "name": "Jisr al Wati",
       "name_ar": "جسر الواطي",
       "area": "",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "town",
@@ -174,7 +205,11 @@
           33.87864,
           35.53398
         ]
-      ]
+      ],
+      "checked": "2026-12-23T10:24:58Z",
+      "checks": 1,
+      "since": "2026-12-23T10:24:58Z",
+      "traffic_check": "none"
     },
     {
       "id": "dakhliyeh-intersection-bourj-hammoud-2026-12-23T0715",
@@ -1212,37 +1247,6 @@
         ]
       ],
       "last": "2026-12-23T08:10:00Z"
-    },
-    {
-      "id": "zahle-karak-2026-12-23T0415",
-      "spot": "Zahle / Karak",
-      "name": "Zahle / Karak",
-      "name_ar": "زحلة",
-      "area": "Bekaa",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T10:01:08Z",
-      "note": "All roads in the central Bekaa have reopened, including Karak - Zahle.",
-      "note_ar": "إعادة فتح جميع الطرقات في البقاع الأوسط، ومنها الكرك - زحلة.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210245"
-        }
-      ],
-      "path": [
-        [
-          33.835,
-          35.895
-        ],
-        [
-          33.855,
-          35.91
-        ]
-      ],
-      "last": "2026-12-23T10:01:08Z"
     },
     {
       "id": "bechara-el-khoury-2026-12-23T0402",
