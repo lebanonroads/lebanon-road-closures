@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:49:37Z",
+  "generated_at": "2026-12-23T08:54:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -1295,7 +1295,7 @@
       "name": "Chtaura",
       "name_ar": "ساحة شتورا",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -1322,7 +1322,11 @@
           35.865
         ]
       ],
-      "last": "2026-12-23T05:51:00Z"
+      "last": "2026-12-23T05:51:00Z",
+      "checked": "2026-12-23T08:54:38Z",
+      "checks": 1,
+      "since": "2026-12-23T08:54:38Z",
+      "traffic_check": "none"
     },
     {
       "id": "zahle-karak-2026-12-23T0415",
