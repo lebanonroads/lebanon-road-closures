@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:04:38Z",
+  "generated_at": "2026-12-23T06:09:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -79,6 +79,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210216"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210218"
         }
       ],
       "path": [
@@ -90,7 +94,8 @@
           33.89472,
           35.47963
         ]
-      ]
+      ],
+      "last": "2026-12-23T06:08:29Z"
     },
     {
       "id": "sassine-achrafieh-2026-12-23T0557",
