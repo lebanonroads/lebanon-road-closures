@@ -3,36 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "hadath-2026-12-23T0601",
-      "spot": "Hadath",
-      "name": "Hadath",
-      "name_ar": "الحدث",
-      "area": "Baabda",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T06:01:36Z",
-      "note": "الطرقات المقطوعة في لبنان\nالأربعاء 23-12-2026 | تحديث الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكو",
-      "note_ar": "الطرقات المقطوعة في لبنان\nالأربعاء 23-12-2026 | تحديث الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكو",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210216"
-        }
-      ],
-      "path": [
-        [
-          33.838,
-          35.53
-        ],
-        [
-          33.834,
-          35.535
-        ]
-      ]
-    },
-    {
       "id": "fanar-road-2026-12-23T0601",
       "spot": "Fanar road",
       "name": "Fanar road",
@@ -43,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T06:01:36Z",
-      "note": "الطرقات المقطوعة في لبنان\nالأربعاء 23-12-2026 | تحديث الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكو",
-      "note_ar": "الطرقات المقطوعة في لبنان\nالأربعاء 23-12-2026 | تحديث الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكو",
+      "note": "The Fanar road is closed near the Carmelite.",
+      "note_ar": "طريق الفنار مقطوعة قرب الكرمليت.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -63,57 +33,119 @@
       ]
     },
     {
-      "id": "beirut-place-33-897-35-477-2026-12-23T0601",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
+      "id": "raouche-2026-12-23T0601",
+      "spot": "Raouche",
+      "name": "Raouche",
+      "name_ar": "الروشة",
+      "area": "Beirut",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
-      "precision": "town",
+      "precision": "spot",
       "t": "2026-12-23T06:01:36Z",
-      "note": "Placed at the town centre; the exact road is not known. الطرقات المقطوعة في لبنان\nالأربعاء 23-12-2026 | تحديث الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكو",
-      "note_ar": "الطرقات المقطوعة في لبنان\nالأربعاء 23-12-2026 | تحديث الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكو",
+      "note": "The road at Raouche is closed near KFC.",
+      "note_ar": "الطريق في الروشة مقطوعة قرب KFC.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210216"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210218"
         }
       ],
       "path": [
         [
-          33.89712,
-          35.47723
+          33.8905,
+          35.4725
         ],
         [
-          33.89472,
-          35.47963
+          33.8865,
+          35.4725
         ]
       ],
-      "last": "2026-12-23T06:08:29Z"
+      "last": "2026-12-23T06:01:36Z"
     },
     {
-      "id": "sassine-achrafieh-2026-12-23T0557",
-      "spot": "Sassine / Achrafieh",
-      "name": "Sassine / Achrafieh",
-      "name_ar": "ساسين",
+      "id": "biel-naval-base-road-2026-12-23T0601",
+      "spot": "Biel / Naval Base road",
+      "name": "Biel / Naval Base road",
+      "name_ar": "البيال - القاعدة البحرية",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T06:01:36Z",
+      "note": "The main road near the naval base at Biel is closed.",
+      "note_ar": "الطريق العام قرب القاعدة البحرية في البيال مقطوعة.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210216"
+        }
+      ],
+      "path": [
+        [
+          33.9025,
+          35.503
+        ],
+        [
+          33.9025,
+          35.511
+        ]
+      ],
+      "last": "2026-12-23T06:01:36Z"
+    },
+    {
+      "id": "bliss-street-hamra-2026-12-23T0601",
+      "spot": "Bliss Street (Hamra)",
+      "name": "Bliss Street (Hamra)",
+      "name_ar": "شارع بلس",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T06:01:36Z",
+      "note": "Bliss Street in Hamra is closed.",
+      "note_ar": "شارع بلس في الحمرا مقطوع.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210216"
+        }
+      ],
+      "path": [
+        [
+          33.8995,
+          35.4785
+        ],
+        [
+          33.8987,
+          35.4855
+        ]
+      ],
+      "last": "2026-12-23T06:01:36Z"
+    },
+    {
+      "id": "bourj-hammoud-achrafieh-bridge-2026-12-23T0557",
+      "spot": "Bourj Hammoud - Achrafieh bridge",
+      "name": "Bourj Hammoud - Achrafieh bridge",
+      "name_ar": "جسر برج حمود - الأشرفية",
       "area": "Beirut",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T05:57:39Z",
-      "note": "قطع الجسر المؤدي من برج حمود الى الاشرفية بالاتجاهين",
-      "note_ar": "قطع الجسر المؤدي من برج حمود الى الاشرفية بالاتجاهين",
+      "note": "The bridge from Bourj Hammoud to Achrafieh is closed in both directions.",
+      "note_ar": "الجسر المؤدي من برج حمود إلى الأشرفية مقطوع بالاتجاهين.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210213"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311033"
         },
         {
           "name": "Nabatieh Online (Telegram)",
@@ -122,15 +154,81 @@
       ],
       "path": [
         [
-          33.8875,
-          35.52
+          33.8925,
+          35.533
         ],
         [
-          33.8855,
-          35.524
+          33.8905,
+          35.527
         ]
       ],
-      "last": "2026-12-23T06:01:36Z"
+      "last": "2026-12-23T06:04:00Z"
+    },
+    {
+      "id": "mirna-chalouhi-highway-2026-12-23T0534",
+      "spot": "Mirna Chalouhi highway",
+      "name": "Mirna Chalouhi highway",
+      "name_ar": "ميرنا الشالوحي",
+      "area": "Metn",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T05:34:00Z",
+      "note": "Closed at Mirna Chalouhi; the army is trying to reopen the road (NNA).",
+      "note_ar": "الطريق مقطوعة عند ميرنا الشالوحي والجيش يحاول فتحها (الوكالة الوطنية).",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311020"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355851"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.545
+        ],
+        [
+          33.89,
+          35.56
+        ]
+      ],
+      "last": "2026-12-23T05:47:00Z"
+    },
+    {
+      "id": "qantari-2026-12-23T0527",
+      "spot": "Qantari",
+      "name": "Qantari",
+      "name_ar": "القنطاري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T05:27:00Z",
+      "note": "Protesters have closed the Qantari road.",
+      "note_ar": "محتجون أقفلوا طريق القنطاري.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355844"
+        }
+      ],
+      "path": [
+        [
+          33.8985,
+          35.4925
+        ],
+        [
+          33.8962,
+          35.4942
+        ]
+      ],
+      "last": "2026-12-23T05:27:00Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
@@ -431,12 +529,20 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:22:00Z",
-      "note": "The new airport road is closed at Kokodi.",
-      "note_ar": "طريق المطار الجديدة مقطوعة عند الكوكودي.",
+      "note": "All roads leading to the airport are closed.",
+      "note_ar": "كل الطرقات المؤدية إلى المطار مقطوعة.",
       "sources": [
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/355826"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210212"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311034"
         }
       ],
       "path": [
@@ -453,7 +559,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-23T04:22:00Z"
+      "last": "2026-12-23T06:05:00Z"
     },
     {
       "id": "hamra-st-central-bank-2026-12-23T0415",
@@ -589,6 +695,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204477"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210216"
         }
       ],
       "path": [
@@ -601,7 +711,7 @@
           35.4925
         ]
       ],
-      "last": "2026-12-23T04:59:00Z"
+      "last": "2026-12-23T06:01:36Z"
     },
     {
       "id": "salloumi-roundabout-2026-12-23T0415",
@@ -620,6 +730,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210211"
         }
       ],
       "path": [
@@ -632,7 +746,7 @@
           35.544
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T05:51:00Z"
     },
     {
       "id": "metn-expressway-2026-12-23T0415",
@@ -645,8 +759,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:15:00Z",
-      "note": "Closed with burning tyres at Nahr el-Mot; the army has begun reopening roads in Metn.",
-      "note_ar": "مقطوع بالإطارات المشتعلة عند نهر الموت، والجيش بدأ بإعادة فتح الطرقات في المتن.",
+      "note": "Closed in both directions; security forces and Civil Defense are trying to open it at Nahr el-Mot.",
+      "note_ar": "مقطوع بالاتجاهين، والقوى الأمنية والدفاع المدني يحاولان فتحه عند نهر الموت.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -663,6 +777,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210216"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311036"
         }
       ],
       "path": [
@@ -679,7 +797,7 @@
           35.656
         ]
       ],
-      "last": "2026-12-23T06:01:36Z"
+      "last": "2026-12-23T06:09:00Z"
     },
     {
       "id": "chtaura-2026-12-23T0415",
@@ -698,6 +816,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210211"
         }
       ],
       "path": [
@@ -710,7 +832,7 @@
           35.865
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T05:51:00Z"
     },
     {
       "id": "zahle-karak-2026-12-23T0415",
@@ -944,6 +1066,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/355827"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210216"
         }
       ],
       "path": [
@@ -956,7 +1082,7 @@
           35.529
         ]
       ],
-      "last": "2026-12-23T04:57:00Z"
+      "last": "2026-12-23T06:01:36Z"
     },
     {
       "id": "galerie-semaan-2026-12-23T0402",
@@ -987,6 +1113,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/355827"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210216"
         }
       ],
       "path": [
@@ -999,7 +1129,7 @@
           35.529
         ]
       ],
-      "last": "2026-12-23T04:57:00Z"
+      "last": "2026-12-23T06:01:36Z"
     }
   ]
 }

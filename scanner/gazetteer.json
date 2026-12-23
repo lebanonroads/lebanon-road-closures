@@ -28,7 +28,8 @@
       "أوتوستراد المطار",
       "اوتوستراد المطار",
       "airport road",
-      "road to the airport"
+      "road to the airport",
+      "المؤدية الى المطار"
     ],
     "path": [
       [
@@ -812,7 +813,8 @@
     "area": "Baabda",
     "aliases": [
       "غاليري سمعان",
-      "galerie semaan"
+      "galerie semaan",
+      "كاليري سمعان"
     ],
     "path": [
       [
@@ -1300,7 +1302,8 @@
     "aliases": [
       "جسر كفرشيما",
       "جسر كفر شيما",
-      "kfarshima bridge"
+      "kfarshima bridge",
+      "كفرشيما"
     ],
     "path": [
       [
@@ -1319,7 +1322,8 @@
       "السان تيريز",
       "سان تيريز",
       "saint therese",
-      "st therese"
+      "st therese",
+      "السانت تيريز"
     ],
     "path": [
       [
@@ -1341,7 +1345,9 @@
       "أوتوستراد حافظ الأسد",
       "assad highway",
       "اوتوستراد زياد الرحباني",
-      "أوتوستراد زياد الرحباني"
+      "أوتوستراد زياد الرحباني",
+      "اوتستراد الاسد",
+      "اوتستراد زياد الرحباني"
     ],
     "path": [
       [
@@ -1423,6 +1429,97 @@
       [
         33.85501,
         35.52735
+      ]
+    ]
+  },
+  "Bourj Hammoud - Achrafieh bridge": {
+    "area": "Beirut",
+    "aliases": [
+      "جسر برج حمود",
+      "الجسر المؤدي من برج حمود",
+      "bourj hammoud bridge"
+    ],
+    "path": [
+      [
+        33.8925,
+        35.533
+      ],
+      [
+        33.8905,
+        35.527
+      ]
+    ]
+  },
+  "Raouche": {
+    "area": "Beirut",
+    "aliases": [
+      "الروشة",
+      "raouche",
+      "raoucheh"
+    ],
+    "path": [
+      [
+        33.8905,
+        35.4725
+      ],
+      [
+        33.8865,
+        35.4725
+      ]
+    ]
+  },
+  "Biel / Naval Base road": {
+    "area": "Beirut",
+    "aliases": [
+      "البيال",
+      "القاعدة البحرية",
+      "biel waterfront"
+    ],
+    "path": [
+      [
+        33.9025,
+        35.503
+      ],
+      [
+        33.9025,
+        35.511
+      ]
+    ]
+  },
+  "Bliss Street (Hamra)": {
+    "area": "Beirut",
+    "aliases": [
+      "شارع بلس",
+      "الحمرا بلس",
+      "الحمرا بلاس",
+      "bliss street"
+    ],
+    "path": [
+      [
+        33.8995,
+        35.4785
+      ],
+      [
+        33.8987,
+        35.4855
+      ]
+    ]
+  },
+  "Qantari": {
+    "area": "Beirut",
+    "aliases": [
+      "القنطاري",
+      "qantari",
+      "kantari"
+    ],
+    "path": [
+      [
+        33.8985,
+        35.4925
+      ],
+      [
+        33.8962,
+        35.4942
       ]
     ]
   }
