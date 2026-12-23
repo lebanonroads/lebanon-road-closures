@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T07:19:38Z",
+  "generated_at": "2026-12-23T07:24:37Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "jisr-al-wati-place-33-881-35-532-2026-12-23T0722",
+      "spot": "Jisr al Wati|place@33.881,35.532",
+      "name": "Jisr al Wati",
+      "name_ar": "جسر الواطي",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-23T07:22:23Z",
+      "note": "Placed at the town centre; the exact road is not known. اقفال الطريق عند جسر الواطي بالقرب من سوق الأحد",
+      "note_ar": "اقفال الطريق عند جسر الواطي بالقرب من سوق الأحد",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210225"
+        }
+      ],
+      "path": [
+        [
+          33.88104,
+          35.53158
+        ],
+        [
+          33.87864,
+          35.53398
+        ]
+      ]
+    },
     {
       "id": "jdeideh-2026-12-23T0718",
       "spot": "Jdeideh",
@@ -54,6 +84,10 @@
         {
           "name": "VDL News (Google News)",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44TWRJZGlFc0J6SWJfZHlTSXoxWjNnSnpfd1AtaHhscEdrcVFEMVVTVExCZ2R1VDlWd0N5amdCdU9OU01kRjBHZHBxMA?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPRjVqbXRWb3lMVkJTWEZ6bWQzUVE5dFBYalBhM1dvUGM2azRiWnJaYUwtOXJ6bnhLYkdrWmoxZlc2LWVORGVYRVlXcGlHUnZrTDdtMzd6LTk5VExkWHdvbVlrZzVIWlBDZXZZTUNJSnc0S0ZMWjFmejFaazVXOTdyTVN4OUVIRk1JWnZjSFlhQjBvRFNYLU5Sd3RDd2FTOS1wN1RZYnhza05GSFlxdUhOT2ZZcTltaWlweEdGcWRQeDB1dEpMbFRlMTJrSGpMQ0duSDJIYVRraU5oc2plQm84MXdrdlZnWk1kZWJHX2VLQkowU0QtUXdNT2g5bm1xeFdBRVljSF9aQ0daMk4zSFJMTUhXcHZ6MjdJOHEwVUxSd2diNmZJLW9uVk5Id0pWTGdkS1VLbTdBbEdJRHV6YXZ0eXFqNG5fWjh6ZThETWJwQ2wxdGdoN3Vlazd3LVh0M1VYSEYwZVZtNm1HU09pRmVzTnhfR1hDbmpjREhVcVVMZGNpWUowa1ljR2ZqMkttbkdSb2daZ21nQ1ZINlZyT3FhN1BYOXlnWFR2Q3dKUms4TFVtd1dqeFBaYXhpMTFpRXVNWFBIdXAteTlWT1QxTkNJVWZhMzhDXzZlRXY0RkkwNndtWWVMY0h0RF8xRjlRTEsxUmVrTzN2UGZ1ajZSelllcTJyd0lTdnRKYWpaUm1UTjYwa3VsZHhmbnBpUE5haUV6bHNqTUV0ZFBJR3pidVRsb0lxd2lrdmhya0ktMkc2OGdNa3lLZUtpbmlFNFdwbDBhY0dr?oc=5"
         }
       ],
       "path": [
@@ -66,7 +100,7 @@
           35.5365
         ]
       ],
-      "last": "2026-12-23T07:15:49Z"
+      "last": "2026-12-23T07:19:54Z"
     },
     {
       "id": "fanar-road-2026-12-23T0601",
