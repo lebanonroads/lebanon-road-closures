@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-23T12:24:57Z",
+  "generated_at": "2026-12-23T12:39:55Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "assad-highway-bir-hassan-airport-2026-12-23T1137",
-      "spot": "Assad Highway (Bir Hassan - airport)",
-      "name": "Assad Highway (Bir Hassan - airport)",
-      "name_ar": "أوتوستراد الأسد",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T11:37:54Z",
-      "note": "التحكم المروري: إعادة فتح أوتوستراد زياد الرحباني بالاتجاهين - Lebanon Debate. التحكم المروري: إعادة فتح أوتوستراد زياد الرحباني بالاتجاهين  Lebanon Debate",
-      "note_ar": "التحكم المروري: إعادة فتح أوتوستراد زياد الرحباني بالاتجاهين - Lebanon Debate. التحكم المروري: إعادة فتح أوتوستراد زياد الرحباني بالاتجاهين  Lebanon Debate",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQUENRd0NLb08zUzE0SVlINXN1bDdPdjZyRWZuMThxY25UbTFlWENqYXVCUmc1M1FrLXZIMFBkQ3NVbTdDRWNINGM4eEF3cE8xU2JmeFpBcXFJaVd0WFh4ZlRfVW9DaktFekw2NDFpaUZuNXVXc0k3aW1tV2dObUszQW41WDJlZTVENXMtZ3pPRjhQVFJ5YTlNY1VhSHRNMk5DYkxFT1Q0UkxweGYyaWxCb3RYNEFzWndTNkxOckhyN2ktbXhTb0NieUhMY0pNVG4yUWFoLU5oZHZiQVhRNVI0NFd4TkptMVZCZ25BNlZIb2otbHMzUjJRSjFqd1pMRnRWSXZJR2tDXzBNSG4ySTREY0tzaU85TU5hR1h6bnd4OUZ5eHJkS1Y2Z05NLXR0UmFBa2JnY3I5MzlVR0R3S0lOX2ttS2p2NzFRYVRkQzlKdWN4SFRrSXoweU1fM3VYS3pIVkpuclpUZU9DNV9NSVRxanRZTGtxWS0tNUJCN2tZWXp4dkN0blJrQi10RVNWVjBkdUI5Ymd2Ymh5U0FQZy0yUHpSaHJUdllMaHBLTHlpVkIyYzg5ZG5MUDhqMlA0aG9pSjMyeHJBQTI1YXVFNDZjZ25GSDVqdy1JWG9ud0czeWlnN25JRXlFejZpUzZzUEtXUlBJWTFRak9UNENhSzE1S2tR?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.862,
-          35.491
-        ],
-        [
-          33.847,
-          35.4925
-        ]
-      ]
-    },
     {
       "id": "nahr-el-mawt-highway-traffic-2026-12-23T1115",
       "spot": "Nahr el-Mawt highway#traffic",
