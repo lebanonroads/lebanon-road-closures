@@ -1293,5 +1293,99 @@
         36.099
       ]
     ]
+  },
+  "Kfarshima bridge": {
+    "area": "Baabda",
+    "aliases": [
+      "جسر كفرشيما",
+      "جسر كفر شيما",
+      "kfarshima bridge"
+    ],
+    "path": [
+      [
+        33.8225,
+        35.5265
+      ],
+      [
+        33.8185,
+        35.529
+      ]
+    ]
+  },
+  "Saint Therese (Hadath)": {
+    "area": "Baabda",
+    "aliases": [
+      "السان تيريز",
+      "سان تيريز",
+      "saint therese",
+      "st therese"
+    ],
+    "path": [
+      [
+        33.8445,
+        35.52
+      ],
+      [
+        33.841,
+        35.523
+      ]
+    ]
+  },
+  "Assad Highway (Bir Hassan - airport)": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "أوتوستراد الأسد",
+      "اوتوستراد الاسد",
+      "اوتوستراد الأسد",
+      "أوتوستراد حافظ الأسد",
+      "assad highway"
+    ],
+    "path": [
+      [
+        33.862,
+        35.491
+      ],
+      [
+        33.847,
+        35.4925
+      ]
+    ]
+  },
+  "Salloumi roundabout": {
+    "area": "Metn",
+    "aliases": [
+      "الصالومي",
+      "مستديرة الصالومي",
+      "salloumi",
+      "saloumi"
+    ],
+    "path": [
+      [
+        33.8815,
+        35.541
+      ],
+      [
+        33.879,
+        35.544
+      ]
+    ]
+  },
+  "Ferzol highway": {
+    "area": "Bekaa",
+    "aliases": [
+      "أوتوستراد الفرزل",
+      "اوتوستراد الفرزل",
+      "ferzol highway"
+    ],
+    "path": [
+      [
+        33.863,
+        35.932
+      ],
+      [
+        33.868,
+        35.944
+      ]
+    ]
   }
 }

@@ -1,5 +1,468 @@
 {
   "generated_at": "2026-12-23T04:04:38Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "bechara-el-khoury-2026-12-23T0402",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "تقاطع بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:02:00Z",
+      "note": "The Bechara el-Khoury intersection is closed in all directions.",
+      "note_ar": "تقاطع بشارة الخوري مقطوع من كل الاتجاهات.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204471"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-23T0402",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:02:00Z",
+      "note": "The Ring Bridge is closed in both directions.",
+      "note_ar": "جسر الرينغ مقطوع بالاتجاهين.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204471"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "tayouneh-roundabout-2026-12-23T0402",
+      "spot": "Tayouneh roundabout",
+      "name": "Tayouneh roundabout",
+      "name_ar": "تقاطع الطيونة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:02:00Z",
+      "note": "The Tayouneh intersection is closed.",
+      "note_ar": "تقاطع الطيونة مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204471"
+        }
+      ],
+      "path": [
+        [
+          33.867,
+          35.512
+        ],
+        [
+          33.861,
+          35.515
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "kfarshima-bridge-2026-12-23T0402",
+      "spot": "Kfarshima bridge",
+      "name": "Kfarshima bridge",
+      "name_ar": "جسر كفرشيما",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:02:00Z",
+      "note": "The road at Kfarshima bridge is closed.",
+      "note_ar": "الطريق عند جسر كفرشيما مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204471"
+        }
+      ],
+      "path": [
+        [
+          33.8225,
+          35.5265
+        ],
+        [
+          33.8185,
+          35.529
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "galerie-semaan-2026-12-23T0402",
+      "spot": "Galerie Semaan",
+      "name": "Galerie Semaan",
+      "name_ar": "تقاطع غاليري سمعان",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:02:00Z",
+      "note": "The Galerie Semaan intersection is closed.",
+      "note_ar": "تقاطع غاليري سمعان مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204471"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.524
+        ],
+        [
+          33.862,
+          35.529
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "hamra-st-central-bank-2026-12-23T0415",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "الحمرا",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The road in Hamra is closed.",
+      "note_ar": "الطريق في الحمرا مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.479
+        ],
+        [
+          33.8965,
+          35.4855
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "ain-el-mreisseh-2026-12-23T0415",
+      "spot": "Ain el-Mreisseh",
+      "name": "Ain el-Mreisseh",
+      "name_ar": "عين المريسة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The road at Ain el-Mreisseh is closed.",
+      "note_ar": "الطريق في عين المريسة مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.9012,
+          35.487
+        ],
+        [
+          33.9008,
+          35.4945
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "saint-therese-hadath-2026-12-23T0415",
+      "spot": "Saint Therese (Hadath)",
+      "name": "Saint Therese (Hadath)",
+      "name_ar": "السان تيريز - الحدث",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The Saint Therese road in Hadath is closed.",
+      "note_ar": "طريق السان تيريز في الحدث مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.8445,
+          35.52
+        ],
+        [
+          33.841,
+          35.523
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "assad-highway-bir-hassan-airport-2026-12-23T0415",
+      "spot": "Assad Highway (Bir Hassan - airport)",
+      "name": "Assad Highway (Bir Hassan - airport)",
+      "name_ar": "أوتوستراد الأسد",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The Assad Highway is closed.",
+      "note_ar": "أوتوستراد الأسد مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.862,
+          35.491
+        ],
+        [
+          33.847,
+          35.4925
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "salloumi-roundabout-2026-12-23T0415",
+      "spot": "Salloumi roundabout",
+      "name": "Salloumi roundabout",
+      "name_ar": "الصالومي",
+      "area": "Metn",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The road at Salloumi is closed.",
+      "note_ar": "الطريق عند الصالومي مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.8815,
+          35.541
+        ],
+        [
+          33.879,
+          35.544
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "metn-expressway-2026-12-23T0415",
+      "spot": "Metn Expressway",
+      "name": "Metn Expressway",
+      "name_ar": "المتن السريع",
+      "area": "Metn",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The Metn Expressway is closed.",
+      "note_ar": "أوتوستراد المتن السريع مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.892,
+          35.56
+        ],
+        [
+          33.899,
+          35.6
+        ],
+        [
+          33.9,
+          35.656
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "chtaura-2026-12-23T0415",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "ساحة شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "Chtaura square is closed.",
+      "note_ar": "ساحة شتورا مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "zahle-karak-2026-12-23T0415",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The road at Zahle is closed.",
+      "note_ar": "الطريق في زحلة مقطوعة.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    },
+    {
+      "id": "ferzol-highway-2026-12-23T0415",
+      "spot": "Ferzol highway",
+      "name": "Ferzol highway",
+      "name_ar": "أوتوستراد الفرزل",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:15:00Z",
+      "note": "The Ferzol highway is closed.",
+      "note_ar": "أوتوستراد الفرزل مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204472"
+        }
+      ],
+      "path": [
+        [
+          33.863,
+          35.932
+        ],
+        [
+          33.868,
+          35.944
+        ]
+      ],
+      "last": "2026-12-23T04:15:00Z"
+    }
+  ]
 }
