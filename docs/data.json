@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:49:38Z",
+  "generated_at": "2026-12-23T06:59:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -79,6 +79,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hTTRVZ2RCRkgzaVF3eEdRcHE1enZweDc3a3ZOUXBZcTZ6UnVvYkZJV0MtOGRvc1E5NDJmR2N5Q1FIb24xUFE?oc=5"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210220"
         }
       ],
       "path": [
@@ -90,7 +94,8 @@
           33.89472,
           35.47963
         ]
-      ]
+      ],
+      "last": "2026-12-23T06:57:09Z"
     },
     {
       "id": "fanar-road-2026-12-23T0601",
