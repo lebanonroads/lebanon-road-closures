@@ -1,24 +1,28 @@
 {
-  "generated_at": "2026-12-23T19:50:14Z",
+  "generated_at": "2026-12-23T19:55:16Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "hippodrome-qasqas-2026-12-23T1945",
+      "id": "hippodrome-qasqas-2026-12-23T1950",
       "spot": "Hippodrome / Qasqas",
       "name": "Hippodrome / Qasqas",
       "name_ar": "سباق الخيل",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T19:45:24Z",
-      "note": "إشكال وتدقيق في الهويات في منطقة قصقص.. وإصابات إثر الاعتداء على فان\n\nتداول ناشطون على مواقع التواصل الاجتماعي مقطع فيديو يُظهر قيام مجموعة من الأشخاص بتوقيف مركبات والتدقيق في هويات المارين في منطقة قصقص، ما تطور لاحقاً إلى حالة من التوتر والاعتداء بالضرب على عدد من الأشخاص.\n\nوب",
-      "note_ar": "إشكال وتدقيق في الهويات في منطقة قصقص.. وإصابات إثر الاعتداء على فان\n\nتداول ناشطون على مواقع التواصل الاجتماعي مقطع فيديو يُظهر قيام مجموعة من الأشخاص بتوقيف مركبات والتدقيق في هويات المارين في منطقة قصقص، ما تطور لاحقاً إلى حالة من التوتر والاعتداء بالضرب على عدد من الأشخاص.\n\nوب",
+      "t": "2026-12-23T19:50:01Z",
+      "note": "فتح طريق قصقص",
+      "note_ar": "فتح طريق قصقص",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210294"
+          "url": "https://t.me/nabatiehchannel/210296"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210298"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.8715,
           35.4975
         ]
-      ]
+      ],
+      "last": "2026-12-23T19:51:07Z"
     },
     {
       "id": "corniche-al-mazraa-2026-12-23T1937",
@@ -49,6 +54,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204603"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210298"
         }
       ],
       "path": [
@@ -60,7 +69,8 @@
           33.8805,
           35.505
         ]
-      ]
+      ],
+      "last": "2026-12-23T19:51:07Z"
     },
     {
       "id": "aicha-bakkar-place-33-891-35-486-2026-12-23T1909",
