@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:29:38Z",
+  "generated_at": "2026-12-23T08:49:37Z",
   "window_hours": 12,
   "entries": [
     {
@@ -463,7 +463,7 @@
       "name": "Mirna Chalouhi highway",
       "name_ar": "ميرنا الشالوحي",
       "area": "Metn",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -490,7 +490,11 @@
           35.56
         ]
       ],
-      "last": "2026-12-23T05:47:00Z"
+      "last": "2026-12-23T05:47:00Z",
+      "checked": "2026-12-23T08:49:37Z",
+      "checks": 1,
+      "since": "2026-12-23T08:49:37Z",
+      "traffic_check": "none"
     },
     {
       "id": "qantari-2026-12-23T0527",
