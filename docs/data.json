@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:09:37Z",
+  "generated_at": "2026-12-23T07:19:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -1129,7 +1129,7 @@
       "name": "Ferzol highway",
       "name_ar": "أوتوستراد الفرزل",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -1152,7 +1152,11 @@
           35.944
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T04:15:00Z",
+      "checked": "2026-12-23T07:19:38Z",
+      "checks": 1,
+      "since": "2026-12-23T07:19:38Z",
+      "traffic_check": "none"
     },
     {
       "id": "bechara-el-khoury-2026-12-23T0402",
