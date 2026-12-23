@@ -3,113 +3,70 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "hadath-2026-12-23T0619",
-      "spot": "Hadath",
-      "name": "Hadath",
-      "name_ar": "الحدث",
-      "area": "Baabda",
+      "id": "jdeideh-2026-12-23T0718",
+      "spot": "Jdeideh",
+      "name": "Jdeideh",
+      "name_ar": "الجديدة",
+      "area": "Metn",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T06:19:50Z",
-      "note": "تحديث بالطرقات المقطوعة الطرقات المقطوعة حتى الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكودي\n- طريق",
-      "note_ar": "تحديث بالطرقات المقطوعة الطرقات المقطوعة حتى الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكودي\n- طريق",
+      "t": "2026-12-23T07:18:00Z",
+      "note": "The road to Jdeideh and the passage to Rweisat are closed.",
+      "note_ar": "الطريق المؤدية إلى الجديدة والممر نحو الرويسات مقطوعان.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311059"
         }
       ],
       "path": [
         [
-          33.838,
-          35.53
+          33.892,
+          35.558
         ],
         [
-          33.834,
-          35.535
+          33.888,
+          35.564
         ]
       ],
-      "last": "2026-12-23T07:05:17Z"
+      "last": "2026-12-23T07:18:00Z"
     },
     {
-      "id": "sassine-achrafieh-2026-12-23T0619",
-      "spot": "Sassine / Achrafieh",
-      "name": "Sassine / Achrafieh",
-      "name_ar": "ساسين",
-      "area": "Beirut",
+      "id": "dakhliyeh-intersection-bourj-hammoud-2026-12-23T0715",
+      "spot": "Dakhliyeh intersection (Bourj Hammoud)",
+      "name": "Dakhliyeh intersection (Bourj Hammoud)",
+      "name_ar": "تقاطع الدخولية - برج حمود",
+      "area": "Metn",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T06:19:50Z",
-      "note": "تحديث بالطرقات المقطوعة الطرقات المقطوعة حتى الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكودي\n- طريق",
-      "note_ar": "تحديث بالطرقات المقطوعة الطرقات المقطوعة حتى الساعة 08:00\n\n- كفرشيما\n- تقاطع كاليري سمعان\n- تقاطع بشارة الخوري\n- اوتستراد الاسد\n- الحازمية تحت الجسر\n- بوليفار كميل شمعون قرب ابو عرب\n- طريق السان تيريز الحدث\n- طريق المطار القديم نقطة الكوكودي\n- طريق برج المر\n- طلعة الكوكودي\n- طريق",
+      "t": "2026-12-23T07:15:49Z",
+      "note": "The Dakhliyeh intersection in Bourj Hammoud is blocked with burning tyres (traffic control).",
+      "note_ar": "تقاطع الدخولية في برج حمود مقطوع بالإطارات المشتعلة (التحكم المروري).",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204492"
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355872"
         },
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
+          "name": "VDL News (Google News)",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44TWRJZGlFc0J6SWJfZHlTSXoxWjNnSnpfd1AtaHhscEdrcVFEMVVTVExCZ2R1VDlWd0N5amdCdU9OU01kRjBHZHBxMA?oc=5"
         }
       ],
       "path": [
         [
-          33.8875,
-          35.52
+          33.8965,
+          35.5355
         ],
         [
-          33.8855,
-          35.524
+          33.8945,
+          35.5365
         ]
       ],
-      "last": "2026-12-23T07:05:17Z"
-    },
-    {
-      "id": "beirut-place-33-897-35-477-2026-12-23T0618",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-23T06:18:38Z",
-      "note": "Placed at the town centre; the exact road is not known. قطع كامل للطرقات المؤدية إلى مطار بيروت وشلل مروري يضرب 27 نقطة حيوية في لبنان - رؤيا الإخباري. قطع كامل للطرقات المؤدية إلى مطار بيروت وشلل مروري يضرب 27 نقطة حيوية في لبنان  رؤيا الإخباري",
-      "note_ar": "قطع كامل للطرقات المؤدية إلى مطار بيروت وشلل مروري يضرب 27 نقطة حيوية في لبنان - رؤيا الإخباري. قطع كامل للطرقات المؤدية إلى مطار بيروت وشلل مروري يضرب 27 نقطة حيوية في لبنان  رؤيا الإخباري",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hTTRVZ2RCRkgzaVF3eEdRcHE1enZweDc3a3ZOUXBZcTZ6UnVvYkZJV0MtOGRvc1E5NDJmR2N5Q1FIb24xUFE?oc=5"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210220"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210222"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "last": "2026-12-23T07:05:17Z"
+      "last": "2026-12-23T07:15:49Z"
     },
     {
       "id": "fanar-road-2026-12-23T0601",
@@ -745,6 +702,10 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/311034"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204503"
         }
       ],
       "path": [
@@ -761,7 +722,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-23T06:05:00Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "hamra-st-central-bank-2026-12-23T0415",
@@ -997,8 +958,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:15:00Z",
-      "note": "Closed in both directions; security forces and Civil Defense are trying to open it at Nahr el-Mot.",
-      "note_ar": "مقطوع بالاتجاهين، والقوى الأمنية والدفاع المدني يحاولان فتحه عند نهر الموت.",
+      "note": "Open toward Beirut; the opposite direction is closed.",
+      "note_ar": "فُتح باتجاه بيروت، والاتجاه المعاكس مقطوع.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -1027,6 +988,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210222"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311058"
         }
       ],
       "path": [
@@ -1043,7 +1008,7 @@
           35.656
         ]
       ],
-      "last": "2026-12-23T07:05:17Z"
+      "last": "2026-12-23T07:17:00Z"
     },
     {
       "id": "chtaura-2026-12-23T0415",
@@ -1091,8 +1056,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:15:00Z",
-      "note": "The road at Zahle is closed.",
-      "note_ar": "الطريق في زحلة مقطوعة.",
+      "note": "Protesters have closed the international road at Karak in both directions.",
+      "note_ar": "محتجون قطعوا الطريق الدولي في الكرك بالاتجاهين.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -1109,6 +1074,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210222"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311049"
         }
       ],
       "path": [
