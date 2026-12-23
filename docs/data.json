@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:50:36Z",
+  "generated_at": "2026-12-23T21:15:37Z",
   "window_hours": 12,
   "entries": [
     {
@@ -69,49 +69,6 @@
         "src": "photos/bintjbeilnews-204614.jpg",
         "url": "https://t.me/bintjbeilnews/204614"
       }
-    },
-    {
-      "id": "naameh-highway-2026-12-23T2014",
-      "spot": "Naameh highway",
-      "name": "Naameh highway",
-      "name_ar": "أوتوستراد الناعمة",
-      "area": "Chouf",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T20:14:13Z",
-      "note": "Naameh highway reopened after a protest over arrests in the Cola shooting case.",
-      "note_ar": "أعيد فتح أوتوستراد الناعمة بعد قطعه احتجاجًا على توقيفات حادثة الكولا.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204611"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210307"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311377"
-        }
-      ],
-      "path": [
-        [
-          33.752,
-          35.4545
-        ],
-        [
-          33.738,
-          35.4515
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-210302.jpg",
-        "url": "https://t.me/nabatiehchannel/210302"
-      },
-      "last": "2026-12-23T20:14:14Z"
     }
   ]
 }
