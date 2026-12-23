@@ -3,43 +3,47 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "cola-roundabout-2026-12-23T2003",
-      "spot": "Cola roundabout",
-      "name": "Cola roundabout",
-      "name_ar": "الكولا",
-      "area": "Beirut",
-      "status": "closed",
+      "id": "naameh-highway-2026-12-23T2014",
+      "spot": "Naameh highway",
+      "name": "Naameh highway",
+      "name_ar": "أوتوستراد الناعمة",
+      "area": "Chouf",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T20:03:29Z",
-      "note": "🚨 قطع اتوستراد الناعمة باتجاه واحد للمطالبة بالافراج عن موقوفين بحادثة الكولا",
-      "note_ar": "🚨 قطع اتوستراد الناعمة باتجاه واحد للمطالبة بالافراج عن موقوفين بحادثة الكولا",
+      "t": "2026-12-23T20:14:13Z",
+      "note": "Naameh highway reopened after a protest over arrests in the Cola shooting case.",
+      "note_ar": "أعيد فتح أوتوستراد الناعمة بعد قطعه احتجاجًا على توقيفات حادثة الكولا.",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210302"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204611"
         },
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204609"
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210307"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311377"
         }
       ],
       "path": [
         [
-          33.8795,
-          35.493
+          33.752,
+          35.4545
         ],
         [
-          33.878,
-          35.495
+          33.738,
+          35.4515
         ]
       ],
       "photo": {
         "src": "photos/nabatiehchannel-210302.jpg",
         "url": "https://t.me/nabatiehchannel/210302"
       },
-      "last": "2026-12-23T20:05:25Z"
+      "last": "2026-12-23T20:14:14Z"
     },
     {
       "id": "hippodrome-qasqas-2026-12-23T1950",
@@ -52,8 +56,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T19:50:01Z",
-      "note": "فتح طريق قصقص",
-      "note_ar": "فتح طريق قصقص",
+      "note": "The Qasqas road has reopened after a protest over the Cola case arrests.",
+      "note_ar": "أعيد فتح طريق قصقص بعد احتجاج على توقيفات حادثة الكولا.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -87,8 +91,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T19:37:36Z",
-      "note": "فتح طريق عائشة بكار وكورنيش المزرعة واستمرار قطع طريق قصقص",
-      "note_ar": "فتح طريق عائشة بكار وكورنيش المزرعة واستمرار قطع طريق قصقص",
+      "note": "Corniche al-Mazraa has reopened after a protest over the Cola case arrests.",
+      "note_ar": "أعيد فتح كورنيش المزرعة بعد احتجاج على توقيفات حادثة الكولا.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -117,13 +121,13 @@
       "name": "Aicha Bakkar",
       "name_ar": "عائشة بكار",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "town",
-      "t": "2026-12-23T19:09:49Z",
-      "note": "Residents blocked the Aicha Bakkar road over army arrests in the Cola shooting case; exact spot not known.",
-      "note_ar": "قطع أهالي المنطقة طريق عائشة بكار احتجاجًا على توقيفات الجيش في قضية الكولا.",
+      "t": "2026-12-23T19:37:36Z",
+      "note": "The Aicha Bakkar road has reopened after a protest over the Cola case arrests.",
+      "note_ar": "أعيد فتح طريق عائشة بكار بعد احتجاج على توقيفات حادثة الكولا.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -132,6 +136,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204599"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204603"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210298"
         }
       ],
       "path": [
@@ -143,41 +155,8 @@
           33.88873,
           35.4888
         ]
-      ]
-    },
-    {
-      "id": "beirut-place-33-897-35-477-2026-12-23T1400",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-23T14:00:00Z",
-      "note": "Placed at the town centre; the exact road is not known. تصعيد إسرائيلي في جنوب وشرق لبنان.. أنصار حزب الله يقطعون طرقا رئيسية في بيروت ومحيط المطار.. حرق شجرة الميلاد بساحة الشهداء وفتح تحقيق موسع.. الحزب ينفي صلته بالواقعة.. وانتشار مكثف للجيش لإعادة فتح الطرق - اليوم السابع. تصعيد إسرائيلي في جنوب وشرق لبنان.. أنصار حزب الله يقطعون ",
-      "note_ar": "تصعيد إسرائيلي في جنوب وشرق لبنان.. أنصار حزب الله يقطعون طرقا رئيسية في بيروت ومحيط المطار.. حرق شجرة الميلاد بساحة الشهداء وفتح تحقيق موسع.. الحزب ينفي صلته بالواقعة.. وانتشار مكثف للجيش لإعادة فتح الطرق - اليوم السابع. تصعيد إسرائيلي في جنوب وشرق لبنان.. أنصار حزب الله يقطعون ",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOSWR2a2VTdHoxTldkcHZzRGtsVnVOWHVBUENQSU5zZy1WWDBkQThKdHZ1SWxUSXpyOHpOV0o1ckF4RmpSc3NMa2M4TVAzcktJRko4SGVYYTFBcTJLZE1ZR2MwZ2ZtVGNabmRPLTdnRUk3YVZUTXMzX2h0amgtN1kxODgzUE9KaGp1X1pFVWdwMDI5M0MtU3dmaXBZT2dHdVJpWkN0YUlkV0dmS0NwdEdJNjd5d25aTHlkWlR6dWxQVVktUmtrRlYyTzNQU2xFeDM3WjNNV2xyeXdRTGFZZkswYVJNcnlyM1RZSkVicUlySkJaWk0taHJCMUF4TlVRZVZUaDF2WUVsQ2QzN3RvM2w3ajQza3RlaTA4WkdFNlpyNS1BdUx2RjlDX1hSdkppUS1qV3g4ZFhfTGMyaUxxRWhwUHZoVWNDRmxsZTlHZy1GejI3MTI1OEdCS3p3c0xBbkVNdHRXaWxheHlJSEtVRkNxWGJTTU9fV005LU5XTVF2b2xJbE9CRkFvcHRDaGFtOWJFMWR4eFFSV3RMRWpTYmVmMGtrMWVtQ3NYR2xrQnlUQVNiZ3RoOEJEYXdJallKbmJTQmtuZ2dIWEZXdXc5OVFLelBLdlZmamPSAdIDQVVfeXFMTkZDdEFwSmduXzFfeE1uYnEyTzJTcEFLSFAwb1NhS3kxMWFhLVhHSllmYTA2OWpFYTJjUjNRYWtZaTNfbkZrVS1ublFQQmg5ZS0tWjZaYU5zeHl5RWZTVUNGTVVRcG1weHc2REFyTkZFZXl2VDZLTTNhQS1PbWlKNEUzV2RnLUJsdTRtWnB1OUlfdlN6cHBLc0NKTU11YlhCSUxMbF9BZmhfVmtnc3poOWhRWEg1RERjREtqR3RHd2NSX2hOYWlOZUFIYlU2Y0hGUDV2bnB4c1ZDNFdYcFluSTQtV2o5U21qa0NuSEloWWV6bjlPYlZCTzRjWHNWZUpVZmZnaDVWVnU3aHBCRkw0bHpPVEVBbWdHWWNSR2NaeFlJWjVEam9zdjlpcVBQeHppakVlMDZsN1UxLTZyU3M2UTlLZHI5YklsTzVCMndGMVFMUEtJc0VIWEJBcGdhZUNCNkJHdTIzY0FGWTNnU3FENXQ5TXVUMmpCaWRaVDdWVmZNTGdGem9xenk1cHdyNGVTanF5LTdxZ29OVkE0OXlWSlZlN1JNcFpvQUhWeGk4VDc3S2U1LU9ZS3hySmFUM1dnUWdRcWdicWtaa1VUR0RwbkdSUQ?oc=5"
-        }
       ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "checked": "2026-12-23T20:10:14Z",
-      "checks": 1,
-      "since": "2026-12-23T20:10:14Z",
-      "traffic_check": "none"
+      "last": "2026-12-23T19:51:07Z"
     }
   ]
 }
