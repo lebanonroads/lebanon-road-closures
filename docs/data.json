@@ -3,64 +3,299 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "beirut-place-33-897-35-477-2026-12-23T0513",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-23T05:13:18Z",
-      "note": "Placed at the town centre; the exact road is not known. 🚨مدينة بيروت وضواحيها  اصبحت شبه مغلة بسبب قطع الطرقات",
-      "note_ar": "🚨مدينة بيروت وضواحيها  اصبحت شبه مغلة بسبب قطع الطرقات",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204482"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ]
-    },
-    {
-      "id": "martyrs-square-2026-12-23T0512",
-      "spot": "Martyrs' Square",
-      "name": "Martyrs' Square",
-      "name_ar": "ساحة الشهداء",
+      "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
       "area": "Beirut",
       "status": "closed",
       "confirmed": false,
-      "cause": "Rally",
+      "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-23T05:12:34Z",
-      "note": "Rally here; roads into the square are likely closed. 🚨منظمو الحراك الشعبي عمدوا إلى إخماد الحريق في شجرة ساحة الشهداء بعدما أضرم مجهولون النار فيها فجراً",
-      "note_ar": "🚨منظمو الحراك الشعبي عمدوا إلى إخماد الحريق في شجرة ساحة الشهداء بعدما أضرم مجهولون النار فيها فجراً",
+      "t": "2026-12-23T05:07:00Z",
+      "note": "The Salim Salam road is blocked with trucks.",
+      "note_ar": "طريق سليم سلام مقطوعة بالشاحنات.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204481"
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355834"
         }
       ],
       "path": [
         [
-          33.896,
-          35.507
+          33.893,
+          35.493
         ],
         [
-          33.8935,
-          35.5075
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
         ]
-      ]
+      ],
+      "last": "2026-12-23T05:07:00Z"
+    },
+    {
+      "id": "hazmieh-2026-12-23T0503",
+      "spot": "Hazmieh",
+      "name": "Hazmieh",
+      "name_ar": "الحازمية",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T05:03:00Z",
+      "note": "The Hazmieh road under the bridge is closed.",
+      "note_ar": "طريق الحازمية تحت الجسر مقطوعة.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311006"
+        }
+      ],
+      "path": [
+        [
+          33.858,
+          35.537
+        ],
+        [
+          33.854,
+          35.544
+        ]
+      ],
+      "last": "2026-12-23T05:03:00Z"
+    },
+    {
+      "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-23T0503",
+      "spot": "Camille Chamoun Boulevard (Galerie Semaan)",
+      "name": "Camille Chamoun Boulevard (Galerie Semaan)",
+      "name_ar": "بوليفار كميل شمعون",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T05:03:00Z",
+      "note": "Camille Chamoun Boulevard is closed near Abu Arab.",
+      "note_ar": "بوليفار كميل شمعون مقطوع قرب أبو عرب.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311006"
+        }
+      ],
+      "path": [
+        [
+          33.8638,
+          35.5265
+        ],
+        [
+          33.85501,
+          35.52735
+        ]
+      ],
+      "last": "2026-12-23T05:03:00Z"
+    },
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-23T0457",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "محيط السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:57:00Z",
+      "note": "Protesters are burning tyres and blocking roads around the Grand Serail.",
+      "note_ar": "محتجون يشعلون الإطارات ويقطعون الطرقات في محيط السراي.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355832"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ],
+      "last": "2026-12-23T04:57:00Z"
+    },
+    {
+      "id": "burj-al-murr-2026-12-23T0454",
+      "spot": "Burj al-Murr",
+      "name": "Burj al-Murr",
+      "name_ar": "برج المر",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:54:00Z",
+      "note": "Protesters have closed the Burj al-Murr road.",
+      "note_ar": "محتجون قطعوا طريق برج المر.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311001"
+        }
+      ],
+      "path": [
+        [
+          33.8975,
+          35.495
+        ],
+        [
+          33.898,
+          35.5005
+        ]
+      ],
+      "last": "2026-12-23T04:54:00Z"
+    },
+    {
+      "id": "banks-street-downtown-2026-12-23T0452",
+      "spot": "Banks Street (Downtown)",
+      "name": "Banks Street (Downtown)",
+      "name_ar": "شارع المصارف",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:52:00Z",
+      "note": "Banks Street in downtown Beirut is closed.",
+      "note_ar": "شارع المصارف في وسط بيروت مقفل.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204479"
+        }
+      ],
+      "path": [
+        [
+          33.89837,
+          35.50372
+        ],
+        [
+          33.89612,
+          35.50288
+        ]
+      ],
+      "last": "2026-12-23T04:52:00Z"
+    },
+    {
+      "id": "sin-el-fil-2026-12-23T0427",
+      "spot": "Sin el-Fil",
+      "name": "Sin el-Fil",
+      "name_ar": "سن الفيل",
+      "area": "Metn",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:27:00Z",
+      "note": "The road at Sin el-Fil is closed.",
+      "note_ar": "الطريق في سن الفيل مقطوعة.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355827"
+        }
+      ],
+      "path": [
+        [
+          33.874,
+          35.535
+        ],
+        [
+          33.871,
+          35.542
+        ]
+      ],
+      "last": "2026-12-23T04:27:00Z"
+    },
+    {
+      "id": "old-airport-road-2026-12-23T0422",
+      "spot": "Old Airport road",
+      "name": "Old Airport road",
+      "name_ar": "طريق المطار القديمة",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:22:00Z",
+      "note": "The old airport road is closed at Kokodi with concrete blocks.",
+      "note_ar": "طريق المطار القديمة مقطوعة عند الكوكودي بمكعبات إسمنتية.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355826"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311008"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311011"
+        }
+      ],
+      "path": [
+        [
+          33.863,
+          35.504
+        ],
+        [
+          33.842,
+          35.502
+        ]
+      ],
+      "last": "2026-12-23T05:16:00Z"
+    },
+    {
+      "id": "airport-road-2026-12-23T0422",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-23T04:22:00Z",
+      "note": "The new airport road is closed at Kokodi.",
+      "note_ar": "طريق المطار الجديدة مقطوعة عند الكوكودي.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355826"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ],
+      "last": "2026-12-23T04:22:00Z"
     },
     {
       "id": "hamra-st-central-bank-2026-12-23T0415",
@@ -141,6 +376,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311008"
         }
       ],
       "path": [
@@ -153,7 +392,7 @@
           35.523
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T05:04:00Z"
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-23T0415",
@@ -172,6 +411,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311004"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204477"
         }
       ],
       "path": [
@@ -184,7 +431,7 @@
           35.4925
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T04:59:00Z"
     },
     {
       "id": "salloumi-roundabout-2026-12-23T0415",
@@ -228,12 +475,20 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:15:00Z",
-      "note": "The Metn Expressway is closed.",
-      "note_ar": "أوتوستراد المتن السريع مقطوع.",
+      "note": "Closed with burning tyres at Nahr el-Mot; the army has begun reopening roads in Metn.",
+      "note_ar": "مقطوع بالإطارات المشتعلة عند نهر الموت، والجيش بدأ بإعادة فتح الطرقات في المتن.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204472"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355831"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311014"
         }
       ],
       "path": [
@@ -250,7 +505,7 @@
           35.656
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T04:57:00Z"
     },
     {
       "id": "chtaura-2026-12-23T0415",
@@ -352,7 +607,7 @@
       "name_ar": "تقاطع بشارة الخوري",
       "area": "Beirut",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:02:00Z",
@@ -366,6 +621,18 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204471"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311001"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311004"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355827"
         }
       ],
       "path": [
@@ -378,7 +645,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T04:59:00Z"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-23T0402",
@@ -391,8 +658,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-23T04:02:00Z",
-      "note": "The Ring Bridge is closed in both directions.",
-      "note_ar": "جسر الرينغ مقطوع بالاتجاهين.",
+      "note": "The Ring Bridge is closed in both directions with earth mounds.",
+      "note_ar": "جسر الرينغ مقطوع بالاتجاهين بالسواتر الترابية.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -401,6 +668,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204471"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311005"
         }
       ],
       "path": [
@@ -417,7 +688,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T05:03:00Z"
     },
     {
       "id": "tayouneh-roundabout-2026-12-23T0402",
@@ -475,6 +746,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204471"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311002"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355827"
         }
       ],
       "path": [
@@ -487,7 +766,7 @@
           35.529
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T04:57:00Z"
     },
     {
       "id": "galerie-semaan-2026-12-23T0402",
@@ -510,6 +789,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204471"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311002"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/355827"
         }
       ],
       "path": [
@@ -522,7 +809,7 @@
           35.529
         ]
       ],
-      "last": "2026-12-23T04:15:00Z"
+      "last": "2026-12-23T04:57:00Z"
     }
   ]
 }
