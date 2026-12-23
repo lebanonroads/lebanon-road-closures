@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-23T09:54:55Z",
+  "generated_at": "2026-12-23T10:04:56Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-23T1001",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-23T10:01:08Z",
+      "note": "Placed at the town centre; the exact road is not known. البدء بفتح الطرقات في بيروت \n\nكما تم إعادة فتح جميع الطرقات في البقاع  الاوسط",
+      "note_ar": "البدء بفتح الطرقات في بيروت \n\nكما تم إعادة فتح جميع الطرقات في البقاع  الاوسط",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210245"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-210245.jpg",
+        "url": "https://t.me/nabatiehchannel/210245"
+      }
+    },
     {
       "id": "metn-expressway-2026-12-23T0415",
       "spot": "Metn Expressway",
@@ -145,49 +179,6 @@
           35.542
         ]
       ]
-    },
-    {
-      "id": "mirna-chalouhi-highway-2026-12-23T0534",
-      "spot": "Mirna Chalouhi highway",
-      "name": "Mirna Chalouhi highway",
-      "name_ar": "ميرنا الشالوحي",
-      "area": "Metn",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-23T09:02:00Z",
-      "note": "Sin el-Fil boulevard near Mirna Chalouhi has reopened (traffic control).",
-      "note_ar": "أعيد فتح السير على بولفار سن الفيل قرب ميرنا الشالوحي (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311020"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355851"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/355895"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQNkMzTGNnUGRHOHd0T3hMMkc0NWtzd3N3ODIzd3NfUFJncEpEQXo3bGVlc2l4LS1YQXNWbDJQZTdZM2EyYXozeHV3VktDNVY2UXhCbE1aUEtsOV9VNUprYmRULXhOc3VhT05uWThiZ3hBV1VOQURuVkJuR3B3eC1KSnA4YmxwVTYyenN0ZWlUWWUzeks3clVlTlF5RHlITFNvVFF3VGQ2ZG5RZ25EZzlpX0dSQ3M5c1VIVzk1UWFTbWJRWHEtYUc0cnZSOXc4NGpLcVl2NVVfZ2ZpS3dqYVVzaHA0Rm1hTVRONkZJZU5LQzF5NWhQeGdGTGhNSHdLclJmQnhpQi0yQ0MwMGFLYUwxM0pTQW0tTUg1dmVVQjRrVHJlakNzWXl5U0N4UkdLbE41amZoQjRETlRFVEdQZ3hsWGdlWUtSMkJoNmZNdVBIOGx0S1BqNThjeVYxNVprMTJ3TnJDOHFmd0pXSkE1RHh0MmpRT1I0R0NydmhMQUljczdJU00xaU5EMkM3TXlyUmZ4ZHdGMHRPbGtlZm9uMl9CZnRBVkJFeDQ1WEs5cTRBenZwdC01Vk5EUGstU2YxeWNhVlpHQkxEOUxmVjBVS0FtQWhiQy1jeU9zWWJEMExjUjdUOERMQVR3dG93b2g2eG96TWNEcDlMTzFhUWh6VUtmUnNSNWVJcEpHUjM4R3dKc05VVElUVldXS2toSExLM2oxUWtrX2cyVEZtQ0k?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.545
-        ],
-        [
-          33.89,
-          35.56
-        ]
-      ],
-      "last": "2026-12-23T09:05:03Z"
     },
     {
       "id": "nahr-el-mawt-highway-2026-12-23T0810",
