@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:59:38Z",
+  "generated_at": "2026-12-23T07:09:37Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.834,
           35.535
         ]
-      ]
+      ],
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "sassine-achrafieh-2026-12-23T0619",
@@ -49,6 +54,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -60,7 +69,8 @@
           33.8855,
           35.524
         ]
-      ]
+      ],
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "beirut-place-33-897-35-477-2026-12-23T0618",
@@ -83,6 +93,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210220"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -95,7 +109,7 @@
           35.47963
         ]
       ],
-      "last": "2026-12-23T06:57:09Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "fanar-road-2026-12-23T0601",
@@ -118,6 +132,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -130,7 +148,7 @@
           35.569
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "raouche-2026-12-23T0601",
@@ -153,6 +171,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -165,7 +187,7 @@
           35.4725
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "biel-naval-base-road-2026-12-23T0601",
@@ -188,6 +210,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -200,7 +226,7 @@
           35.511
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "bliss-street-hamra-2026-12-23T0601",
@@ -223,6 +249,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -235,7 +265,7 @@
           35.4855
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "bourj-hammoud-achrafieh-bridge-2026-12-23T0557",
@@ -266,6 +296,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -278,7 +312,7 @@
           35.527
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "mirna-chalouhi-highway-2026-12-23T0534",
@@ -371,6 +405,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -387,7 +425,7 @@
           35.488
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "hazmieh-2026-12-23T0503",
@@ -414,6 +452,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -426,7 +468,7 @@
           35.544
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-23T0503",
@@ -453,6 +495,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -465,7 +511,7 @@
           35.52735
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "grand-serail-riad-al-solh-2026-12-23T0457",
@@ -492,6 +538,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -504,7 +554,7 @@
           35.505
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "burj-al-murr-2026-12-23T0454",
@@ -531,6 +581,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -543,7 +597,7 @@
           35.5005
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "banks-street-downtown-2026-12-23T0452",
@@ -566,6 +620,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210216"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -578,7 +636,7 @@
           35.50288
         ]
       ],
-      "last": "2026-12-23T06:01:36Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "sin-el-fil-2026-12-23T0427",
@@ -644,6 +702,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -656,7 +718,7 @@
           35.502
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "airport-road-2026-12-23T0422",
@@ -726,6 +788,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -738,7 +804,7 @@
           35.4855
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "ain-el-mreisseh-2026-12-23T0415",
@@ -765,6 +831,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -777,7 +847,7 @@
           35.4945
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "saint-therese-hadath-2026-12-23T0415",
@@ -808,6 +878,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -820,7 +894,7 @@
           35.523
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-23T0415",
@@ -855,6 +929,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -867,7 +945,7 @@
           35.4925
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "salloumi-roundabout-2026-12-23T0415",
@@ -890,6 +968,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210211"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -902,7 +984,7 @@
           35.544
         ]
       ],
-      "last": "2026-12-23T05:51:00Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "metn-expressway-2026-12-23T0415",
@@ -941,6 +1023,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -957,7 +1043,7 @@
           35.656
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "chtaura-2026-12-23T0415",
@@ -1019,6 +1105,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -1031,7 +1121,7 @@
           35.91
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "ferzol-highway-2026-12-23T0415",
@@ -1105,6 +1195,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -1117,7 +1211,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-23T0402",
@@ -1152,6 +1246,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -1168,7 +1266,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "tayouneh-roundabout-2026-12-23T0402",
@@ -1199,6 +1297,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -1211,7 +1313,7 @@
           35.515
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "kfarshima-bridge-2026-12-23T0402",
@@ -1250,6 +1352,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -1262,7 +1368,7 @@
           35.529
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     },
     {
       "id": "galerie-semaan-2026-12-23T0402",
@@ -1301,6 +1407,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204492"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210222"
         }
       ],
       "path": [
@@ -1313,7 +1423,7 @@
           35.529
         ]
       ],
-      "last": "2026-12-23T06:19:50Z"
+      "last": "2026-12-23T07:05:17Z"
     }
   ]
 }
