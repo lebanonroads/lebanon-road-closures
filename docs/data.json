@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:09:56Z",
+  "generated_at": "2026-12-23T11:14:55Z",
   "window_hours": 12,
   "entries": [
     {
@@ -115,7 +115,7 @@
       "name": "Nahr el-Mawt highway",
       "name_ar": "نهر الموت",
       "area": "Metn",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -138,7 +138,11 @@
           35.5679
         ]
       ],
-      "last": "2026-12-23T08:10:00Z"
+      "last": "2026-12-23T08:10:00Z",
+      "checked": "2026-12-23T11:14:55Z",
+      "checks": 1,
+      "since": "2026-12-23T11:14:55Z",
+      "traffic_check": "none"
     },
     {
       "id": "karm-el-zeitoun-achrafieh-2026-12-23T0807",
@@ -305,7 +309,7 @@
       "name": "Fanar road",
       "name_ar": "الفنار",
       "area": "Metn",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -344,7 +348,11 @@
           35.569
         ]
       ],
-      "last": "2026-12-23T08:10:00Z"
+      "last": "2026-12-23T08:10:00Z",
+      "checked": "2026-12-23T11:14:55Z",
+      "checks": 1,
+      "since": "2026-12-23T11:14:55Z",
+      "traffic_check": "none"
     },
     {
       "id": "raouche-2026-12-23T0601",
@@ -505,7 +513,7 @@
       "name": "Bourj Hammoud - Achrafieh bridge",
       "name_ar": "جسر برج حمود - الأشرفية",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -552,7 +560,11 @@
           35.527
         ]
       ],
-      "last": "2026-12-23T08:10:00Z"
+      "last": "2026-12-23T08:10:00Z",
+      "checked": "2026-12-23T11:14:55Z",
+      "checks": 1,
+      "since": "2026-12-23T11:14:55Z",
+      "traffic_check": "none"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-23T0507",
@@ -1185,7 +1197,7 @@
       "name": "Salloumi roundabout",
       "name_ar": "الصالومي",
       "area": "Metn",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -1224,7 +1236,11 @@
           35.544
         ]
       ],
-      "last": "2026-12-23T08:10:00Z"
+      "last": "2026-12-23T08:10:00Z",
+      "checked": "2026-12-23T11:14:55Z",
+      "checks": 1,
+      "since": "2026-12-23T11:14:55Z",
+      "traffic_check": "none"
     },
     {
       "id": "bechara-el-khoury-2026-12-23T0402",
