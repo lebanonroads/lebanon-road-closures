@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-24T09:41:18Z",
+  "generated_at": "2026-12-24T10:06:19Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "nahr-el-mawt-highway-traffic-2026-12-24T1004",
+      "spot": "Nahr el-Mawt highway#traffic",
+      "name": "Nahr el-Mawt highway",
+      "name_ar": "نهر الموت",
+      "area": "Metn",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-24T10:04:33Z",
+      "note": "\"التحكم المروري\": حركة المرور كثيفة من الكرنتينا باتجاه نهر الموت وعلى طريق زوق مصبح بالاتجاهين - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة من الكرنتينا باتجاه نهر الموت وعلى طريق زوق مصبح بالاتجاهين  www.akhbaralyawm.com",
+      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة من الكرنتينا باتجاه نهر الموت وعلى طريق زوق مصبح بالاتجاهين - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة من الكرنتينا باتجاه نهر الموت وعلى طريق زوق مصبح بالاتجاهين  www.akhbaralyawm.com",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxOZ041S295TlAtcTFmZFlwLTNJai1tNzhxNWJESXo0bXpjTXZXcGloU0h4NjFITlNfcFdnQTJMMlg4alVPa2tiS2RobVJNcGJPTU5kVVpKTWdSdkdiSTBXd1dPSnNJSDdHVXBEVHdaaUg5V1ZYT3N3R2EzVVVybTV1QVNTdHpMblB0SVlGNnZKWjFEOE4yWGNEbGJpMWh4UzRuN2JVNmFFT1o4dmpESzh5QlVlVE5LVDItNEZfeDlYbXVTNVhrOFhpVks5VlhFZWdaM0FJVXROWGZoUVhqenU5eVl6cEg2LW03RThHWmhkaVdoY0Z3LVVfWlFrc1BDWEo2S1MwMXJYU2ZuNElSNmo0N1Q0dEJxeUdjVkQ3b3VuNFo0NGZnNi1FYzRFSTcwemRBR0Y2dVV2dkJvTlFiSFViVWNiOG1xUVVJVHFfcWlSR1otZ0RaWk9oS3NNeU5RS25uT1NOMWU3QlhNQ3lramZ1ZzlDcHlDcXRZZnl2WEdGUzM5RGxZb0FnMHhkWEU3cWVwSUl1RGxfc2I3dk52cXp4TkNLcWQ0VG51Vmg0ckQyb2RVM2lKMFgzX2cxeTBUM3J1SURKOU1PM2ZpRzVadUNZeVhOUGRkeFdEa2lUVzNlNGVuNEw4aEwxdlpkYWxfeEJRR1lOemxyY2ZVUkVOLVhWcVBFdDBQbldDOFZ5NVBKbE4yc283UUUybkFDN0txdUFTRjBEdkFvMzV5Y0UtWk9JRUxKcU1FTlloRmFpM3VzRndRTDljOFM2TE9zR0tuZXVzV3VkUmhIWTFCVGE2djI1ZDd2N21zMU9OdU1Vdlh1cTZjTThweGhnR2hwRW9yWjBWbXgtZmNtUG83WGxSNktsSDhtZWdtaGhzQmIwOUl6ZlB2WWxqT0V3RnZJOUk0ZWZxa2FDOV9PZUVzTlRvdUVqTm1KRWswXy1ZVzgxcjM3RjhqSlhjUHFN?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8961,
+          35.5641
+        ],
+        [
+          33.8985,
+          35.5679
+        ]
+      ]
+    }
+  ]
 }
