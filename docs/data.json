@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-24T12:31:19Z",
+  "generated_at": "2026-12-24T12:56:20Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "old-airport-road-traffic-2026-12-24T1243",
+      "spot": "Old Airport road#traffic",
+      "name": "Old Airport road",
+      "name_ar": "طريق المطار القديمة",
+      "area": "Beirut southern suburbs",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-24T12:43:09Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على طريق المطار القديمة باتجاه بيروت - برس بي. التحكم المروري: حركة المرور كثيفة على طريق المطار القديمة باتجاه بيروت  برس بي",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على طريق المطار القديمة باتجاه بيروت - برس بي. التحكم المروري: حركة المرور كثيفة على طريق المطار القديمة باتجاه بيروت  برس بي",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNS2Vud1l4dURyeno4NjNOdzhZSmdkeDliQmR2eUV2NWRmeVVxeGZpN2JCalNYVEJLX3dJMmwtTFM2MjhqSTFWM0lUWXlYT3lld0hBd1k2RktnRl81eWZURi0yQUpMN3VEQ0FiYXFYSHlHdjU2RU9hYl9mNDdVMTNzMU90aURGRENzQ08wU01PNjd4LWVQbUhYUFZLUnZsSG5BaC1XLVdpUmlRN2JoX29GcTR1dHpCc3lmWHFRcnRMTXhMM3NlMWNMUVIzNldERnNVaE9JZUhaWllob2MwODlNajBUSzdiZ1N1cTNfYnB0N0JTc3pmeTUzRHAwd3JXR3AzbnlhUjZNU2d1VG91VThJTG93emM0YXNHMngzYjhRMDhWUUVXbUZQVThCaUFRN1NUSGh2MkJzbnVuUUNOVHFSRS1fZVdmQXZsLXFzTkZNa3NrenRQTDlrX0VHWWdlU3d1bVB4ZTBXY1NjZ2ZXUERnZEtuaEVYV1Vic0M2Qmo2VnNOQUxUcXlsLUJJMGpzM3I5UXNreGVmemNYSURKUVUtTmRBaFg4ZmF6Y3FiVEdHTUhMSHI1YlA1cXhFVkRfYmltaUlhbVRvV3ZzaEQxMkczbG05SG53NlVONTJvMzJLYkdpd01JYW1VY2laNlp3NkFtVEtsV2NzSkFXX3A0WkFHMldtRlU5bkprd3VVYUVsY2lUUFEyaW1nbVhoLUpYRXM4MkYxbnExTdIBXkFVX3lxTFBHcTF4cUU5RTNwT0ktQ2lKZlNQenR3T2NyU0w5YmtUVjd4MGUwYnd5MGEtay1jcjg4R0FsaFhhUE5nTVpoLU9aUV9zeXVKNlBhRmtDZ0VqdlBYRGdJU3c?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.863,
+          35.504
+        ],
+        [
+          33.842,
+          35.502
+        ]
+      ]
+    }
+  ]
 }
