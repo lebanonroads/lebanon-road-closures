@@ -1,41 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:26:34Z",
+  "generated_at": "2026-12-24T14:46:34Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "old-airport-road-traffic-2026-12-24T1243",
-      "spot": "Old Airport road#traffic",
-      "name": "Old Airport road",
-      "name_ar": "طريق المطار القديمة",
-      "area": "Beirut southern suburbs",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-24T12:43:09Z",
-      "note": "Heavy traffic on the Old Airport road towards Beirut, according to traffic control.",
-      "note_ar": "حركة المرور كثيفة على طريق المطار القديمة باتجاه بيروت، بحسب التحكم المروري.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNS2Vud1l4dURyeno4NjNOdzhZSmdkeDliQmR2eUV2NWRmeVVxeGZpN2JCalNYVEJLX3dJMmwtTFM2MjhqSTFWM0lUWXlYT3lld0hBd1k2RktnRl81eWZURi0yQUpMN3VEQ0FiYXFYSHlHdjU2RU9hYl9mNDdVMTNzMU90aURGRENzQ08wU01PNjd4LWVQbUhYUFZLUnZsSG5BaC1XLVdpUmlRN2JoX29GcTR1dHpCc3lmWHFRcnRMTXhMM3NlMWNMUVIzNldERnNVaE9JZUhaWllob2MwODlNajBUSzdiZ1N1cTNfYnB0N0JTc3pmeTUzRHAwd3JXR3AzbnlhUjZNU2d1VG91VThJTG93emM0YXNHMngzYjhRMDhWUUVXbUZQVThCaUFRN1NUSGh2MkJzbnVuUUNOVHFSRS1fZVdmQXZsLXFzTkZNa3NrenRQTDlrX0VHWWdlU3d1bVB4ZTBXY1NjZ2ZXUERnZEtuaEVYV1Vic0M2Qmo2VnNOQUxUcXlsLUJJMGpzM3I5UXNreGVmemNYSURKUVUtTmRBaFg4ZmF6Y3FiVEdHTUhMSHI1YlA1cXhFVkRfYmltaUlhbVRvV3ZzaEQxMkczbG05SG53NlVONTJvMzJLYkdpd01JYW1VY2laNlp3NkFtVEtsV2NzSkFXX3A0WkFHMldtRlU5bkprd3VVYUVsY2lUUFEyaW1nbVhoLUpYRXM4MkYxbnExTdIBXkFVX3lxTFBHcTF4cUU5RTNwT0ktQ2lKZlNQenR3T2NyU0w5YmtUVjd4MGUwYnd5MGEtay1jcjg4R0FsaFhhUE5nTVpoLU9aUV9zeXVKNlBhRmtDZ0VqdlBYRGdJU3c?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOR28xMHZTRDJWLWVLZHRPaGswRGtBa3lUUXgweFFVN1NPNFB2UTl0dk5QNE1wT3IwczdjbHJIWnFvV3h3NEI4VDc2eUFSa2lldHNSUEdDWkRVY3I1aG53b3l4Mm5Kc0lnU2lUekR1V1B3OExIUUdpNG9qUzBlMDF2T2toZWJ0eXZfMXFIaDQxTTZ3RWlVdHFIZzJIcFRfcDg3aUc2aVpOdnpqZHBPZ2puWk9lMHZhT3VBR3RfUi1WWFQtNzlUU1hYSUlqUEJZaGJvRnRNT0M2bVhCbVk0dEc5MS1MQi1wZS15NTRzU2NBSzZLVUpHMGROZHpxdDRzR0RhdG9LaEJGY0I4WFNWZjcyR19mNzdjZkQ0Y3lXY1pHS1BBRjVoeFJMTHYxdUpPV19FRzdHc2p0bVpqaExjMDJQdXlEVmRnNmwtUnJmVWltZE90TXQ0QzFjLWJnQzNaSkNITHdyWHFleUNqOTYwTUlBU3BrSzNQRTZoeUg3cENCeXJ0RVJwOGVwZTY0Yk9NQndjM0dwZW82WmxIU0NocXFvbm5WNEx3d2RnY3NTREZ0ZWhuUVVqVHF1ZkI5azkzN0F4SHF0aUFKb1l6ei1lYzhaUzc2RDhJLV8wSVFqV05aazlFRjFGZTdGTmRrNEsyQU9tQlN6OERIRU5GV0hYRzNqNHBlZU1qRnJ0MDFyakVYUmFsSXJ0dHJDc1o0bGJsVndOTWdtQklwc3JWc09sLXc?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.863,
-          35.504
-        ],
-        [
-          33.842,
-          35.502
-        ]
-      ],
-      "last": "2026-12-24T13:09:01Z"
-    }
-  ]
+  "entries": []
 }
