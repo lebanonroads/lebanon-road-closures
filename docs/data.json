@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:45:36Z",
+  "generated_at": "2026-12-24T00:00:36Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Khaldeh",
       "name_ar": "خلدة",
       "area": "Aley",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -35,7 +35,11 @@
           33.775,
           35.474
         ]
-      ]
+      ],
+      "checked": "2026-12-24T00:00:36Z",
+      "checks": 1,
+      "since": "2026-12-24T00:00:36Z",
+      "traffic_check": "none"
     }
   ]
 }
