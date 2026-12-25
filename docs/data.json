@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-25T15:07:57Z",
+  "generated_at": "2026-12-25T15:32:58Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "nahr-el-mawt-highway-traffic-2026-12-25T1531",
+      "spot": "Nahr el-Mawt highway#traffic",
+      "name": "Nahr el-Mawt highway",
+      "name_ar": "نهر الموت",
+      "area": "Metn",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-25T15:31:53Z",
+      "note": "\"التحكم المروري\":حركة المرور كثيفة على اوتوستراد النقاش باتجاه نهر الموت وكثيفة على اوتوستراد جونية المسلك الشرقي - VDL NEWS. \"التحكم المروري\":حركة المرور كثيفة على اوتوستراد النقاش باتجاه نهر الموت وكثيفة على اوتوستراد جونية المسلك الشرقي  VDL NEWS",
+      "note_ar": "\"التحكم المروري\":حركة المرور كثيفة على اوتوستراد النقاش باتجاه نهر الموت وكثيفة على اوتوستراد جونية المسلك الشرقي - VDL NEWS. \"التحكم المروري\":حركة المرور كثيفة على اوتوستراد النقاش باتجاه نهر الموت وكثيفة على اوتوستراد جونية المسلك الشرقي  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTmY3RjMxcGdBdkswVDRkc1FYYzFHS3ZBbXRISkdLWFQzUlVlVHdfTmlEUktUVnp6b0pXMEVobzgwclczdFB2OVZQZw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8961,
+          35.5641
+        ],
+        [
+          33.8985,
+          35.5679
+        ]
+      ]
+    }
+  ]
 }
