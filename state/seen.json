@@ -1,6 +1,6 @@
 {
   "telegram": {
-    "bintjbeilnews": 204696,
+    "bintjbeilnews": 204697,
     "nabatiehchannel": 210362
   },
   "rss": [
@@ -364,11 +364,11 @@
     "CBMiTkFVX3lxTE5QZ2tuQjZhQ1NUY1dicW9RMnozWHIxaXJlR0ZGS3BNUGdKVHhRcDFjaktTZHNVSnd0WWZYaEs5Yk1zYklYS25BUzNIVDUwdw",
     "CBMiWEFVX3lxTE5WMjNreGtSbG1pWnB4bUpiaTN0Unk5bWFHajgtSEFXY0JSbWRhSXdscDFGY296OUdCcFFSSDRWS2lTaEpPYkRaNHhYQXpPdzZlTXRfdTNLOGHSAV5BVV95cUxPVnN5bXBxSXpiWV9HZ05GM251UmRwVEZiRDJickxxQlZJdUlkcGtYZFpJbUxHM2kwOGxsZU91LXZaVTNuU1BSeW1yNExfa1BxU3oydzZla3RKQTZTSlFB",
     "CBMiTkFVX3lxTE1reWlJaVloUTVGR0N1dURfQ2JmNjFNQW81eWxqV0xyaHRuenJxSGJyeGE0Wkd2bHR1Vjl0TGEzWElkU3dsanRuZ214UnZQdw",
-    "CBMiS0FVX3lxTE5hWi1Id2ltUUpKenpMcGZZQVItMFlSZk1oYlJsQmFMNi00aTV5Vm0zY2tXUGRtUWJpci0zSEZvOUItSFhtd2kyZnNLUQ"
+    "CBMiS0FVX3lxTE5hWi1Id2ltUUpKenpMcGZZQVItMFlSZk1oYlJsQmFMNi00aTV5Vm0zY2tXUGRtUWJpci0zSEZvOUItSFhtd2kyZnNLUQ",
+    "CBMiigRBVV95cUxNdVFoVjQzY0xoaENkZUh5T29vUkJkVC1CUGZmNk4yMGRUay1qcDhHVl9wcE4xa3QtQTNDRWlHZUxfRkVfQW5vcnVicW5pTUxVcmJDckJndjBLWW1EbXJoUk1xTE1SV3pCWThsNzJ6ZW5VeElNOUI4Y196cVBQWGJrTlhYbTZ0M0c5SjNJS0hMUEFMVkRTd0RvZlhJMTA3czZOSzFoNTFrRDB4dkY3R2NhZTA4VGJjNlM4dzhwSThCU0xqU29ndGk4NUY1bnRXSVNmQzFrUDJsbXA0dTd0R19nR3FkeS13MjFhX1JMTWtidm9tNjlmSzFwcFBraXhDbzE0cEZlc0diekRyQU10Z01zdVFBX3d5dDFFME1DbzZMM2tiUFVxTGZFWkRPZmRwVElTdlJHQ2Zrem1rcjZjbEttc0JiNXl5amgxVkFZU2o5bUJCaUR4cWxlSnRyVGdRZDZLZDR5SWFDV014MnMxeDJJZHQ0ektZT0NuZTh6ckw2ZTBpMFIxRHZJby1aa1FBVE93bHhucXQzUFFoOG95ZTZYdzRWaUgxck9tcGJ5SFc4MnZCdXJMSmtHeDhnNHBCLWJMTmFYejEzN0tLczlBemFNQVFoeTh0S0o4MVZZT1Z1OGU0UWUwcVV2cEFuUGJHN1oxS1ZFejZHNTBFS183eEF5MkxiOWdMazJvcUE"
   ],
   "errors": {
     "LBCI ar": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/ar",
-    "LBCI en": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/en",
-    "Google News": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85+%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A%22+when:1d&hl=ar&gl=LB&ceid=LB:ar"
+    "LBCI en": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/en"
   }
 }
