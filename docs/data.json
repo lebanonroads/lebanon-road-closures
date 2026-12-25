@@ -3,18 +3,18 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "baabda-presidential-palace-road-traffic-2026-12-25T1716",
-      "spot": "Baabda presidential palace road#traffic",
-      "name": "Baabda presidential palace road",
-      "name_ar": "القصر الجمهوري",
-      "area": "Baabda",
+      "id": "airport-tunnel-traffic-2026-12-25T1716",
+      "spot": "Airport tunnel#traffic",
+      "name": "Airport tunnel",
+      "name_ar": "نفق المطار",
+      "area": "Beirut southern suburbs",
       "status": "traffic",
       "confirmed": true,
       "cause": "Traffic",
       "precision": "spot",
       "t": "2026-12-25T17:16:38Z",
-      "note": "\"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير - VDL NEWS. \"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير  VDL",
-      "note_ar": "\"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير - VDL NEWS. \"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير  VDL",
+      "note": "A broken-down vehicle in the airport tunnel towards Khaldeh is causing heavy traffic, per traffic control.",
+      "note_ar": "تعطل مركبة داخل نفق المطار باتجاه خلدة يسبب ازدحاماً، بحسب التحكم المروري.",
       "sources": [
         {
           "name": "Google News",
@@ -23,12 +23,12 @@
       ],
       "path": [
         [
-          33.84,
-          35.544
+          33.828,
+          35.4925
         ],
         [
-          33.837,
-          35.55
+          33.808,
+          35.4845
         ]
       ]
     },

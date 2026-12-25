@@ -306,7 +306,8 @@
   "Choueifat main road": {
     "area": "Aley",
     "aliases": [
-      "الشويفات", "شويفات",
+      "الشويفات",
+      "شويفات",
       "choueifat"
     ],
     "path": [
@@ -1584,5 +1585,42 @@
       ]
     ]
   },
-  "Naameh highway": {"area": "Chouf", "aliases": ["اوتوستراد الناعمة", "أوتوستراد الناعمة", "اتوستراد الناعمة", "طريق الناعمة", "naameh highway", "naameh"], "path": [[33.752, 35.4545], [33.738, 35.4515]]}
+  "Naameh highway": {
+    "area": "Chouf",
+    "aliases": [
+      "اوتوستراد الناعمة",
+      "أوتوستراد الناعمة",
+      "اتوستراد الناعمة",
+      "طريق الناعمة",
+      "naameh highway",
+      "naameh"
+    ],
+    "path": [
+      [
+        33.752,
+        35.4545
+      ],
+      [
+        33.738,
+        35.4515
+      ]
+    ]
+  },
+  "Airport tunnel": {
+    "area": "Beirut southern suburbs",
+    "aliases": [
+      "نفق المطار",
+      "airport tunnel"
+    ],
+    "path": [
+      [
+        33.828,
+        35.4925
+      ],
+      [
+        33.808,
+        35.4845
+      ]
+    ]
+  }
 }
