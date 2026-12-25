@@ -13,12 +13,16 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-25T22:59:32Z",
-      "note": "القوى الامنية تقطع جسر الرينغ بالاتجاهين",
-      "note_ar": "القوى الامنية تقطع جسر الرينغ بالاتجاهين",
+      "note": "Security forces closed the Ring Bridge in both directions during the protests.",
+      "note_ar": "القوى الأمنية تقطع جسر الرينغ بالاتجاهين.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204767"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210418"
         }
       ],
       "path": [
@@ -34,7 +38,8 @@
           33.8925,
           35.509
         ]
-      ]
+      ],
+      "last": "2026-12-25T22:59:49Z"
     },
     {
       "id": "grand-serail-riad-al-solh-2026-12-25T2230",
@@ -47,8 +52,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-25T22:30:02Z",
-      "note": "تجدد الاحتجاجات ضد قرارات الحكومة اللبنانية وإطلاق المفرقعات النارية أمام السراي الحكومي في بيروت وقطع عدد من الطرق",
-      "note_ar": "تجدد الاحتجاجات ضد قرارات الحكومة اللبنانية وإطلاق المفرقعات النارية أمام السراي الحكومي في بيروت وقطع عدد من الطرق",
+      "note": "Protesters are gathered outside the Grand Serail and several nearby roads are blocked.",
+      "note_ar": "احتجاجات أمام السراي الحكومي وقطع عدد من الطرق.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
