@@ -1,5 +1,40 @@
 {
-  "generated_at": "2026-12-25T21:53:17Z",
+  "generated_at": "2026-12-25T22:18:17Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-25T2215",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-25T22:15:37Z",
+      "note": "🚨 قطع سليم سلام",
+      "note_ar": "🚨 قطع سليم سلام",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210409"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
+    }
+  ]
 }
