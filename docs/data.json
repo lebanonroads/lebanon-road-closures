@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:13:16Z",
+  "generated_at": "2026-12-25T19:18:16Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "airport-tunnel-traffic-2026-12-25T1716",
-      "spot": "Airport tunnel#traffic",
-      "name": "Airport tunnel",
-      "name_ar": "نفق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-25T17:16:38Z",
-      "note": "A broken-down vehicle in the airport tunnel towards Khaldeh is causing heavy traffic, per traffic control.",
-      "note_ar": "تعطل مركبة داخل نفق المطار باتجاه خلدة يسبب ازدحاماً، بحسب التحكم المروري.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56VUhHYklRaFVKWncyejN2Wm81RFUzX2U1VzBra0thWDk1aGVRRXhfTXNtRzFLSVh4a2dqMHV6QTdSOGl0bHJkNG9faw?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.828,
-          35.4925
-        ],
-        [
-          33.808,
-          35.4845
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
