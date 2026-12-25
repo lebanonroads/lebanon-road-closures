@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:22:57Z",
+  "generated_at": "2026-12-25T13:47:57Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210371"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210374"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.8955,
           35.505
         ]
-      ]
+      ],
+      "last": "2026-12-25T13:46:40Z"
     }
   ]
 }
