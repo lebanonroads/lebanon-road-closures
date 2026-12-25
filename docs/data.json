@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-25T17:12:58Z",
+  "generated_at": "2026-12-25T17:17:58Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "baabda-presidential-palace-road-traffic-2026-12-25T1716",
+      "spot": "Baabda presidential palace road#traffic",
+      "name": "Baabda presidential palace road",
+      "name_ar": "القصر الجمهوري",
+      "area": "Baabda",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-25T17:16:38Z",
+      "note": "\"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير - VDL NEWS. \"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير  VDL",
+      "note_ar": "\"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير - VDL NEWS. \"التحكم المروري\": تعطل مركبة داخل نفق المطار باتجاه خلدة سببت بازدحام ودراج من مفرزة سير بعبدا عمل على رفعها من المحلة لتسهيل السير  VDL",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56VUhHYklRaFVKWncyejN2Wm81RFUzX2U1VzBra0thWDk1aGVRRXhfTXNtRzFLSVh4a2dqMHV6QTdSOGl0bHJkNG9faw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.84,
+          35.544
+        ],
+        [
+          33.837,
+          35.55
+        ]
+      ]
+    },
     {
       "id": "nahr-el-mawt-highway-traffic-2026-12-25T1531",
       "spot": "Nahr el-Mawt highway#traffic",
