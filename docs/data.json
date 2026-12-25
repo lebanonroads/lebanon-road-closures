@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-25T22:23:17Z",
+  "generated_at": "2026-12-25T22:33:17Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-25T2230",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-25T22:30:02Z",
+      "note": "تجدد الاحتجاجات ضد قرارات الحكومة اللبنانية وإطلاق المفرقعات النارية أمام السراي الحكومي في بيروت وقطع عدد من الطرق",
+      "note_ar": "تجدد الاحتجاجات ضد قرارات الحكومة اللبنانية وإطلاق المفرقعات النارية أمام السراي الحكومي في بيروت وقطع عدد من الطرق",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204765"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-25T2215",
       "spot": "Salim Salam road and tunnel",
