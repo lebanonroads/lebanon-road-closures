@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-26T10:08:49Z",
+  "generated_at": "2026-12-26T10:33:49Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-26T1031",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-26T10:31:12Z",
+      "note": "Placed at the town centre; the exact road is not known. 🚨اقفال كافة الطرقات المؤدية الى مطار الرئيس الشهيد رفيق الحريري الدولي في بيروت",
+      "note_ar": "🚨اقفال كافة الطرقات المؤدية الى مطار الرئيس الشهيد رفيق الحريري الدولي في بيروت",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210450"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-210450.jpg",
+        "url": "https://t.me/nabatiehchannel/210450"
+      }
+    },
     {
       "id": "airport-road-2026-12-26T1006",
       "spot": "Airport road",
@@ -31,6 +65,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/356237"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204776"
         }
       ],
       "path": [
@@ -47,7 +85,11 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T10:12:00Z"
+      "last": "2026-12-26T10:32:35Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-204776.jpg",
+        "url": "https://t.me/bintjbeilnews/204776"
+      }
     }
   ]
 }
