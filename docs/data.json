@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:58:49Z",
+  "generated_at": "2026-12-26T11:08:49Z",
   "window_hours": 12,
   "entries": [
     {
@@ -108,6 +108,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204779"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210452"
         }
       ],
       "path": [
@@ -124,7 +128,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T10:57:54Z",
+      "last": "2026-12-26T11:06:40Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
