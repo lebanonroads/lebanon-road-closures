@@ -6,19 +6,27 @@
       "id": "zahle-karak-2026-12-26T1557",
       "spot": "Zahle / Karak",
       "name": "Zahle / Karak",
-      "name_ar": "زحلة",
+      "name_ar": "زحلة - الكرك",
       "area": "Bekaa",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T15:57:18Z",
-      "note": "🚨 مراسل الجديد: مناصرو حزب الله يقطعون طريق زحلة الكرك امام محطة سلهب بالاطارات المشتعلة",
-      "note_ar": "🚨 مراسل الجديد: مناصرو حزب الله يقطعون طريق زحلة الكرك امام محطة سلهب بالاطارات المشتعلة",
+      "note": "Protesters are blocking the Zahle-Karak road with burning tires near the Salhab station.",
+      "note_ar": "محتجون يقطعون طريق زحلة - الكرك بالإطارات المشتعلة أمام محطة سلهب.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210485"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312120"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356309"
         }
       ],
       "path": [
@@ -30,7 +38,8 @@
           33.855,
           35.91
         ]
-      ]
+      ],
+      "last": "2026-12-26T16:02:00Z"
     },
     {
       "id": "jandoulin-roundabout-2026-12-26T1332",
@@ -74,8 +83,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T10:06:35Z",
-      "note": "Protesters are still blocking all roads leading to Beirut airport.",
-      "note_ar": "محتجون ما زالوا يقطعون كل الطرقات المؤدية إلى مطار بيروت.",
+      "note": "Protesters are still blocking the airport road, with tents and truckloads of rubble.",
+      "note_ar": "محتجون ما زالوا يقطعون طريق المطار بالخيم وشاحنات الردم.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -136,6 +145,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204809"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356307"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312126"
         }
       ],
       "path": [
@@ -152,7 +169,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T15:03:00Z",
+      "last": "2026-12-26T16:14:00Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
