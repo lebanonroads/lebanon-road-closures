@@ -1,49 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:53:33Z",
+  "generated_at": "2026-12-26T03:03:33Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "ring-bridge-fouad-chehab-2026-12-25T2259",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-25T22:59:32Z",
-      "note": "Security forces closed the Ring Bridge in both directions during the protests.",
-      "note_ar": "القوى الأمنية تقطع جسر الرينغ بالاتجاهين.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204767"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210418"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "last": "2026-12-25T22:59:49Z",
-      "checked": "2026-12-26T02:03:33Z",
-      "checks": 1,
-      "since": "2026-12-26T02:03:33Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
