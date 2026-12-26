@@ -1,5 +1,45 @@
 {
-  "generated_at": "2026-12-26T10:03:49Z",
+  "generated_at": "2026-12-26T10:08:49Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "airport-road-2026-12-26T1006",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T10:06:35Z",
+      "note": "قطع طريق المطار",
+      "note_ar": "قطع طريق المطار",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210443"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204774"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ],
+      "last": "2026-12-26T10:07:16Z"
+    }
+  ]
 }
