@@ -9,12 +9,12 @@
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
       "status": "closed",
-      "confirmed": true,
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T10:06:35Z",
-      "note": "قطع طريق المطار",
-      "note_ar": "قطع طريق المطار",
+      "note": "Protesters blocked the airport road before the army checkpoint; a sit-in there is called for 12:30.",
+      "note_ar": "محتجون قطعوا طريق المطار قبل حاجز الجيش، ودعوة إلى اعتصام هناك عند 12:30.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -23,6 +23,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204774"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311984"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356237"
         }
       ],
       "path": [
@@ -39,7 +47,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T10:07:16Z"
+      "last": "2026-12-26T10:12:00Z"
     }
   ]
 }
