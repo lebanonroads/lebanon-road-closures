@@ -1,41 +1,36 @@
 {
-  "generated_at": "2026-12-26T17:14:03Z",
+  "generated_at": "2026-12-26T17:29:20Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "chtaura-2026-12-26T1652",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
+      "id": "beirut-place-33-897-35-477-2026-12-26T1727",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T16:52:00Z",
-      "note": "Protesters are blocking the road under the Chtaura bridge towards Zahle.",
-      "note_ar": "محتجون يقطعون الطريق تحت جسر شتورا باتجاه زحلة.",
+      "precision": "town",
+      "t": "2026-12-26T17:27:46Z",
+      "note": "Placed at the town centre; the exact road is not known. شركات طيران تلغي عدداً من رحلاتها إلى بيروت مع إغلاق الطريق المؤدية إلى مطار رفيق الحريري الدولي",
+      "note_ar": "شركات طيران تلغي عدداً من رحلاتها إلى بيروت مع إغلاق الطريق المؤدية إلى مطار رفيق الحريري الدولي",
       "sources": [
         {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356321"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312143"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204832"
         }
       ],
       "path": [
         [
-          33.818,
-          35.84
+          33.89712,
+          35.47723
         ],
         [
-          33.813,
-          35.865
+          33.89472,
+          35.47963
         ]
-      ],
-      "last": "2026-12-26T16:59:00Z"
+      ]
     },
     {
       "id": "taalabaya-jalala-2026-12-26T1710",
@@ -75,6 +70,41 @@
         "url": "https://t.me/bintjbeilnews/204826"
       },
       "last": "2026-12-26T17:15:00Z"
+    },
+    {
+      "id": "chtaura-2026-12-26T1652",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T16:52:00Z",
+      "note": "Protesters are blocking the road under the Chtaura bridge towards Zahle.",
+      "note_ar": "محتجون يقطعون الطريق تحت جسر شتورا باتجاه زحلة.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356321"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312143"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2026-12-26T16:59:00Z"
     },
     {
       "id": "zahle-karak-2026-12-26T1557",
