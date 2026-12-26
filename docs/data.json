@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:44:02Z",
+  "generated_at": "2026-12-26T12:04:02Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204787"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210464"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.775,
           35.474
         ]
-      ]
+      ],
+      "last": "2026-12-26T12:01:40Z"
     },
     {
       "id": "airport-tunnel-2026-12-26T1054",
