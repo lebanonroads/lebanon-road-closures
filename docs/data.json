@@ -1,38 +1,42 @@
 {
-  "generated_at": "2026-12-26T13:14:03Z",
+  "generated_at": "2026-12-26T13:34:02Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "khaldeh-2026-12-26T1232",
-      "spot": "Khaldeh",
-      "name": "Khaldeh",
-      "name_ar": "خلدة",
+      "id": "aramoun-junction-2026-12-26T1249",
+      "spot": "Aramoun junction",
+      "name": "Aramoun junction",
+      "name_ar": "مفرق عرمون",
       "area": "Aley",
       "status": "reopened",
-      "confirmed": true,
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-26T12:32:42Z",
-      "note": "Traffic control: the road under Khaldeh bridge has reopened to traffic.",
-      "note_ar": "التحكم المروري: إعادة فتح الطريق تحت جسر خلدة أمام السير.",
+      "t": "2026-12-26T12:49:00Z",
+      "note": "Young men blocked the Aramoun junction with burning tyres for a while, a local reporter says.",
+      "note_ar": "شبان قطعوا الطريق عند مفرق عرمون بالإطارات المشتعلة لبعض الوقت.",
       "sources": [
         {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOSUxxMHlJRjhJbjktV0VxczlBb2xXaldhd1o3MHJPNVRVS3hfd3YtWlRMVlViMWlaOFJxQm5IZ0RrUGhmaWx2Y3ZnN0w0d3hMSnZUUXBJbldtdzhlclpGVnFJVUl6WTRxQzFYYXhRZkMwTEtoQzdBSGhFV2NnVDMtdmZ4YWNMS0NqeGhGWVNVTzNEanI1alJrWlA0NG03cXVINHpVVGpqY1F1YzliTDB4RC1qa3BBdFpzczJpZ0M4dy0wdTJKWFFNZmZXNjI3aXpvMzRwMFVoTGhyQjBlOExJdW40WEMwSlg2bzVpWi1HSUVEUXhRWHFYU1BEX3p6U1A1UmY5cFVRZ0lMX0hIam42LTU2RlV0NTd6d1VrRU9Senp1dzc3dmdvbVpQNVF1dmNtTmg3aDluRzUxN1ZmWXQtM3ByejZuY25JcFdHZmkyeW5INndUYS1URHZaUS1iVlM3bkVGUENwRDNhX2h2LVQzWmhTejY5MUNkYUhUNnEzbU5HTkhVeGktQkVCSnpfQWxULW9XMDBiUHE1OXBoaFdURk83QWVUNFB1MTN4aURqTVFtYk9Wa2U1N0x4cXlYZ3dsd3hMNlJYZmpBWE5vVUp6SWR5ZjZmRkE4NzRlNmlJdDNnOURUYm1pelNB?oc=5"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312037"
         },
         {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312035"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204794"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210469"
         }
       ],
       "path": [
         [
-          33.788,
-          35.478
+          33.772,
+          35.479
         ],
         [
-          33.775,
-          35.474
+          33.769,
+          35.487
         ]
       ]
     },
@@ -122,44 +126,6 @@
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
       }
-    },
-    {
-      "id": "aramoun-junction-2026-12-26T1249",
-      "spot": "Aramoun junction",
-      "name": "Aramoun junction",
-      "name_ar": "مفرق عرمون",
-      "area": "Aley",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T12:49:00Z",
-      "note": "Young men blocked the Aramoun junction with burning tyres for a while, a local reporter says.",
-      "note_ar": "شبان قطعوا الطريق عند مفرق عرمون بالإطارات المشتعلة لبعض الوقت.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312037"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204794"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210469"
-        }
-      ],
-      "path": [
-        [
-          33.772,
-          35.479
-        ],
-        [
-          33.769,
-          35.487
-        ]
-      ]
     }
   ]
 }
