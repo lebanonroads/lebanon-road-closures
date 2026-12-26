@@ -3,19 +3,31 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "grand-serail-riad-al-solh-2026-12-26T2225",
+      "id": "grand-serail-riad-al-solh-2026-12-26T2101",
       "spot": "Grand Serail / Riad al-Solh",
       "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي",
+      "name_ar": "السراي الحكومي / رياض الصلح",
       "area": "Beirut",
-      "status": "reopened",
+      "status": "closed",
       "confirmed": false,
-      "cause": "Protest",
+      "cause": "Rally",
       "precision": "spot",
-      "t": "2026-12-26T22:25:56Z",
-      "note": "🏴 مراسل الميادين في بيروت: الهيئة المنظمة للاحتجاجات الشعبية تؤكد أن فتح طريق المطار لن يتم إلا بقرار منها ووفق برنامجها\n\n اشتداد حدة المناوشات بين المحتجين والقوى الأمنية في محيط السراي الحكومي\n\n القوى الأمنية أطلقت قنابل الغاز المسيل للدموع بكثافة قرب السراي الحكومي ووصلت إلى ب",
-      "note_ar": "🏴 مراسل الميادين في بيروت: الهيئة المنظمة للاحتجاجات الشعبية تؤكد أن فتح طريق المطار لن يتم إلا بقرار منها ووفق برنامجها\n\n اشتداد حدة المناوشات بين المحتجين والقوى الأمنية في محيط السراي الحكومي\n\n القوى الأمنية أطلقت قنابل الغاز المسيل للدموع بكثافة قرب السراي الحكومي ووصلت إلى ب",
+      "t": "2026-12-26T21:01:00Z",
+      "note": "Clashes between protesters and security forces near the Grand Serail, with tear gas; nearby roads are likely closed.",
+      "note_ar": "مناوشات بين المحتجين والقوى الأمنية وغاز مسيل للدموع قرب السراي الحكومي، والطرقات المحيطة مقطوعة على الأرجح.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210576"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312245"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204909"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210600"
@@ -30,7 +42,8 @@
           33.8955,
           35.505
         ]
-      ]
+      ],
+      "last": "2026-12-26T22:25:56Z"
     },
     {
       "id": "old-airport-road-2026-12-26T2203",
@@ -43,8 +56,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Reported closed by protesters; MTV says the army plans to open it by force after midnight.",
-      "note_ar": "مقطوعة من المحتجين بحسب المعلومات، والجيش سيبدأ بفتحها بالقوة بعد منتصف الليل بحسب MTV.",
+      "note": "Reported closed by protesters; MTV said the army would open it by force after midnight, but other sources deny a deadline.",
+      "note_ar": "مقطوعة من المحتجين بحسب المعلومات؛ MTV تحدثت عن فتحها بالقوة بعد منتصف الليل ومصادر أخرى تنفي وجود مهلة.",
       "sources": [
         {
           "name": "MTV Lebanon (Telegram)",
@@ -53,6 +66,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210597"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210595"
         }
       ],
       "path": [
@@ -83,6 +100,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210592"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210597"
         }
       ],
       "path": [
@@ -98,7 +119,8 @@
           33.877,
           35.488
         ]
-      ]
+      ],
+      "last": "2026-12-26T22:03:00Z"
     }
   ]
 }
