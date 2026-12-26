@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:29:20Z",
+  "generated_at": "2026-12-26T18:44:20Z",
   "window_hours": 12,
   "entries": [
     {
@@ -207,6 +207,10 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312171"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210511"
         }
       ],
       "path": [
@@ -223,7 +227,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T18:02:00Z",
+      "last": "2026-12-26T18:41:13Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
