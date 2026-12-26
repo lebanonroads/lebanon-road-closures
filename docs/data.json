@@ -1,45 +1,7 @@
 {
-  "generated_at": "2026-12-26T13:39:02Z",
+  "generated_at": "2026-12-26T13:49:02Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "aramoun-junction-2026-12-26T1249",
-      "spot": "Aramoun junction",
-      "name": "Aramoun junction",
-      "name_ar": "مفرق عرمون",
-      "area": "Aley",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T12:49:00Z",
-      "note": "Young men blocked the Aramoun junction with burning tyres for a while, a local reporter says.",
-      "note_ar": "شبان قطعوا الطريق عند مفرق عرمون بالإطارات المشتعلة لبعض الوقت.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312037"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204794"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210469"
-        }
-      ],
-      "path": [
-        [
-          33.772,
-          35.479
-        ],
-        [
-          33.769,
-          35.487
-        ]
-      ]
-    },
     {
       "id": "airport-road-2026-12-26T1006",
       "spot": "Airport road",
