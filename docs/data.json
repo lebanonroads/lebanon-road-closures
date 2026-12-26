@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:59:20Z",
+  "generated_at": "2026-12-26T23:19:32Z",
   "window_hours": 12,
   "entries": [
     {
@@ -31,53 +31,6 @@
           35.505
         ]
       ]
-    },
-    {
-      "id": "airport-road-2026-12-26T2219",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T22:19:13Z",
-      "note": "لا صحة عن إنذارات رسمية بفتح طريق المطار وتحديد مواعيد لذلك",
-      "note_ar": "لا صحة عن إنذارات رسمية بفتح طريق المطار وتحديد مواعيد لذلك",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204916"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210599"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210600"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210602"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ],
-      "last": "2026-12-26T22:32:09Z"
     },
     {
       "id": "old-airport-road-2026-12-26T2203",
