@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:33:49Z",
+  "generated_at": "2026-12-26T10:38:50Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210450"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210451"
         }
       ],
       "path": [
@@ -34,7 +38,8 @@
       "photo": {
         "src": "photos/nabatiehchannel-210450.jpg",
         "url": "https://t.me/nabatiehchannel/210450"
-      }
+      },
+      "last": "2026-12-26T10:33:35Z"
     },
     {
       "id": "airport-road-2026-12-26T1006",
