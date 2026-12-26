@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T10:06:35Z",
-      "note": "Protesters blocked all roads leading to Beirut airport; travellers are walking in with their luggage.",
-      "note_ar": "محتجون قطعوا كل الطرقات المؤدية إلى مطار بيروت، ومسافرون يصلون سيراً مع أمتعتهم.",
+      "note": "Protesters are still blocking all roads leading to Beirut airport.",
+      "note_ar": "محتجون ما زالوا يقطعون كل الطرقات المؤدية إلى مطار بيروت.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -67,6 +67,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210474"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312063"
         }
       ],
       "path": [
@@ -83,11 +87,42 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T13:12:23Z",
+      "last": "2026-12-26T13:50:00Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
       }
+    },
+    {
+      "id": "jandoulin-roundabout-2026-12-26T1332",
+      "spot": "Jandoulin roundabout",
+      "name": "Jandoulin roundabout",
+      "name_ar": "دوار الجندولين",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T13:32:00Z",
+      "note": "The army closed the Jandoulin roundabout towards the Assad Highway.",
+      "note_ar": "الجيش أقفل دوار الجندولين لجهة أوتوستراد الأسد.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210479"
+        }
+      ],
+      "path": [
+        [
+          33.859,
+          35.4915
+        ],
+        [
+          33.856,
+          35.4925
+        ]
+      ],
+      "last": "2026-12-26T13:32:00Z"
     }
   ]
 }
