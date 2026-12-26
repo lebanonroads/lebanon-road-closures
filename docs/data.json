@@ -3,6 +3,41 @@
   "window_hours": 12,
   "entries": [
     {
+      "id": "chtaura-2026-12-26T1652",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T16:52:00Z",
+      "note": "Protesters are blocking the road under the Chtaura bridge towards Zahle.",
+      "note_ar": "محتجون يقطعون الطريق تحت جسر شتورا باتجاه زحلة.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356321"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312143"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2026-12-26T16:59:00Z"
+    },
+    {
       "id": "taalabaya-jalala-2026-12-26T1710",
       "spot": "Taalabaya / Jalala",
       "name": "Taalabaya / Jalala",
@@ -13,12 +48,16 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T17:10:02Z",
-      "note": "قطع السير على جسر جلالا بالإطارات المشتعلة بالاتجاهين",
-      "note_ar": "قطع السير على جسر جلالا بالإطارات المشتعلة بالاتجاهين",
+      "note": "The road is blocked in both directions on the Jalala bridge with burning tires.",
+      "note_ar": "قطع السير على جسر جلالا بالاتجاهين بالإطارات المشتعلة.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204826"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312151"
         }
       ],
       "path": [
@@ -34,7 +73,8 @@
       "photo": {
         "src": "photos/bintjbeilnews-204826.jpg",
         "url": "https://t.me/bintjbeilnews/204826"
-      }
+      },
+      "last": "2026-12-26T17:15:00Z"
     },
     {
       "id": "zahle-karak-2026-12-26T1557",
@@ -121,8 +161,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T10:06:35Z",
-      "note": "Protesters are still blocking the airport road, with tents and truckloads of rubble.",
-      "note_ar": "محتجون ما زالوا يقطعون طريق المطار بالخيم وشاحنات الردم.",
+      "note": "Protesters are still blocking the airport road and have set up tents to stay.",
+      "note_ar": "محتجون ما زالوا يقطعون طريق المطار ونصبوا الخيام.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -191,6 +231,14 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312126"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312134"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204823"
         }
       ],
       "path": [
@@ -207,7 +255,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T16:14:00Z",
+      "last": "2026-12-26T16:50:00Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
