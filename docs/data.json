@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:04:20Z",
+  "generated_at": "2026-12-26T20:19:21Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Taalabaya / Jalala",
       "name_ar": "تعلبايا",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -39,7 +39,11 @@
         "src": "photos/bintjbeilnews-204826.jpg",
         "url": "https://t.me/bintjbeilnews/204826"
       },
-      "last": "2026-12-26T17:15:00Z"
+      "last": "2026-12-26T17:15:00Z",
+      "checked": "2026-12-26T20:19:21Z",
+      "checks": 1,
+      "since": "2026-12-26T20:19:21Z",
+      "traffic_check": "none"
     },
     {
       "id": "airport-road-2026-12-26T1006",
