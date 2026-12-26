@@ -3,22 +3,114 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "airport-road-2026-12-26T2113",
+      "id": "airport-road-2026-12-26T1006",
       "spot": "Airport road",
       "name": "Airport road",
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
-      "status": "reopened",
+      "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-26T21:13:35Z",
-      "note": "🔴 ‏مصادر رسمية للحدث: اتصالات بين مستشار الرئيس عون اندره رحال وقيادة حز.ب الله لفتح طريق المطار وانسحاب العناصر والا ستعطى الاوامر لفتحها بالقوة",
-      "note_ar": "🔴 ‏مصادر رسمية للحدث: اتصالات بين مستشار الرئيس عون اندره رحال وقيادة حز.ب الله لفتح طريق المطار وانسحاب العناصر والا ستعطى الاوامر لفتحها بالقوة",
+      "t": "2026-12-26T10:06:35Z",
+      "note": "The airport road is still closed by protesters; the army reportedly gave them until midnight to open it.",
+      "note_ar": "طريق المطار ما زالت مقطوعة من المحتجين، والجيش أعطى مهلة حتى منتصف الليل لفتحها بحسب معلومات صحافية.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210578"
+          "url": "https://t.me/nabatiehchannel/210443"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204774"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/311984"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356237"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204776"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204779"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210452"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204780"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210450"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312000"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204790"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210471"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210474"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312063"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204809"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356307"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312126"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312134"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204823"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204832"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312171"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210511"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210573"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356379"
         }
       ],
       "path": [
@@ -34,50 +126,47 @@
           33.83,
           35.491
         ]
-      ]
+      ],
+      "last": "2026-12-26T21:17:00Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-204776.jpg",
+        "url": "https://t.me/bintjbeilnews/204776"
+      }
     },
     {
-      "id": "taalabaya-jalala-2026-12-26T1710",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا",
-      "area": "Bekaa",
-      "status": "likely_open",
+      "id": "grand-serail-riad-al-solh-2026-12-26T2101",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي الحكومي / رياض الصلح",
+      "area": "Beirut",
+      "status": "closed",
       "confirmed": false,
-      "cause": "Protest",
+      "cause": "Rally",
       "precision": "spot",
-      "t": "2026-12-26T17:10:02Z",
-      "note": "The road is blocked in both directions on the Jalala bridge with burning tires.",
-      "note_ar": "قطع السير على جسر جلالا بالاتجاهين بالإطارات المشتعلة.",
+      "t": "2026-12-26T21:01:00Z",
+      "note": "Protest under way around the Grand Serail; roads into the square are likely closed.",
+      "note_ar": "تحرّكات احتجاجية في محيط السراي الحكومي، والطرقات المؤدية إليه مقطوعة على الأرجح.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204826"
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210576"
         },
         {
           "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312151"
+          "url": "https://t.me/lebanondebate/312245"
         }
       ],
       "path": [
         [
-          33.813,
-          35.865
+          33.897,
+          35.501
         ],
         [
-          33.818,
-          35.89
+          33.8955,
+          35.505
         ]
       ],
-      "photo": {
-        "src": "photos/bintjbeilnews-204826.jpg",
-        "url": "https://t.me/bintjbeilnews/204826"
-      },
-      "last": "2026-12-26T17:15:00Z",
-      "checked": "2026-12-26T20:19:21Z",
-      "checks": 1,
-      "since": "2026-12-26T20:19:21Z",
-      "traffic_check": "none"
+      "last": "2026-12-26T21:02:00Z"
     }
   ]
 }
