@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-26T21:14:20Z",
+  "generated_at": "2026-12-26T21:19:20Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "airport-road-2026-12-26T2113",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T21:13:35Z",
+      "note": "🔴 ‏مصادر رسمية للحدث: اتصالات بين مستشار الرئيس عون اندره رحال وقيادة حز.ب الله لفتح طريق المطار وانسحاب العناصر والا ستعطى الاوامر لفتحها بالقوة",
+      "note_ar": "🔴 ‏مصادر رسمية للحدث: اتصالات بين مستشار الرئيس عون اندره رحال وقيادة حز.ب الله لفتح طريق المطار وانسحاب العناصر والا ستعطى الاوامر لفتحها بالقوة",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210578"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ]
+    },
     {
       "id": "taalabaya-jalala-2026-12-26T1710",
       "spot": "Taalabaya / Jalala",
@@ -44,129 +78,6 @@
       "checks": 1,
       "since": "2026-12-26T20:19:21Z",
       "traffic_check": "none"
-    },
-    {
-      "id": "airport-road-2026-12-26T1006",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T10:06:35Z",
-      "note": "Protesters are still blocking the airport road with tents and dirt barriers.",
-      "note_ar": "محتجون ما زالوا يقطعون طريق المطار بالخيام والسواتر الترابية.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210443"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204774"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/311984"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356237"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204776"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204779"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210452"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204780"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210450"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312000"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204790"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210471"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210474"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312063"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204809"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356307"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312126"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312134"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204823"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204832"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312171"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210511"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ],
-      "last": "2026-12-26T18:41:13Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-204776.jpg",
-        "url": "https://t.me/bintjbeilnews/204776"
-      }
     }
   ]
 }
