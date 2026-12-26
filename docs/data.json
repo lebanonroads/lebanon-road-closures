@@ -82,8 +82,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-25T22:15:37Z",
-      "note": "Salim Salam road is reported closed.",
-      "note_ar": "قطع طريق سليم سلام.",
+      "note": "Protesters have blocked the Salim Salam road.",
+      "note_ar": "محتجون يقطعون طريق سليم سلام.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -92,6 +92,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210414"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356212"
         }
       ],
       "path": [
@@ -108,7 +112,7 @@
           35.488
         ]
       ],
-      "last": "2026-12-25T22:21:52Z"
+      "last": "2026-12-25T22:34:00Z"
     }
   ]
 }
