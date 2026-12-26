@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:54:02Z",
+  "generated_at": "2026-12-26T13:14:03Z",
   "window_hours": 12,
   "entries": [
     {
@@ -31,53 +31,6 @@
           35.474
         ]
       ]
-    },
-    {
-      "id": "airport-tunnel-2026-12-26T1054",
-      "spot": "Airport tunnel",
-      "name": "Airport tunnel (Khaldeh side)",
-      "name_ar": "نفق المطار (جهة خلدة)",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T12:14:00Z",
-      "note": "Traffic control says the road under Khaldeh bridge, blocked earlier by protesters, has reopened.",
-      "note_ar": "التحكم المروري: إعادة فتح الطريق تحت جسر خلدة بعد أن قطعه محتجون.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312027"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204779"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356249"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312004"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210455"
-        }
-      ],
-      "path": [
-        [
-          33.828,
-          35.4925
-        ],
-        [
-          33.808,
-          35.4845
-        ]
-      ],
-      "last": "2026-12-26T12:14:00Z"
     },
     {
       "id": "airport-road-2026-12-26T1006",
@@ -140,6 +93,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210471"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210474"
         }
       ],
       "path": [
@@ -156,7 +113,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T12:49:54Z",
+      "last": "2026-12-26T13:12:23Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
