@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T21:49:35Z",
-      "note": "🚨 مراسل الجديد:  قطع طريق سليم سلام",
-      "note_ar": "🚨 مراسل الجديد:  قطع طريق سليم سلام",
+      "note": "Salim Salam road is blocked, according to an Al Jadeed reporter.",
+      "note_ar": "قطع طريق سليم سلام بحسب مراسل الجديد.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
@@ -57,6 +57,10 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312245"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204909"
         }
       ],
       "path": [
@@ -69,7 +73,87 @@
           35.505
         ]
       ],
-      "last": "2026-12-26T21:02:00Z"
+      "last": "2026-12-26T21:25:00Z"
+    },
+    {
+      "id": "airport-road-2026-12-26T2203",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T22:03:00Z",
+      "note": "Still closed by a sit-in since the morning; all roads to the airport are reported fully closed.",
+      "note_ar": "ما زالت مقطوعة باعتصام منذ الصباح، وجميع الطرقات المؤدية إلى المطار مغلقة بالكامل بحسب المعلومات.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204774"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356391"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204913"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210597"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ]
+    },
+    {
+      "id": "old-airport-road-2026-12-26T2203",
+      "spot": "Old Airport road",
+      "name": "Old Airport road",
+      "name_ar": "طريق المطار القديم",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T22:03:00Z",
+      "note": "Reported closed by protesters; MTV says the army plans to open it by force after midnight.",
+      "note_ar": "مقطوعة من المحتجين بحسب المعلومات، والجيش سيبدأ بفتحها بالقوة بعد منتصف الليل بحسب MTV.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356388"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210597"
+        }
+      ],
+      "path": [
+        [
+          33.863,
+          35.504
+        ],
+        [
+          33.842,
+          35.502
+        ]
+      ]
     }
   ]
 }
