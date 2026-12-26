@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-26T16:59:03Z",
+  "generated_at": "2026-12-26T17:14:03Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "taalabaya-jalala-2026-12-26T1710",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T17:10:02Z",
+      "note": "قطع السير على جسر جلالا بالإطارات المشتعلة بالاتجاهين",
+      "note_ar": "قطع السير على جسر جلالا بالإطارات المشتعلة بالاتجاهين",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204826"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-204826.jpg",
+        "url": "https://t.me/bintjbeilnews/204826"
+      }
+    },
     {
       "id": "zahle-karak-2026-12-26T1557",
       "spot": "Zahle / Karak",
