@@ -1,7 +1,38 @@
 {
-  "generated_at": "2026-12-26T14:14:02Z",
+  "generated_at": "2026-12-26T14:39:02Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "jandoulin-roundabout-2026-12-26T1332",
+      "spot": "Jandoulin roundabout",
+      "name": "Jandoulin roundabout",
+      "name_ar": "دوار الجندولين",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T13:32:00Z",
+      "note": "The army closed the Jandoulin roundabout towards the Assad Highway.",
+      "note_ar": "الجيش أقفل دوار الجندولين لجهة أوتوستراد الأسد.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210479"
+        }
+      ],
+      "path": [
+        [
+          33.859,
+          35.4915
+        ],
+        [
+          33.856,
+          35.4925
+        ]
+      ],
+      "last": "2026-12-26T13:32:00Z"
+    },
     {
       "id": "airport-road-2026-12-26T1006",
       "spot": "Airport road",
@@ -92,37 +123,6 @@
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
       }
-    },
-    {
-      "id": "jandoulin-roundabout-2026-12-26T1332",
-      "spot": "Jandoulin roundabout",
-      "name": "Jandoulin roundabout",
-      "name_ar": "دوار الجندولين",
-      "area": "Beirut southern suburbs",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T13:32:00Z",
-      "note": "The army closed the Jandoulin roundabout towards the Assad Highway.",
-      "note_ar": "الجيش أقفل دوار الجندولين لجهة أوتوستراد الأسد.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210479"
-        }
-      ],
-      "path": [
-        [
-          33.859,
-          35.4915
-        ],
-        [
-          33.856,
-          35.4925
-        ]
-      ],
-      "last": "2026-12-26T13:32:00Z"
     }
   ]
 }
