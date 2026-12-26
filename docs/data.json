@@ -3,36 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "grand-serail-riad-al-solh-2026-12-26T1826",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Rally",
-      "precision": "spot",
-      "t": "2026-12-26T18:26:34Z",
-      "note": "Rally here; roads into the square are likely closed. *🔴عضو كتلة الوفاء للمقاومة النائب حسن عز الدين لـ \"العهد\":*\n\nالتحركات الشعبية تأتي في إطار الاعتراض المشروع على أداء السلطة وخياراتها فالمسؤولون ابتعدوا عن الواقع الميداني الذي يعيشه الناس ولم يلتزموا بما أعلنوه في خطاب القسم والبيان الوزاري\n\nالتصعيد والتحركات التي شهدتها بعض الط",
-      "note_ar": "*🔴عضو كتلة الوفاء للمقاومة النائب حسن عز الدين لـ \"العهد\":*\n\nالتحركات الشعبية تأتي في إطار الاعتراض المشروع على أداء السلطة وخياراتها فالمسؤولون ابتعدوا عن الواقع الميداني الذي يعيشه الناس ولم يلتزموا بما أعلنوه في خطاب القسم والبيان الوزاري\n\nالتصعيد والتحركات التي شهدتها بعض الط",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210506"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ]
-    },
-    {
       "id": "taalabaya-jalala-2026-12-26T1710",
       "spot": "Taalabaya / Jalala",
       "name": "Taalabaya / Jalala",
