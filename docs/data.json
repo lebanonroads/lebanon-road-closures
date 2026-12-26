@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:29:20Z",
+  "generated_at": "2026-12-26T17:34:20Z",
   "window_hours": 12,
   "entries": [
     {
@@ -144,41 +144,6 @@
         ]
       ],
       "last": "2026-12-26T16:02:00Z"
-    },
-    {
-      "id": "jandoulin-roundabout-2026-12-26T1332",
-      "spot": "Jandoulin roundabout",
-      "name": "Jandoulin roundabout",
-      "name_ar": "دوار الجندولين",
-      "area": "Beirut southern suburbs",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T13:32:00Z",
-      "note": "The army closed the Jandoulin roundabout towards the Assad Highway.",
-      "note_ar": "الجيش أقفل دوار الجندولين لجهة أوتوستراد الأسد.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210479"
-        }
-      ],
-      "path": [
-        [
-          33.859,
-          35.4915
-        ],
-        [
-          33.856,
-          35.4925
-        ]
-      ],
-      "last": "2026-12-26T13:32:00Z",
-      "checked": "2026-12-26T16:34:03Z",
-      "checks": 1,
-      "since": "2026-12-26T16:34:03Z",
-      "traffic_check": "none"
     },
     {
       "id": "airport-road-2026-12-26T1006",
