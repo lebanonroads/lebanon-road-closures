@@ -1,42 +1,34 @@
 {
-  "generated_at": "2026-12-26T18:24:20Z",
+  "generated_at": "2026-12-26T18:29:20Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "chtaura-2026-12-26T1652",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
-      "status": "reopened",
+      "id": "grand-serail-riad-al-solh-2026-12-26T1826",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
       "confirmed": false,
-      "cause": "Protest",
+      "cause": "Rally",
       "precision": "spot",
-      "t": "2026-12-26T17:27:00Z",
-      "note": "The road under the Chtaura bridge has reopened.",
-      "note_ar": "أعيد فتح الطريق تحت جسر شتورا.",
+      "t": "2026-12-26T18:26:34Z",
+      "note": "Rally here; roads into the square are likely closed. *🔴عضو كتلة الوفاء للمقاومة النائب حسن عز الدين لـ \"العهد\":*\n\nالتحركات الشعبية تأتي في إطار الاعتراض المشروع على أداء السلطة وخياراتها فالمسؤولون ابتعدوا عن الواقع الميداني الذي يعيشه الناس ولم يلتزموا بما أعلنوه في خطاب القسم والبيان الوزاري\n\nالتصعيد والتحركات التي شهدتها بعض الط",
+      "note_ar": "*🔴عضو كتلة الوفاء للمقاومة النائب حسن عز الدين لـ \"العهد\":*\n\nالتحركات الشعبية تأتي في إطار الاعتراض المشروع على أداء السلطة وخياراتها فالمسؤولون ابتعدوا عن الواقع الميداني الذي يعيشه الناس ولم يلتزموا بما أعلنوه في خطاب القسم والبيان الوزاري\n\nالتصعيد والتحركات التي شهدتها بعض الط",
       "sources": [
         {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356321"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312143"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356329"
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210506"
         }
       ],
       "path": [
         [
-          33.818,
-          35.84
+          33.897,
+          35.501
         ],
         [
-          33.813,
-          35.865
+          33.8955,
+          35.505
         ]
       ]
     },
