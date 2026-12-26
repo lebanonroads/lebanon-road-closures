@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-26T12:29:02Z",
+  "generated_at": "2026-12-26T12:34:01Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "khaldeh-2026-12-26T1232",
+      "spot": "Khaldeh",
+      "name": "Khaldeh",
+      "name_ar": "خلدة",
+      "area": "Aley",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T12:32:42Z",
+      "note": "التحكم المروري: إعادة فتح الطريق أمام حركة السير تحت جسر خلدة - الديار. التحكم المروري: إعادة فتح الطريق أمام حركة السير تحت جسر خلدة  الديار",
+      "note_ar": "التحكم المروري: إعادة فتح الطريق أمام حركة السير تحت جسر خلدة - الديار. التحكم المروري: إعادة فتح الطريق أمام حركة السير تحت جسر خلدة  الديار",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOSUxxMHlJRjhJbjktV0VxczlBb2xXaldhd1o3MHJPNVRVS3hfd3YtWlRMVlViMWlaOFJxQm5IZ0RrUGhmaWx2Y3ZnN0w0d3hMSnZUUXBJbldtdzhlclpGVnFJVUl6WTRxQzFYYXhRZkMwTEtoQzdBSGhFV2NnVDMtdmZ4YWNMS0NqeGhGWVNVTzNEanI1alJrWlA0NG03cXVINHpVVGpqY1F1YzliTDB4RC1qa3BBdFpzczJpZ0M4dy0wdTJKWFFNZmZXNjI3aXpvMzRwMFVoTGhyQjBlOExJdW40WEMwSlg2bzVpWi1HSUVEUXhRWHFYU1BEX3p6U1A1UmY5cFVRZ0lMX0hIam42LTU2RlV0NTd6d1VrRU9Senp1dzc3dmdvbVpQNVF1dmNtTmg3aDluRzUxN1ZmWXQtM3ByejZuY25JcFdHZmkyeW5INndUYS1URHZaUS1iVlM3bkVGUENwRDNhX2h2LVQzWmhTejY5MUNkYUhUNnEzbU5HTkhVeGktQkVCSnpfQWxULW9XMDBiUHE1OXBoaFdURk83QWVUNFB1MTN4aURqTVFtYk9Wa2U1N0x4cXlYZ3dsd3hMNlJYZmpBWE5vVUp6SWR5ZjZmRkE4NzRlNmlJdDNnOURUYm1pelNB?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.788,
+          35.478
+        ],
+        [
+          33.775,
+          35.474
+        ]
+      ]
+    },
     {
       "id": "airport-tunnel-2026-12-26T1054",
       "spot": "Airport tunnel",
