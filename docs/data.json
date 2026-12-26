@@ -102,6 +102,10 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312063"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204809"
         }
       ],
       "path": [
@@ -118,7 +122,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T13:50:00Z",
+      "last": "2026-12-26T15:03:00Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
