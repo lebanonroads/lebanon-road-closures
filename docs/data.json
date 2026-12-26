@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-26T10:38:50Z",
+  "generated_at": "2026-12-26T10:58:49Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "khaldeh-2026-12-26T1057",
+      "spot": "Khaldeh",
+      "name": "Khaldeh",
+      "name_ar": "خلدة",
+      "area": "Aley",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T10:57:54Z",
+      "note": "المحتجون يغلقون الطريق المؤدية إلى المطار عند جسر خلدة بالأتربة",
+      "note_ar": "المحتجون يغلقون الطريق المؤدية إلى المطار عند جسر خلدة بالأتربة",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204779"
+        }
+      ],
+      "path": [
+        [
+          33.788,
+          35.478
+        ],
+        [
+          33.775,
+          35.474
+        ]
+      ]
+    },
     {
       "id": "beirut-place-33-897-35-477-2026-12-26T1031",
       "spot": "Beirut|place@33.897,35.477",
@@ -74,6 +104,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204776"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204779"
         }
       ],
       "path": [
@@ -90,7 +124,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T10:32:35Z",
+      "last": "2026-12-26T10:57:54Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
