@@ -3,54 +3,23 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "khaldeh-2026-12-26T1140",
-      "spot": "Khaldeh",
-      "name": "Khaldeh",
-      "name_ar": "خلدة",
-      "area": "Aley",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-26T11:40:28Z",
-      "note": "🚨متابعة.. أثناء قيام عدد من المتظاهرين بإغلاق إحدى البوابات الفرعية لمطار بيروت في محيط خلدة، بعيداً عن مثلث خلدة ومن دون قطع الطرقات العامة، أقدمت مجموعة من الأشخاص على إطلاق النار باتجاه المتظاهرين، ما أدى إلى حصول بعض المناوشات، قبل أن يتدخل الجيش اللبناني ويفصل بين الطرفين وي",
-      "note_ar": "🚨متابعة.. أثناء قيام عدد من المتظاهرين بإغلاق إحدى البوابات الفرعية لمطار بيروت في محيط خلدة، بعيداً عن مثلث خلدة ومن دون قطع الطرقات العامة، أقدمت مجموعة من الأشخاص على إطلاق النار باتجاه المتظاهرين، ما أدى إلى حصول بعض المناوشات، قبل أن يتدخل الجيش اللبناني ويفصل بين الطرفين وي",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204787"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210464"
-        }
-      ],
-      "path": [
-        [
-          33.788,
-          35.478
-        ],
-        [
-          33.775,
-          35.474
-        ]
-      ],
-      "last": "2026-12-26T12:01:40Z"
-    },
-    {
       "id": "airport-tunnel-2026-12-26T1054",
       "spot": "Airport tunnel",
       "name": "Airport tunnel (Khaldeh side)",
       "name_ar": "نفق المطار (جهة خلدة)",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-26T10:54:00Z",
-      "note": "Protesters blocked the airport tunnel entrance under Khaldeh bridge; one report says the coastal highway itself is open.",
-      "note_ar": "محتجون قطعوا مدخل نفق المطار تحت جسر خلدة، وأفاد أحد المصادر بأن الطريق الساحلية نفسها غير مقطوعة.",
+      "t": "2026-12-26T12:14:00Z",
+      "note": "Traffic control says the road under Khaldeh bridge, blocked earlier by protesters, has reopened.",
+      "note_ar": "التحكم المروري: إعادة فتح الطريق تحت جسر خلدة بعد أن قطعه محتجون.",
       "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312027"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204779"
@@ -78,7 +47,7 @@
           35.4845
         ]
       ],
-      "last": "2026-12-26T11:09:00Z"
+      "last": "2026-12-26T12:14:00Z"
     },
     {
       "id": "airport-road-2026-12-26T1006",
@@ -133,6 +102,10 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312000"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204790"
         }
       ],
       "path": [
@@ -149,7 +122,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T11:08:05Z",
+      "last": "2026-12-26T11:51:00Z",
       "photo": {
         "src": "photos/bintjbeilnews-204776.jpg",
         "url": "https://t.me/bintjbeilnews/204776"
