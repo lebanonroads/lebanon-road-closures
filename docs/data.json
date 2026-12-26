@@ -1,7 +1,101 @@
 {
-  "generated_at": "2026-12-26T00:18:32Z",
+  "generated_at": "2026-12-26T00:33:31Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-26T0031",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T00:31:37Z",
+      "note": "انتهاء المواجهات بين مناصري \"حزب الله\" والقوى الأمنية في محيط السراي الحكومي، وإعادة فتح طريق سليم سلام، وسط معلومات متداولة عن احتمال قطع الطرقات في بيروت ومناطق المتن عند الساعة الخامسة صباحاً.",
+      "note_ar": "انتهاء المواجهات بين مناصري \"حزب الله\" والقوى الأمنية في محيط السراي الحكومي، وإعادة فتح طريق سليم سلام، وسط معلومات متداولة عن احتمال قطع الطرقات في بيروت ومناطق المتن عند الساعة الخامسة صباحاً.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210420"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-26T0031",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-26T00:31:37Z",
+      "note": "انتهاء المواجهات بين مناصري \"حزب الله\" والقوى الأمنية في محيط السراي الحكومي، وإعادة فتح طريق سليم سلام، وسط معلومات متداولة عن احتمال قطع الطرقات في بيروت ومناطق المتن عند الساعة الخامسة صباحاً.",
+      "note_ar": "انتهاء المواجهات بين مناصري \"حزب الله\" والقوى الأمنية في محيط السراي الحكومي، وإعادة فتح طريق سليم سلام، وسط معلومات متداولة عن احتمال قطع الطرقات في بيروت ومناطق المتن عند الساعة الخامسة صباحاً.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210420"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
+    },
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-26T0031",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-26T00:31:37Z",
+      "note": "Placed at the town centre; the exact road is not known. انتهاء المواجهات بين مناصري \"حزب الله\" والقوى الأمنية في محيط السراي الحكومي، وإعادة فتح طريق سليم سلام، وسط معلومات متداولة عن احتمال قطع الطرقات في بيروت ومناطق المتن عند الساعة الخامسة صباحاً.",
+      "note_ar": "انتهاء المواجهات بين مناصري \"حزب الله\" والقوى الأمنية في محيط السراي الحكومي، وإعادة فتح طريق سليم سلام، وسط معلومات متداولة عن احتمال قطع الطرقات في بيروت ومناطق المتن عند الساعة الخامسة صباحاً.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210420"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-25T2259",
       "spot": "Ring Bridge (Fouad Chehab)",
@@ -40,79 +134,6 @@
         ]
       ],
       "last": "2026-12-25T22:59:49Z"
-    },
-    {
-      "id": "grand-serail-riad-al-solh-2026-12-25T2230",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-25T22:30:02Z",
-      "note": "Protesters are gathered outside the Grand Serail and several nearby roads are blocked.",
-      "note_ar": "احتجاجات أمام السراي الحكومي وقطع عدد من الطرق.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204765"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ]
-    },
-    {
-      "id": "salim-salam-road-and-tunnel-2026-12-25T2215",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-25T22:15:37Z",
-      "note": "Protesters have blocked the Salim Salam road.",
-      "note_ar": "محتجون يقطعون طريق سليم سلام.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210409"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210414"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356212"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "last": "2026-12-25T22:34:00Z"
     }
   ]
 }
