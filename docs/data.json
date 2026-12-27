@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:55:18Z",
+  "generated_at": "2026-12-27T20:05:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -61,49 +61,6 @@
           35.505
         ]
       ]
-    },
-    {
-      "id": "salim-salam-road-and-tunnel-2026-12-27T1904",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T19:04:21Z",
-      "note": "اعادة فتح طريق سليم سلام من قبل الجيش اللبناني\n______________\nقناة موقع بنت جبيل على واتساب",
-      "note_ar": "اعادة فتح طريق سليم سلام من قبل الجيش اللبناني\n______________\nقناة موقع بنت جبيل على واتساب",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205052"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210741"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-205052.jpg",
-        "url": "https://t.me/bintjbeilnews/205052"
-      },
-      "last": "2026-12-27T19:07:19Z"
     },
     {
       "id": "hippodrome-qasqas-2026-12-27T1901",
