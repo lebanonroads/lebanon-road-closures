@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:09:33Z",
+  "generated_at": "2026-12-27T02:29:33Z",
   "window_hours": 12,
   "entries": [
     {
@@ -103,53 +103,6 @@
         ]
       ],
       "last": "2026-12-27T00:34:13Z"
-    },
-    {
-      "id": "grand-serail-riad-al-solh-2026-12-26T2101",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي الحكومي / رياض الصلح",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Rally",
-      "precision": "spot",
-      "t": "2026-12-26T21:01:00Z",
-      "note": "Clashes between protesters and security forces near the Grand Serail, with tear gas; nearby roads are likely closed.",
-      "note_ar": "مناوشات بين المحتجين والقوى الأمنية وغاز مسيل للدموع قرب السراي الحكومي، والطرقات المحيطة مقطوعة على الأرجح.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210576"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/312245"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/204909"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210600"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ],
-      "last": "2026-12-26T22:25:56Z",
-      "checked": "2026-12-27T01:29:33Z",
-      "checks": 1,
-      "since": "2026-12-27T01:29:33Z",
-      "traffic_check": "none"
     }
   ]
 }
