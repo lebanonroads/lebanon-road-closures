@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-27T17:00:18Z",
+  "generated_at": "2026-12-27T17:05:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "old-airport-road-2026-12-27T1703",
+      "spot": "Old Airport road",
+      "name": "Old Airport road",
+      "name_ar": "طريق المطار القديمة",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T17:03:19Z",
+      "note": "🚨قطع طريق المطار القديم قرب الجسر",
+      "note_ar": "🚨قطع طريق المطار القديم قرب الجسر",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210722"
+        }
+      ],
+      "path": [
+        [
+          33.863,
+          35.504
+        ],
+        [
+          33.842,
+          35.502
+        ]
+      ]
+    },
     {
       "id": "chtaura-2026-12-27T1649",
       "spot": "Chtaura",
