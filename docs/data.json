@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:30:18Z",
+  "generated_at": "2026-12-27T19:55:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -215,7 +215,7 @@
       "name": "Chtaura",
       "name_ar": "شتورا",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -250,7 +250,11 @@
       "photo": {
         "src": "photos/bintjbeilnews-205009.jpg",
         "url": "https://t.me/bintjbeilnews/205009"
-      }
+      },
+      "checked": "2026-12-27T19:55:18Z",
+      "checks": 1,
+      "since": "2026-12-27T19:55:18Z",
+      "traffic_check": "none"
     },
     {
       "id": "hamra-street-road-33-895-35-488-2026-12-27T1648",
@@ -368,7 +372,7 @@
       "name": "Taalabaya / Jalala",
       "name_ar": "تعلبايا",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -415,7 +419,11 @@
       "photo": {
         "src": "photos/bintjbeilnews-205009.jpg",
         "url": "https://t.me/bintjbeilnews/205009"
-      }
+      },
+      "checked": "2026-12-27T19:55:18Z",
+      "checks": 1,
+      "since": "2026-12-27T19:55:18Z",
+      "traffic_check": "none"
     },
     {
       "id": "bechara-el-khoury-2026-12-27T1635",
