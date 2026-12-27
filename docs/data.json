@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-27T11:50:03Z",
+  "generated_at": "2026-12-27T12:05:04Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "airport-road-2026-12-27T1202",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T12:02:20Z",
+      "note": "وزارة الأشغال والجيش اللبناني يعيدان فتح طريق المطار\n\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "وزارة الأشغال والجيش اللبناني يعيدان فتح طريق المطار\n\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204984"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-204984.jpg",
+        "url": "https://t.me/bintjbeilnews/204984"
+      }
+    },
     {
       "id": "baabda-presidential-palace-road-2026-12-27T0849",
       "spot": "Baabda presidential palace road",
