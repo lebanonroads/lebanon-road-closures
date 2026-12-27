@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:35:18Z",
+  "generated_at": "2026-12-27T17:40:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -78,7 +78,7 @@
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
       "status": "reopened",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-27T17:12:17Z",
@@ -88,6 +88,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205017"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210729"
         }
       ],
       "path": [
@@ -103,7 +107,8 @@
           33.83,
           35.491
         ]
-      ]
+      ],
+      "last": "2026-12-27T17:40:00Z"
     },
     {
       "id": "ras-el-nabaa-place-33-883-35-508-2026-12-27T1712",
