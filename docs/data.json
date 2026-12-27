@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-27T16:45:18Z",
+  "generated_at": "2026-12-27T16:50:19Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "chtaura-2026-12-27T1649",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T16:49:17Z",
+      "note": "\"التحكم المروري\": قطع طريق شتورا عند مفرق جلالا\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "\"التحكم المروري\": قطع طريق شتورا عند مفرق جلالا\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205008"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205009"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2026-12-27T16:49:38Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-205009.jpg",
+        "url": "https://t.me/bintjbeilnews/205009"
+      }
+    },
+    {
+      "id": "hamra-street-road-33-895-35-488-2026-12-27T1648",
+      "spot": "Hamra Street|road@33.895,35.488",
+      "name": "Hamra Street",
+      "name_ar": "شارع الحمرا",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "road",
+      "t": "2026-12-27T16:48:43Z",
+      "note": "قطع شارع الحمرا قرب بلس",
+      "note_ar": "قطع شارع الحمرا قرب بلس",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210715"
+        }
+      ],
+      "path": [
+        [
+          33.89529,
+          35.48761
+        ],
+        [
+          33.89539,
+          35.48438
+        ],
+        [
+          33.89581,
+          35.48107
+        ],
+        [
+          33.89623,
+          35.47843
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-27T1639",
       "spot": "Ring Bridge (Fouad Chehab)",
@@ -48,7 +125,7 @@
       "name_ar": "تعلبايا",
       "area": "Bekaa",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-27T16:37:59Z",
@@ -62,6 +139,14 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210713"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205008"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205009"
         }
       ],
       "path": [
@@ -74,7 +159,11 @@
           35.89
         ]
       ],
-      "last": "2026-12-27T16:42:48Z"
+      "last": "2026-12-27T16:49:38Z",
+      "photo": {
+        "src": "photos/bintjbeilnews-205009.jpg",
+        "url": "https://t.me/bintjbeilnews/205009"
+      }
     },
     {
       "id": "bechara-el-khoury-2026-12-27T1635",
