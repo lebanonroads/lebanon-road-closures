@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:25:18Z",
+  "generated_at": "2026-12-27T18:50:19Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205036"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205042"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.847,
           35.4925
         ]
-      ]
+      ],
+      "last": "2026-12-27T18:49:56Z"
     },
     {
       "id": "ras-el-nabaa-place-33-883-35-508-2026-12-27T1712",
@@ -130,6 +135,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210720"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205041"
         }
       ],
       "path": [
@@ -150,7 +159,7 @@
           35.47843
         ]
       ],
-      "last": "2026-12-27T16:55:10Z"
+      "last": "2026-12-27T18:47:31Z"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-27T1639",
