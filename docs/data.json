@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:09:33Z",
+  "generated_at": "2026-12-27T00:34:33Z",
   "window_hours": 12,
   "entries": [
     {
@@ -39,6 +39,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210602"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210604"
         }
       ],
       "path": [
@@ -55,7 +59,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-26T22:32:09Z"
+      "last": "2026-12-27T00:34:13Z"
     },
     {
       "id": "old-airport-road-2026-12-26T2203",
