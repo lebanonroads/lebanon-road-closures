@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:05:18Z",
+  "generated_at": "2026-12-27T22:30:33Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Hamra St / Central Bank",
       "name_ar": "مصرف لبنان",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -30,7 +30,11 @@
           33.8965,
           35.4855
         ]
-      ]
+      ],
+      "checked": "2026-12-27T22:30:33Z",
+      "checks": 1,
+      "since": "2026-12-27T22:30:33Z",
+      "traffic_check": "none"
     },
     {
       "id": "hippodrome-qasqas-2026-12-27T1901",
@@ -38,7 +42,7 @@
       "name": "Hippodrome / Qasqas",
       "name_ar": "سباق الخيل",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -65,7 +69,11 @@
           35.4975
         ]
       ],
-      "last": "2026-12-27T19:28:23Z"
+      "last": "2026-12-27T19:28:23Z",
+      "checked": "2026-12-27T22:30:33Z",
+      "checks": 1,
+      "since": "2026-12-27T22:30:33Z",
+      "traffic_check": "none"
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-27T1822",
