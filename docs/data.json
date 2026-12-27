@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-27T17:15:18Z",
+  "generated_at": "2026-12-27T17:25:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hamra-st-central-bank-2026-12-27T1721",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "مصرف لبنان",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T17:21:21Z",
+      "note": "🚨المشهد من الحمرا... قوات مكافحة الشغب تعمل على فتح الطريق\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "🚨المشهد من الحمرا... قوات مكافحة الشغب تعمل على فتح الطريق\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205020"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.479
+        ],
+        [
+          33.8965,
+          35.4855
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205020.jpg",
+        "url": "https://t.me/bintjbeilnews/205020"
+      }
+    },
+    {
+      "id": "old-airport-road-2026-12-27T1720",
+      "spot": "Old Airport road",
+      "name": "Old Airport road",
+      "name_ar": "طريق المطار القديمة",
+      "area": "Beirut southern suburbs",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T17:20:52Z",
+      "note": "🚨 مراسل الجديد: إعادة فتح طريق المطار القديم",
+      "note_ar": "🚨 مراسل الجديد: إعادة فتح طريق المطار القديم",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210725"
+        }
+      ],
+      "path": [
+        [
+          33.863,
+          35.504
+        ],
+        [
+          33.842,
+          35.502
+        ]
+      ]
+    },
     {
       "id": "airport-road-2026-12-27T1712",
       "spot": "Airport road",
@@ -65,41 +129,6 @@
           35.51039
         ]
       ]
-    },
-    {
-      "id": "old-airport-road-2026-12-27T1703",
-      "spot": "Old Airport road",
-      "name": "Old Airport road",
-      "name_ar": "طريق المطار القديمة",
-      "area": "Beirut southern suburbs",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T17:03:19Z",
-      "note": "🚨قطع طريق المطار القديم قرب الجسر",
-      "note_ar": "🚨قطع طريق المطار القديم قرب الجسر",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210722"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205015"
-        }
-      ],
-      "path": [
-        [
-          33.863,
-          35.504
-        ],
-        [
-          33.842,
-          35.502
-        ]
-      ],
-      "last": "2026-12-27T17:07:11Z"
     },
     {
       "id": "chtaura-2026-12-27T1649",
