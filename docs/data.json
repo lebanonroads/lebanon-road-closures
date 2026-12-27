@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:19:33Z",
+  "generated_at": "2026-12-27T03:34:32Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Airport road",
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -59,7 +59,11 @@
           35.491
         ]
       ],
-      "last": "2026-12-27T00:34:13Z"
+      "last": "2026-12-27T00:34:13Z",
+      "checked": "2026-12-27T03:34:32Z",
+      "checks": 1,
+      "since": "2026-12-27T03:34:32Z",
+      "traffic_check": "none"
     },
     {
       "id": "old-airport-road-2026-12-26T2203",
@@ -67,7 +71,7 @@
       "name": "Old Airport road",
       "name_ar": "طريق المطار القديم",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -102,7 +106,11 @@
           35.502
         ]
       ],
-      "last": "2026-12-27T00:34:13Z"
+      "last": "2026-12-27T00:34:13Z",
+      "checked": "2026-12-27T03:34:32Z",
+      "checks": 1,
+      "since": "2026-12-27T03:34:32Z",
+      "traffic_check": "none"
     }
   ]
 }
