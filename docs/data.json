@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-27T16:40:18Z",
+  "generated_at": "2026-12-27T16:45:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-27T1639",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T16:39:48Z",
+      "note": "قطع طريق جسر الرينغ",
+      "note_ar": "قطع طريق جسر الرينغ",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210697"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210713"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ],
+      "last": "2026-12-27T16:42:48Z"
+    },
     {
       "id": "taalabaya-jalala-2026-12-27T1637",
       "spot": "Taalabaya / Jalala",
@@ -19,6 +58,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210696"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210713"
         }
       ],
       "path": [
@@ -30,7 +73,8 @@
           33.818,
           35.89
         ]
-      ]
+      ],
+      "last": "2026-12-27T16:42:48Z"
     },
     {
       "id": "bechara-el-khoury-2026-12-27T1635",
@@ -53,6 +97,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205006"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210713"
         }
       ],
       "path": [
@@ -65,7 +113,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-27T16:37:24Z"
+      "last": "2026-12-27T16:42:48Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-27T1622",
@@ -92,6 +140,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205005"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210713"
         }
       ],
       "path": [
@@ -108,7 +160,7 @@
           35.488
         ]
       ],
-      "last": "2026-12-27T16:32:11Z",
+      "last": "2026-12-27T16:42:48Z",
       "photo": {
         "src": "photos/bintjbeilnews-205005.jpg",
         "url": "https://t.me/bintjbeilnews/205005"
