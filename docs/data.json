@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:14:49Z",
+  "generated_at": "2026-12-27T07:19:49Z",
   "window_hours": 12,
   "entries": [
     {
@@ -9,7 +9,7 @@
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
       "status": "reopened",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-27T07:14:11Z",
@@ -19,6 +19,14 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/204931"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BZWZ2NjhVa0pEa1ViMjM4SWpMYnpYOF9KNjJNN3FhMFJ0a19GdXpRQlJELS1vNkpJS3F2TUtrM2RfeDE5VEhYQ2l4Zw?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOSFNSQzVIT2FWOFhic1JIS25ZMVVmS2RkdW5NaEh0TGhLQ29CeS1FbjZkWWN4VlRuaUdVVE5aa3A5X1F2ZkszM1VFREVxZ2VHTmpraC03cXZuVW9ucDcwRC1WQjlwQkhwT3BjMXVqdzdfdGlCMkgwNzVZZlZiaWE3cWFRdXhtVFE4b1FQdHVkLThEU0dLdjNrV1RBLXpzbTBVRHVmeWFrWmZXWTNNOG91R0kzWmp5MjRWNlB1ZWNZMHNVTUJTbVB1SU4zRUhIRmNKcUNkVzZVc3JpcUdUT3VEQ01tTkYxRERtTE5aem82eG1uZFBaZmhpRlYyaGwyb2JMVGRqZ2EzaG5BTTA5YWtocXp5TWVSZG0zZkk4ZERlZDd2a1JqQU8ySmRpcjQwbDFvUXNWODVPTk1VTDBrQlhBUFJ4NFppR3hhR2JHSmFqbG9JZVpYZnhGdHNwdXBDaU5uSDZhbS1vMXVaZ1dFTTlQXzJBMTZYQ2dVMk9HZWxudEs5bXRGdUdYci1HTUxzQQ?oc=5"
         }
       ],
       "path": [
@@ -34,7 +42,8 @@
           33.83,
           35.491
         ]
-      ]
+      ],
+      "last": "2026-12-27T07:17:20Z"
     }
   ]
 }
