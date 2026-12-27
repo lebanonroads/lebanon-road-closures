@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-27T19:10:18Z",
+  "generated_at": "2026-12-27T19:30:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hamra-st-central-bank-2026-12-27T1928",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "مصرف لبنان",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T19:28:23Z",
+      "note": "🏴قطع طريق قصقص من قبل أهالي المنطقة\n\nسماع صوت قنبلة صوتية في منطقة الحمرا قرب بلس\n\nبدء المناوشات قرب السراي الحكومي",
+      "note_ar": "🏴قطع طريق قصقص من قبل أهالي المنطقة\n\nسماع صوت قنبلة صوتية في منطقة الحمرا قرب بلس\n\nبدء المناوشات قرب السراي الحكومي",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210743"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.479
+        ],
+        [
+          33.8965,
+          35.4855
+        ]
+      ]
+    },
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-27T1928",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T19:28:23Z",
+      "note": "🏴قطع طريق قصقص من قبل أهالي المنطقة\n\nسماع صوت قنبلة صوتية في منطقة الحمرا قرب بلس\n\nبدء المناوشات قرب السراي الحكومي",
+      "note_ar": "🏴قطع طريق قصقص من قبل أهالي المنطقة\n\nسماع صوت قنبلة صوتية في منطقة الحمرا قرب بلس\n\nبدء المناوشات قرب السراي الحكومي",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210743"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-27T1904",
       "spot": "Salim Salam road and tunnel",
@@ -62,6 +122,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205051"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210743"
         }
       ],
       "path": [
@@ -73,7 +137,8 @@
           33.8715,
           35.4975
         ]
-      ]
+      ],
+      "last": "2026-12-27T19:28:23Z"
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-27T1822",
