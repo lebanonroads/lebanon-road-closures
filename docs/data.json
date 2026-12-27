@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:10:18Z",
+  "generated_at": "2026-12-27T21:15:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -105,40 +105,6 @@
         ]
       ],
       "last": "2026-12-27T19:01:25Z"
-    },
-    {
-      "id": "ras-el-nabaa-place-33-883-35-508-2026-12-27T1712",
-      "spot": "Ras El Nabaa|place@33.883,35.508",
-      "name": "Ras El Nabaa",
-      "name_ar": "رأس النبع",
-      "area": "",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-27T17:12:08Z",
-      "note": "Placed at the town centre; the exact road is not known. قطع طريق راس النبع بالاتجاهين قرب مطعم الاغا",
-      "note_ar": "قطع طريق راس النبع بالاتجاهين قرب مطعم الاغا",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210724"
-        }
-      ],
-      "path": [
-        [
-          33.88311,
-          35.50799
-        ],
-        [
-          33.88071,
-          35.51039
-        ]
-      ],
-      "checked": "2026-12-27T20:15:18Z",
-      "checks": 1,
-      "since": "2026-12-27T20:15:18Z",
-      "traffic_check": "none"
     },
     {
       "id": "hamra-street-road-33-895-35-488-2026-12-27T1648",
