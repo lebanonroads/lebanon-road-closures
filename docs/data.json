@@ -1,5 +1,49 @@
 {
-  "generated_at": "2026-12-27T15:35:04Z",
+  "generated_at": "2026-12-27T15:55:04Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "airport-road-2026-12-27T1551",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T15:51:21Z",
+      "note": "لا يوجد أي قطع على طريق المطار وزحمة السير ناتجة عن قيام الجيش اللبناني بإزالة الركام عن الطريق\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "لا يوجد أي قطع على طريق المطار وزحمة السير ناتجة عن قيام الجيش اللبناني بإزالة الركام عن الطريق\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205001"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210691"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205001.jpg",
+        "url": "https://t.me/bintjbeilnews/205001"
+      },
+      "last": "2026-12-27T15:53:40Z"
+    }
+  ]
 }
