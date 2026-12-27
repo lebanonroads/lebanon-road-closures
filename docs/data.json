@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-27T16:35:19Z",
+  "generated_at": "2026-12-27T16:40:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "taalabaya-jalala-2026-12-27T1637",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T16:37:59Z",
+      "note": "قطع طريق جلالا في الإتجاهين\n#البقاع",
+      "note_ar": "قطع طريق جلالا في الإتجاهين\n#البقاع",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210696"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ]
+    },
+    {
+      "id": "bechara-el-khoury-2026-12-27T1635",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T16:35:41Z",
+      "note": "قطع طريق طلعة المالية و بشارة الخوري",
+      "note_ar": "قطع طريق طلعة المالية و بشارة الخوري",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210695"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205006"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ],
+      "last": "2026-12-27T16:37:24Z"
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-27T1622",
       "spot": "Salim Salam road and tunnel",
