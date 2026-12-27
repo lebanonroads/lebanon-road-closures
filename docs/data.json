@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:25:03Z",
+  "generated_at": "2026-12-27T11:50:03Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Baabda presidential palace road",
       "name_ar": "القصر الجمهوري",
       "area": "Baabda",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -34,7 +34,11 @@
       "photo": {
         "src": "photos/bintjbeilnews-204967.jpg",
         "url": "https://t.me/bintjbeilnews/204967"
-      }
+      },
+      "checked": "2026-12-27T11:50:03Z",
+      "checks": 1,
+      "since": "2026-12-27T11:50:03Z",
+      "traffic_check": "none"
     }
   ]
 }
