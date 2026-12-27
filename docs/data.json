@@ -8,13 +8,13 @@
       "name": "Airport road",
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Still closed: Beirut airport was reported fully blocked at 06:17, with tents and earth mounds.",
-      "note_ar": "ما زالت مقطوعة: حصار كامل لمطار بيروت بالخيام والسواتر الترابية بحسب خبر الساعة 06:17.",
+      "note": "Protesters left the blockade points at the airport entrances around 06:47; reopening is not confirmed yet.",
+      "note_ar": "غادر المتظاهرون نقاط القطع على مداخل المطار نحو الساعة 06:47، ولم يتأكد فتح الطريق بعد.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -47,6 +47,14 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312247"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204919"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312249"
         }
       ],
       "path": [
@@ -63,7 +71,8 @@
           35.491
         ]
       ],
-      "last": "2026-12-27T04:17:00Z"
+      "last": "2026-12-27T04:47:25Z",
+      "since": "2026-12-27T04:47:25Z"
     },
     {
       "id": "old-airport-road-2026-12-26T2203",
@@ -71,13 +80,13 @@
       "name": "Old Airport road",
       "name_ar": "طريق المطار القديم",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Still closed: Beirut airport was reported fully blocked at 06:17, with tents and earth mounds.",
-      "note_ar": "ما زالت مقطوعة: حصار كامل لمطار بيروت بالخيام والسواتر الترابية بحسب خبر الساعة 06:17.",
+      "note": "Protesters left the blockade points at the airport entrances around 06:47; reopening is not confirmed yet.",
+      "note_ar": "غادر المتظاهرون نقاط القطع على مداخل المطار نحو الساعة 06:47، ولم يتأكد فتح الطريق بعد.",
       "sources": [
         {
           "name": "MTV Lebanon (Telegram)",
@@ -98,6 +107,14 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/312247"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204919"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312249"
         }
       ],
       "path": [
@@ -110,7 +127,8 @@
           35.502
         ]
       ],
-      "last": "2026-12-27T04:17:00Z"
+      "last": "2026-12-27T04:47:25Z",
+      "since": "2026-12-27T04:47:25Z"
     }
   ]
 }
