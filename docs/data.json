@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:40:18Z",
+  "generated_at": "2026-12-27T20:55:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -171,53 +171,6 @@
       "traffic_check": "none"
     },
     {
-      "id": "chtaura-2026-12-27T1649",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T16:49:17Z",
-      "note": "\"التحكم المروري\": قطع طريق شتورا عند مفرق جلالا\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
-      "note_ar": "\"التحكم المروري\": قطع طريق شتورا عند مفرق جلالا\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205008"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205009"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPOXdnUEI3WTVNSVZZSkZQT3NCTUxLb2R5ZV9rYlJ4SHFBYjdPQ1hnZlItSEVIdG44WE1MTTRHOEcxdHBUX21kS1NUNkJIdGh1ZnRvSGtHaFQ1cXZ1RF85aVdIbVhma3BhQ1o2WXkxRkpKNmxRclByVHc3QWNuQnhVakR6TkVicHdPMy1zaDFXcFNzbkF5SFp2dk5Mb0U1RF9tRmwwRDV5WUNhOFkwLXVhNE1CT2tlVzNObXRmR2hQc1FEMkkzVXRGOW9FbllzMGtXYUJIM0pFREd6WUEyLW1Mc3hBMkxFZEFWYU05SFJ3VzdibWFkb1BvXzFuVzZpeDdPOF9hQWRoYjBSTlEwcDE5OWNxMkpXR0hncXR0ajdjMV9mWVA2YnkxYnVtbUpua2tLT0tUdFNqU0ZQbmJSNktSXzRWWWRUU09kMFduV1llM183TnlHdjhMc3pGbHFFampveFJ4TVhIRHpwZUkwTnhVQU90LUNkTDhPb05MczQwT1V0THRQNGFYRHdB?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2026-12-27T16:53:32Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-205009.jpg",
-        "url": "https://t.me/bintjbeilnews/205009"
-      },
-      "checked": "2026-12-27T19:55:18Z",
-      "checks": 1,
-      "since": "2026-12-27T19:55:18Z",
-      "traffic_check": "none"
-    },
-    {
       "id": "hamra-street-road-33-895-35-488-2026-12-27T1648",
       "spot": "Hamra Street|road@33.895,35.488",
       "name": "Hamra Street",
@@ -326,65 +279,6 @@
         "src": "photos/bintjbeilnews-205012.jpg",
         "url": "https://t.me/bintjbeilnews/205012"
       }
-    },
-    {
-      "id": "taalabaya-jalala-2026-12-27T1637",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا",
-      "area": "Bekaa",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T16:37:59Z",
-      "note": "قطع طريق جلالا في الإتجاهين\n#البقاع",
-      "note_ar": "قطع طريق جلالا في الإتجاهين\n#البقاع",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210696"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210713"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205008"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205009"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPOXdnUEI3WTVNSVZZSkZQT3NCTUxLb2R5ZV9rYlJ4SHFBYjdPQ1hnZlItSEVIdG44WE1MTTRHOEcxdHBUX21kS1NUNkJIdGh1ZnRvSGtHaFQ1cXZ1RF85aVdIbVhma3BhQ1o2WXkxRkpKNmxRclByVHc3QWNuQnhVakR6TkVicHdPMy1zaDFXcFNzbkF5SFp2dk5Mb0U1RF9tRmwwRDV5WUNhOFkwLXVhNE1CT2tlVzNObXRmR2hQc1FEMkkzVXRGOW9FbllzMGtXYUJIM0pFREd6WUEyLW1Mc3hBMkxFZEFWYU05SFJ3VzdibWFkb1BvXzFuVzZpeDdPOF9hQWRoYjBSTlEwcDE5OWNxMkpXR0hncXR0ajdjMV9mWVA2YnkxYnVtbUpua2tLT0tUdFNqU0ZQbmJSNktSXzRWWWRUU09kMFduV1llM183TnlHdjhMc3pGbHFFampveFJ4TVhIRHpwZUkwTnhVQU90LUNkTDhPb05MczQwT1V0THRQNGFYRHdB?oc=5"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210720"
-        }
-      ],
-      "path": [
-        [
-          33.813,
-          35.865
-        ],
-        [
-          33.818,
-          35.89
-        ]
-      ],
-      "last": "2026-12-27T16:55:10Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-205009.jpg",
-        "url": "https://t.me/bintjbeilnews/205009"
-      },
-      "checked": "2026-12-27T19:55:18Z",
-      "checks": 1,
-      "since": "2026-12-27T19:55:18Z",
-      "traffic_check": "none"
     },
     {
       "id": "bechara-el-khoury-2026-12-27T1635",
