@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:04:33Z",
+  "generated_at": "2026-12-27T01:29:33Z",
   "window_hours": 12,
   "entries": [
     {
@@ -153,7 +153,7 @@
       "name": "Grand Serail / Riad al-Solh",
       "name_ar": "السراي الحكومي / رياض الصلح",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Rally",
       "precision": "spot",
@@ -188,7 +188,11 @@
           35.505
         ]
       ],
-      "last": "2026-12-26T22:25:56Z"
+      "last": "2026-12-26T22:25:56Z",
+      "checked": "2026-12-27T01:29:33Z",
+      "checks": 1,
+      "since": "2026-12-27T01:29:33Z",
+      "traffic_check": "none"
     }
   ]
 }
