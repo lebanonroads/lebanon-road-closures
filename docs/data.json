@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-27T09:24:49Z",
+  "generated_at": "2026-12-27T09:34:50Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "airport-road-2026-12-27T0933",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T09:33:34Z",
+      "note": "🚨طريق المطار سالكة في الاتجاهات كافة.",
+      "note_ar": "🚨طريق المطار سالكة في الاتجاهات كافة.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210631"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.497
+        ],
+        [
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-210631.jpg",
+        "url": "https://t.me/nabatiehchannel/210631"
+      }
+    },
     {
       "id": "baabda-presidential-palace-road-2026-12-27T0849",
       "spot": "Baabda presidential palace road",
