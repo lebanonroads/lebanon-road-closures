@@ -8,13 +8,13 @@
       "name": "Airport road",
       "name_ar": "طريق المطار",
       "area": "Beirut southern suburbs",
-      "status": "likely_open",
+      "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Still closed by a sit-in; all roads leading to the airport were reported fully closed at 02:30.",
-      "note_ar": "ما زالت مقطوعة باعتصام، وجميع الطرقات المؤدية إلى المطار مغلقة بالكامل بحسب تحديث الساعة 02:30.",
+      "note": "Still closed: Beirut airport was reported fully blocked at 06:17, with tents and earth mounds.",
+      "note_ar": "ما زالت مقطوعة: حصار كامل لمطار بيروت بالخيام والسواتر الترابية بحسب خبر الساعة 06:17.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -43,6 +43,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210604"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312247"
         }
       ],
       "path": [
@@ -59,11 +63,7 @@
           35.491
         ]
       ],
-      "last": "2026-12-27T00:34:13Z",
-      "checked": "2026-12-27T03:34:32Z",
-      "checks": 1,
-      "since": "2026-12-27T03:34:32Z",
-      "traffic_check": "none"
+      "last": "2026-12-27T04:17:00Z"
     },
     {
       "id": "old-airport-road-2026-12-26T2203",
@@ -71,13 +71,13 @@
       "name": "Old Airport road",
       "name_ar": "طريق المطار القديم",
       "area": "Beirut southern suburbs",
-      "status": "likely_open",
+      "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Still closed: all roads leading to Beirut airport were reported fully closed at 02:30.",
-      "note_ar": "ما زالت مقطوعة: جميع الطرقات المؤدية إلى مطار بيروت مغلقة بالكامل بحسب تحديث الساعة 02:30.",
+      "note": "Still closed: Beirut airport was reported fully blocked at 06:17, with tents and earth mounds.",
+      "note_ar": "ما زالت مقطوعة: حصار كامل لمطار بيروت بالخيام والسواتر الترابية بحسب خبر الساعة 06:17.",
       "sources": [
         {
           "name": "MTV Lebanon (Telegram)",
@@ -94,6 +94,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210604"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/312247"
         }
       ],
       "path": [
@@ -106,11 +110,7 @@
           35.502
         ]
       ],
-      "last": "2026-12-27T00:34:13Z",
-      "checked": "2026-12-27T03:34:32Z",
-      "checks": 1,
-      "since": "2026-12-27T03:34:32Z",
-      "traffic_check": "none"
+      "last": "2026-12-27T04:17:00Z"
     }
   ]
 }
