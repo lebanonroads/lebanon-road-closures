@@ -1,5 +1,40 @@
 {
-  "generated_at": "2026-12-27T08:39:49Z",
+  "generated_at": "2026-12-27T08:54:50Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "baabda-presidential-palace-road-2026-12-27T0849",
+      "spot": "Baabda presidential palace road",
+      "name": "Baabda presidential palace road",
+      "name_ar": "القصر الجمهوري",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T08:49:53Z",
+      "note": "🚨🚨دان الرئيس عون والرئيس سلام بعد اجتماعهما صباح اليوم في قصر بعبدا، قطع الطرق المؤدية إلى مطار رفيق الحريري الدولي امس",
+      "note_ar": "🚨🚨دان الرئيس عون والرئيس سلام بعد اجتماعهما صباح اليوم في قصر بعبدا، قطع الطرق المؤدية إلى مطار رفيق الحريري الدولي امس",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/204967"
+        }
+      ],
+      "path": [
+        [
+          33.84,
+          35.544
+        ],
+        [
+          33.837,
+          35.55
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-204967.jpg",
+        "url": "https://t.me/bintjbeilnews/204967"
+      }
+    }
+  ]
 }
