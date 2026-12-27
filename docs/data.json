@@ -1,7 +1,75 @@
 {
-  "generated_at": "2026-12-27T18:50:19Z",
+  "generated_at": "2026-12-27T19:05:19Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-27T1904",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T19:04:21Z",
+      "note": "اعادة فتح طريق سليم سلام من قبل الجيش اللبناني\n______________\nقناة موقع بنت جبيل على واتساب",
+      "note_ar": "اعادة فتح طريق سليم سلام من قبل الجيش اللبناني\n______________\nقناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205052"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205052.jpg",
+        "url": "https://t.me/bintjbeilnews/205052"
+      }
+    },
+    {
+      "id": "hippodrome-qasqas-2026-12-27T1901",
+      "spot": "Hippodrome / Qasqas",
+      "name": "Hippodrome / Qasqas",
+      "name_ar": "سباق الخيل",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-27T19:01:25Z",
+      "note": "وضعية الطرقات المقطوعة\n\n• ⁠اوتوستراد الأسد، مقابل ملعب العهد.\n• ⁠رأس النبع بالاتجاهين، قرب مطعم الآغا\n• ⁠تقاطع بشارة الخوري\n• ⁠سليم سلام\n• ⁠جسر الرينغ\n• ⁠طريق المالية - بشارة الخوري\n• ⁠طريق بشارة الخوري - نزلة صهيون\n• ⁠طريق قصقص، مقابل سبق الخيل (لا علاقة للحراك)\n\n______________\n",
+      "note_ar": "وضعية الطرقات المقطوعة\n\n• ⁠اوتوستراد الأسد، مقابل ملعب العهد.\n• ⁠رأس النبع بالاتجاهين، قرب مطعم الآغا\n• ⁠تقاطع بشارة الخوري\n• ⁠سليم سلام\n• ⁠جسر الرينغ\n• ⁠طريق المالية - بشارة الخوري\n• ⁠طريق بشارة الخوري - نزلة صهيون\n• ⁠طريق قصقص، مقابل سبق الخيل (لا علاقة للحراك)\n\n______________\n",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205051"
+        }
+      ],
+      "path": [
+        [
+          33.8765,
+          35.5015
+        ],
+        [
+          33.8715,
+          35.4975
+        ]
+      ]
+    },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-27T1822",
       "spot": "Assad Highway (Bir Hassan - airport)",
@@ -23,6 +91,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205042"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205051"
         }
       ],
       "path": [
@@ -35,7 +107,7 @@
           35.4925
         ]
       ],
-      "last": "2026-12-27T18:49:56Z"
+      "last": "2026-12-27T19:01:25Z"
     },
     {
       "id": "ras-el-nabaa-place-33-883-35-508-2026-12-27T1712",
@@ -194,6 +266,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210720"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205051"
         }
       ],
       "path": [
@@ -210,7 +286,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-27T16:55:10Z",
+      "last": "2026-12-27T19:01:25Z",
       "photo": {
         "src": "photos/bintjbeilnews-205012.jpg",
         "url": "https://t.me/bintjbeilnews/205012"
@@ -300,6 +376,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210720"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205051"
         }
       ],
       "path": [
@@ -312,62 +392,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-27T16:55:10Z"
-    },
-    {
-      "id": "salim-salam-road-and-tunnel-2026-12-27T1622",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T16:22:34Z",
-      "note": "قطع طريق  سليم سلام",
-      "note_ar": "قطع طريق  سليم سلام",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210692"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205004"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205005"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210713"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210720"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "last": "2026-12-27T16:55:10Z",
-      "photo": {
-        "src": "photos/bintjbeilnews-205005.jpg",
-        "url": "https://t.me/bintjbeilnews/205005"
-      }
+      "last": "2026-12-27T19:01:25Z"
     }
   ]
 }
