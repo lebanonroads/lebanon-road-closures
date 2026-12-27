@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Still closed by a sit-in; reports that the army forced it open are denied.",
-      "note_ar": "ما زالت مقطوعة باعتصام، ونفي لصحة فيديو عن فتحها بالقوة من قبل الجيش.",
+      "note": "Still closed by a sit-in; all roads leading to the airport were reported fully closed at 02:30.",
+      "note_ar": "ما زالت مقطوعة باعتصام، وجميع الطرقات المؤدية إلى المطار مغلقة بالكامل بحسب تحديث الساعة 02:30.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -67,13 +67,13 @@
       "name": "Old Airport road",
       "name_ar": "طريق المطار القديم",
       "area": "Beirut southern suburbs",
-      "status": "likely_open",
+      "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-26T22:03:00Z",
-      "note": "Reported closed by protesters; MTV said the army would open it by force after midnight, but other sources deny a deadline.",
-      "note_ar": "مقطوعة من المحتجين بحسب المعلومات؛ MTV تحدثت عن فتحها بالقوة بعد منتصف الليل ومصادر أخرى تنفي وجود مهلة.",
+      "note": "Still closed: all roads leading to Beirut airport were reported fully closed at 02:30.",
+      "note_ar": "ما زالت مقطوعة: جميع الطرقات المؤدية إلى مطار بيروت مغلقة بالكامل بحسب تحديث الساعة 02:30.",
       "sources": [
         {
           "name": "MTV Lebanon (Telegram)",
@@ -86,6 +86,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210595"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210604"
         }
       ],
       "path": [
@@ -98,10 +102,7 @@
           35.502
         ]
       ],
-      "checked": "2026-12-27T01:04:33Z",
-      "checks": 1,
-      "since": "2026-12-27T01:04:33Z",
-      "traffic_check": "none"
+      "last": "2026-12-27T00:34:13Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-26T2149",
