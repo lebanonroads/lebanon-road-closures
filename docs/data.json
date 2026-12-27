@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:30:33Z",
+  "generated_at": "2026-12-27T22:50:34Z",
   "window_hours": 12,
   "entries": [
     {
@@ -116,61 +116,6 @@
       "checked": "2026-12-27T22:05:18Z",
       "checks": 1,
       "since": "2026-12-27T22:05:18Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "hamra-street-road-33-895-35-488-2026-12-27T1648",
-      "spot": "Hamra Street|road@33.895,35.488",
-      "name": "Hamra Street",
-      "name_ar": "شارع الحمرا",
-      "area": "",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "road",
-      "t": "2026-12-27T16:48:43Z",
-      "note": "قطع شارع الحمرا قرب بلس",
-      "note_ar": "قطع شارع الحمرا قرب بلس",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210715"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205011"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210720"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205041"
-        }
-      ],
-      "path": [
-        [
-          33.89529,
-          35.48761
-        ],
-        [
-          33.89539,
-          35.48438
-        ],
-        [
-          33.89581,
-          35.48107
-        ],
-        [
-          33.89623,
-          35.47843
-        ]
-      ],
-      "last": "2026-12-27T18:47:31Z",
-      "checked": "2026-12-27T21:50:18Z",
-      "checks": 1,
-      "since": "2026-12-27T21:50:18Z",
       "traffic_check": "none"
     },
     {
