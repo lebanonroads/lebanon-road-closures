@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:55:18Z",
+  "generated_at": "2026-12-27T17:00:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -66,6 +66,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205011"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210720"
         }
       ],
       "path": [
@@ -86,7 +90,7 @@
           35.47843
         ]
       ],
-      "last": "2026-12-27T16:50:32Z"
+      "last": "2026-12-27T16:55:10Z"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-27T1639",
@@ -117,6 +121,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205012"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210720"
         }
       ],
       "path": [
@@ -133,7 +141,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-27T16:51:34Z",
+      "last": "2026-12-27T16:55:10Z",
       "photo": {
         "src": "photos/bintjbeilnews-205012.jpg",
         "url": "https://t.me/bintjbeilnews/205012"
@@ -172,6 +180,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPOXdnUEI3WTVNSVZZSkZQT3NCTUxLb2R5ZV9rYlJ4SHFBYjdPQ1hnZlItSEVIdG44WE1MTTRHOEcxdHBUX21kS1NUNkJIdGh1ZnRvSGtHaFQ1cXZ1RF85aVdIbVhma3BhQ1o2WXkxRkpKNmxRclByVHc3QWNuQnhVakR6TkVicHdPMy1zaDFXcFNzbkF5SFp2dk5Mb0U1RF9tRmwwRDV5WUNhOFkwLXVhNE1CT2tlVzNObXRmR2hQc1FEMkkzVXRGOW9FbllzMGtXYUJIM0pFREd6WUEyLW1Mc3hBMkxFZEFWYU05SFJ3VzdibWFkb1BvXzFuVzZpeDdPOF9hQWRoYjBSTlEwcDE5OWNxMkpXR0hncXR0ajdjMV9mWVA2YnkxYnVtbUpua2tLT0tUdFNqU0ZQbmJSNktSXzRWWWRUU09kMFduV1llM183TnlHdjhMc3pGbHFFampveFJ4TVhIRHpwZUkwTnhVQU90LUNkTDhPb05MczQwT1V0THRQNGFYRHdB?oc=5"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210720"
         }
       ],
       "path": [
@@ -184,7 +196,7 @@
           35.89
         ]
       ],
-      "last": "2026-12-27T16:53:32Z",
+      "last": "2026-12-27T16:55:10Z",
       "photo": {
         "src": "photos/bintjbeilnews-205009.jpg",
         "url": "https://t.me/bintjbeilnews/205009"
@@ -215,6 +227,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210713"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210720"
         }
       ],
       "path": [
@@ -227,7 +243,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-27T16:42:48Z"
+      "last": "2026-12-27T16:55:10Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-27T1622",
@@ -258,6 +274,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210713"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210720"
         }
       ],
       "path": [
@@ -274,7 +294,7 @@
           35.488
         ]
       ],
-      "last": "2026-12-27T16:42:48Z",
+      "last": "2026-12-27T16:55:10Z",
       "photo": {
         "src": "photos/bintjbeilnews-205005.jpg",
         "url": "https://t.me/bintjbeilnews/205005"
