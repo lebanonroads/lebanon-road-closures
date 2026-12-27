@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-27T20:55:18Z",
+  "generated_at": "2026-12-27T21:10:18Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "grand-serail-riad-al-solh-2026-12-27T2008",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T20:08:54Z",
-      "note": "🚨جميع الطرقات اصبحت سالكة، مع استمرار المناوشات في محيط السراي الحكومي، وسط تسجيل رشقات نارية متقطعة\n______________\nقناة موقع بنت جبيل على واتساب",
-      "note_ar": "🚨جميع الطرقات اصبحت سالكة، مع استمرار المناوشات في محيط السراي الحكومي، وسط تسجيل رشقات نارية متقطعة\n______________\nقناة موقع بنت جبيل على واتساب",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205063"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ]
-    },
     {
       "id": "hamra-st-central-bank-2026-12-27T1928",
       "spot": "Hamra St / Central Bank",
