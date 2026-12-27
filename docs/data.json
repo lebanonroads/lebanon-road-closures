@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:40:18Z",
+  "generated_at": "2026-12-27T21:50:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -112,7 +112,7 @@
       "name": "Hamra Street",
       "name_ar": "شارع الحمرا",
       "area": "",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "road",
@@ -155,7 +155,11 @@
           35.47843
         ]
       ],
-      "last": "2026-12-27T18:47:31Z"
+      "last": "2026-12-27T18:47:31Z",
+      "checked": "2026-12-27T21:50:18Z",
+      "checks": 1,
+      "since": "2026-12-27T21:50:18Z",
+      "traffic_check": "none"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-27T1639",
