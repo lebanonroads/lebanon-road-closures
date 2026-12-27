@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:50:18Z",
+  "generated_at": "2026-12-27T22:05:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -73,7 +73,7 @@
       "name": "Assad Highway (Bir Hassan - airport)",
       "name_ar": "أوتوستراد الأسد",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -104,7 +104,11 @@
           35.4925
         ]
       ],
-      "last": "2026-12-27T19:01:25Z"
+      "last": "2026-12-27T19:01:25Z",
+      "checked": "2026-12-27T22:05:18Z",
+      "checks": 1,
+      "since": "2026-12-27T22:05:18Z",
+      "traffic_check": "none"
     },
     {
       "id": "hamra-street-road-33-895-35-488-2026-12-27T1648",
@@ -167,7 +171,7 @@
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -218,7 +222,11 @@
       "photo": {
         "src": "photos/bintjbeilnews-205012.jpg",
         "url": "https://t.me/bintjbeilnews/205012"
-      }
+      },
+      "checked": "2026-12-27T22:05:18Z",
+      "checks": 1,
+      "since": "2026-12-27T22:05:18Z",
+      "traffic_check": "none"
     },
     {
       "id": "bechara-el-khoury-2026-12-27T1635",
@@ -226,7 +234,7 @@
       "name": "Bechara el-Khoury",
       "name_ar": "بشارة الخوري",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -265,7 +273,11 @@
           35.509
         ]
       ],
-      "last": "2026-12-27T19:01:25Z"
+      "last": "2026-12-27T19:01:25Z",
+      "checked": "2026-12-27T22:05:18Z",
+      "checks": 1,
+      "since": "2026-12-27T22:05:18Z",
+      "traffic_check": "none"
     }
   ]
 }
