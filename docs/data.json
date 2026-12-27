@@ -1,77 +1,34 @@
 {
-  "generated_at": "2026-12-27T18:20:18Z",
+  "generated_at": "2026-12-27T18:25:18Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "hamra-st-central-bank-2026-12-27T1721",
-      "spot": "Hamra St / Central Bank",
-      "name": "Hamra St / Central Bank",
-      "name_ar": "مصرف لبنان",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-27T17:21:21Z",
-      "note": "🚨المشهد من الحمرا... قوات مكافحة الشغب تعمل على فتح الطريق\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
-      "note_ar": "🚨المشهد من الحمرا... قوات مكافحة الشغب تعمل على فتح الطريق\n\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205020"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210726"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205033"
-        }
-      ],
-      "path": [
-        [
-          33.8962,
-          35.479
-        ],
-        [
-          33.8965,
-          35.4855
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-205020.jpg",
-        "url": "https://t.me/bintjbeilnews/205020"
-      },
-      "last": "2026-12-27T18:18:12Z"
-    },
-    {
-      "id": "old-airport-road-2026-12-27T1720",
-      "spot": "Old Airport road",
-      "name": "Old Airport road",
-      "name_ar": "طريق المطار القديمة",
+      "id": "assad-highway-bir-hassan-airport-2026-12-27T1822",
+      "spot": "Assad Highway (Bir Hassan - airport)",
+      "name": "Assad Highway (Bir Hassan - airport)",
+      "name_ar": "أوتوستراد الأسد",
       "area": "Beirut southern suburbs",
-      "status": "reopened",
+      "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-27T17:20:52Z",
-      "note": "🚨 مراسل الجديد: إعادة فتح طريق المطار القديم",
-      "note_ar": "🚨 مراسل الجديد: إعادة فتح طريق المطار القديم",
+      "t": "2026-12-27T18:22:26Z",
+      "note": "🚨قطع اوتستراد الاسد من جهة المستشفى الحكومي\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
+      "note_ar": "🚨قطع اوتستراد الاسد من جهة المستشفى الحكومي\n\nــــــــــــــ\n📲 قناة موقع بنت جبيل على واتساب",
       "sources": [
         {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210725"
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205036"
         }
       ],
       "path": [
         [
-          33.863,
-          35.504
+          33.862,
+          35.491
         ],
         [
-          33.842,
-          35.502
+          33.847,
+          35.4925
         ]
       ]
     },
