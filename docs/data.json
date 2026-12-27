@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:25:18Z",
+  "generated_at": "2026-12-27T17:35:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205020"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210726"
         }
       ],
       "path": [
@@ -34,7 +38,8 @@
       "photo": {
         "src": "photos/bintjbeilnews-205020.jpg",
         "url": "https://t.me/bintjbeilnews/205020"
-      }
+      },
+      "last": "2026-12-27T17:31:00Z"
     },
     {
       "id": "old-airport-road-2026-12-27T1720",
