@@ -1,44 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:51:17Z",
+  "generated_at": "2026-12-28T15:11:16Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "beirut-place-33-897-35-477-2026-12-28T1107",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-28T11:07:38Z",
-      "note": "Placed at the town centre; the exact road is not known. ‏الفنان كاظم الساهر يروي كيف تمكن من الخروج من مطار بيروت أثناء قطع الطريق: أجيت مشي بنص الناس والشنط بيدي وملثم ما حدا شافني الحمدلله!\n\n\n\n__________\nقناة موقع بنت جبيل على واتساب",
-      "note_ar": "‏الفنان كاظم الساهر يروي كيف تمكن من الخروج من مطار بيروت أثناء قطع الطريق: أجيت مشي بنص الناس والشنط بيدي وملثم ما حدا شافني الحمدلله!\n\n\n\n__________\nقناة موقع بنت جبيل على واتساب",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205152"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "photo": {
-        "src": "photos/bintjbeilnews-205152.jpg",
-        "url": "https://t.me/bintjbeilnews/205152"
-      },
-      "checked": "2026-12-28T14:11:16Z",
-      "checks": 1,
-      "since": "2026-12-28T14:11:16Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
