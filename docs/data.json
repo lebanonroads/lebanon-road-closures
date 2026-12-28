@@ -1,5 +1,40 @@
 {
-  "generated_at": "2026-12-28T23:21:51Z",
+  "generated_at": "2026-12-28T23:41:50Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "chtaura-2026-12-28T1809",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "likely_open",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-28T18:09:05Z",
+      "note": "التحكم المروري: قطع طريق شتورا تحت الجسر العربي بالاتجاهين من قبل بعض المحتجين - Lebanon ON. التحكم المروري: قطع طريق شتورا تحت الجسر العربي بالاتجاهين من قبل بعض المحتجين  Lebanon ON",
+      "note_ar": "التحكم المروري: قطع طريق شتورا تحت الجسر العربي بالاتجاهين من قبل بعض المحتجين - Lebanon ON. التحكم المروري: قطع طريق شتورا تحت الجسر العربي بالاتجاهين من قبل بعض المحتجين  Lebanon ON",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jdTRtVXFxeWxlenFKLUE0d29lZm9QQ0dsbEcyNnF3MDl0UkNydmxvY2g3eGE3WVFobWRCSFF2bnZZc3k1RU1xd2JodDVkQQ?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "checked": "2026-12-28T23:41:50Z",
+      "checks": 1,
+      "since": "2026-12-28T23:41:50Z",
+      "traffic_check": "none"
+    }
+  ]
 }
