@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:50:34Z",
+  "generated_at": "2026-12-28T03:00:34Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "dahieh-southern-suburbs-traffic-2026-12-28T0059",
-      "spot": "Dahieh (southern suburbs)#traffic",
-      "name": "Dahieh (southern suburbs)",
-      "name_ar": "الضاحية الجنوبية",
-      "area": "Beirut southern suburbs",
-      "status": "traffic",
-      "confirmed": false,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-28T00:59:09Z",
-      "note": "❌ يجري تداول مقطع فيديو مرفق بادعاءات تفيد بأن شبانا من عين الرمانة عمدوا إلى إغلاق مداخل المنطقة بالتزامن مع الازدحام في الضاحية الجنوبية.\nنؤكد أن الفيديو قديم وغير دقيق، والخبر المتداول لا يمت إلى التطورات الراهنة بصلة",
-      "note_ar": "❌ يجري تداول مقطع فيديو مرفق بادعاءات تفيد بأن شبانا من عين الرمانة عمدوا إلى إغلاق مداخل المنطقة بالتزامن مع الازدحام في الضاحية الجنوبية.\nنؤكد أن الفيديو قديم وغير دقيق، والخبر المتداول لا يمت إلى التطورات الراهنة بصلة",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205128"
-        }
-      ],
-      "path": [
-        [
-          33.855,
-          35.5
-        ],
-        [
-          33.848,
-          35.505
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
