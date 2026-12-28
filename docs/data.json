@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-28T12:46:16Z",
+  "generated_at": "2026-12-28T12:51:16Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "sahel-alma-jounieh-road-traffic-2026-12-28T1249",
+      "spot": "Sahel Alma - Jounieh road#traffic",
+      "name": "Sahel Alma - Jounieh road",
+      "name_ar": "ساحل علما - جونيه",
+      "area": "",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "between towns",
+      "t": "2026-12-28T12:49:22Z",
+      "note": "التحكم المروري: حركة المرور كثيفة من ساحل علما باتجاه جونية حتى مفرق زوق مصبح - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة من ساحل علما باتجاه جونية حتى مفرق زوق مصبح  https://www.akhbaralyawm.com/",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة من ساحل علما باتجاه جونية حتى مفرق زوق مصبح - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة من ساحل علما باتجاه جونية حتى مفرق زوق مصبح  https://www.akhbaralyawm.com/",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxQWjVEZmVZcmFfdU04MmIxYzlLVUpTUlpENjdnNXQ0eWxnMWl0N3B6bzVqQWZMWXI4M0dJc3Z1Q201aHl3SVA5ZUNRWEtXMl9EOWxRZ0ZHa084SFFGcmhrN0hJMDd5M0k2RzZReFJlYWpZcl90bHFhb01sa09sNDJsWVlhU0REOEhTeUtUVUtWdkM3bExMWnFmYWxpWWZ3S0VyVFd1b3drbE9rMGZXa3B6RjZDWkJXRnpUc1R3RGRqVzRkOEFEeUZxMnpSME41bFhoV0xrbXQzc2txUTBiaFdpNUJmTzlYZTB4ZzNoUHJEaDlfMXVQNXQ4R3Y1X1VaTmliMWV3bjB2RFlDWkdvdXBWdXNQYzVwTzdGSlR1NkJWQmtJOUh2cWhXdlhkakc3WVc1VWYxQ0tMYWVubzZuOUlTNXBrTHpuc1Ztck9SVXBhNktNX2NEaEl2N2RBd2tfYjV0eXhIQ0tMaVgtMnNTeTdCQl94NkxUaUJ0djVWaVNhV0ctTHV6Q3M0TzluWU5pQVdmRGY3VWVQbndmN1FwbzFKR1hvSkltbzBJdnN3WnM1dkNUSUtEaW14UW84S2ZrWmVzTG0tWVc2RnFBX1JIeXl4N0RBMm16Y1EyT1BVOU80Y29BeWdaYm0zU0lNci1GbFU2N2VZcVV2eWxtS2drTnBSYUtCekc4VEtTUGxzOFVTZ3lYQ0J6dmpPT3BZMVJ1ZnJUMDdpLUlMWlNLMUV2M1JNc1RocGhNdmxWOTN1cFVvLWNYcDVwMk4ta2tXd0xmUENlVHJ0SXhQZXpGaWJJNnZ3cFJKZ1N2SmJXOVFxVU03eXpObGZBVmZ5RUxGT0pJVUxWSFlOcFZ3eDVuTGJOeGlmLUk4bEdtWDJaUlV4anE1ZksySXdiUXFFQnJWZGdobjk2QlVn?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.99411,
+          35.65628
+        ],
+        [
+          33.97415,
+          35.62006
+        ]
+      ]
+    },
     {
       "id": "naqqach-place-33-924-35-596-traffic-2026-12-28T1130",
       "spot": "Naqqach|place@33.924,35.596#traffic",
