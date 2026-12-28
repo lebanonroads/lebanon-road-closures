@@ -1,28 +1,24 @@
 {
-  "generated_at": "2026-12-28T18:56:36Z",
+  "generated_at": "2026-12-28T19:01:36Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "salim-salam-road-and-tunnel-2026-12-28T1839",
+      "id": "salim-salam-road-and-tunnel-2026-12-28T1858",
       "spot": "Salim Salam road and tunnel",
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-28T18:39:59Z",
-      "note": "قطع طريق سليم سلام",
-      "note_ar": "قطع طريق سليم سلام",
+      "t": "2026-12-28T18:58:19Z",
+      "note": "🚨طريق سليم سلام اصبحت سالكة اتجاه حركة المرور",
+      "note_ar": "🚨طريق سليم سلام اصبحت سالكة اتجاه حركة المرور",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205216"
-        },
-        {
           "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210859"
+          "url": "https://t.me/nabatiehchannel/210860"
         }
       ],
       "path": [
@@ -38,8 +34,7 @@
           33.877,
           35.488
         ]
-      ],
-      "last": "2026-12-28T18:43:12Z"
+      ]
     },
     {
       "id": "bechara-el-khoury-2026-12-28T1743",
