@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:21:36Z",
+  "generated_at": "2026-12-28T18:26:36Z",
   "window_hours": 12,
   "entries": [
     {
@@ -9,7 +9,7 @@
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
       "status": "reopened",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-28T17:54:28Z",
@@ -19,6 +19,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210852"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jMGRYMHhKWWg5N2xHN0xCYkFsZUJrVWVuWW5ya0tTaWR1QUVUdUVkeXQ5Y0pJZlZ2SC1Fb3JKeTFYT0pMR19jRmE4RQ?oc=5"
         }
       ],
       "path": [
@@ -34,7 +38,8 @@
           33.8925,
           35.509
         ]
-      ]
+      ],
+      "last": "2026-12-28T18:22:07Z"
     },
     {
       "id": "bechara-el-khoury-2026-12-28T1743",
