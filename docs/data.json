@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-28T17:41:36Z",
+  "generated_at": "2026-12-28T17:46:36Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "bechara-el-khoury-2026-12-28T1743",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-28T17:43:25Z",
+      "note": "قطع طريق بشارة الخوري",
+      "note_ar": "قطع طريق بشارة الخوري",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205210"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ]
+    },
     {
       "id": "chtaura-2026-12-28T1717",
       "spot": "Chtaura",
