@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:01:36Z",
+  "generated_at": "2026-12-28T20:21:36Z",
   "window_hours": 12,
   "entries": [
     {
@@ -112,7 +112,7 @@
       "name": "Zahle / Karak",
       "name_ar": "زحلة",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -139,7 +139,11 @@
           35.91
         ]
       ],
-      "last": "2026-12-28T17:20:11Z"
+      "last": "2026-12-28T17:20:11Z",
+      "checked": "2026-12-28T20:21:36Z",
+      "checks": 1,
+      "since": "2026-12-28T20:21:36Z",
+      "traffic_check": "none"
     }
   ]
 }
