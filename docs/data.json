@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-28T17:16:35Z",
+  "generated_at": "2026-12-28T17:21:35Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "chtaura-2026-12-28T1717",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-28T17:17:34Z",
+      "note": "قطع الطريق تحت جسر شتورة باتجاه زحلة",
+      "note_ar": "قطع الطريق تحت جسر شتورة باتجاه زحلة",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205208"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210848"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2026-12-28T17:20:11Z"
+    },
+    {
+      "id": "zahle-karak-2026-12-28T1717",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-28T17:17:34Z",
+      "note": "قطع الطريق تحت جسر شتورة باتجاه زحلة",
+      "note_ar": "قطع الطريق تحت جسر شتورة باتجاه زحلة",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205208"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210848"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ],
+      "last": "2026-12-28T17:20:11Z"
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-28T1648",
       "spot": "Ring Bridge (Fouad Chehab)",
