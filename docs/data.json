@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:21:51Z",
+  "generated_at": "2026-12-28T21:41:51Z",
   "window_hours": 12,
   "entries": [
     {
@@ -39,49 +39,6 @@
       "checked": "2026-12-28T20:51:37Z",
       "checks": 1,
       "since": "2026-12-28T20:51:37Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "chtaura-2026-12-28T1717",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-28T17:17:34Z",
-      "note": "قطع الطريق تحت جسر شتورة باتجاه زحلة",
-      "note_ar": "قطع الطريق تحت جسر شتورة باتجاه زحلة",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205208"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210848"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcVprLVlPTDFoS3B5MzNTaVR6S2FKVGtYZlM0SDBQT0tNb1U4WXNLRVVGNGREVGZlY3dYczZWRlZwN1FCQW14ZW9RQQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2026-12-28T17:37:24Z",
-      "checked": "2026-12-28T20:41:37Z",
-      "checks": 1,
-      "since": "2026-12-28T20:41:37Z",
       "traffic_check": "none"
     }
   ]
