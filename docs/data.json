@@ -1,5 +1,70 @@
 {
-  "generated_at": "2026-12-28T08:25:51Z",
+  "generated_at": "2026-12-28T08:40:50Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "cola-roundabout-traffic-2026-12-28T0839",
+      "spot": "Cola roundabout#traffic",
+      "name": "Cola roundabout",
+      "name_ar": "الكولا",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-28T08:39:22Z",
+      "note": "التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام  https://www.akhbaralyawm.com/",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام  https://www.akhbaralyawm.com/",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4AVBVV95cUxPU3dQdWVfRXJ6YWdlNlhLRWkwZ2d5UUpVOXZkZzVFcnB3S05iNk9IUGtQYVZ3U0VwM1NIbHNGOEw1bnAteHd5V0g1cTRnR0YzQ0hMWlY1NzBiQk1NeWl2WWNzNkNiRHF6djRwRHZZdWJZc3hTTi1zam1oUGtwckVkT2dPOUtDbG5KbThOa2ktUnFxTC02WDB5aHU1UEJRYlk4bmo4VjV6a28zaVV6V1FMM21GcjBSakVKMlhtNFZjTHBKZHpNVC1ZaWludlBvbzhfd2M2cXVRbk10UGxDZkxsRFNvUDFsalI1M2ZaanE0akltcm5hcnZyMERWWVlPWjNBcDFlaTFvNHgyb1Y5VVd3dzNKMTMwb0VrZl9WUGczU2d2X0VEakxLUmdUamF0MklTdkZzLVdIdFNEMVBEOEpyVTFLSi0yVVRjSUp0bUxHUWdSanhQLXgtUnJydU5LY1plYjgzYTJadWFoZkl4RTNhdVJnTjNEbW5XOTdtMUtHOEVxREdSLVE3RERrM0dwcDhFOU9heFBlWkp5TmgxQzFzTUtlYkswdW9Xd0tHUWFJS05iNE1qdEFGam5rTkFubTd5dVJ4X2ZQVU0wTGlCaDE3dk5SSVVrb1VwRXNSWnlUWjZHZHpDNVV6NkdHSEtMNGNCZ1lfZ283SXBSb2RxR05RZ2J4ZjRvQ3hRN01kTkFkRnZ5YkZXX3VZRnFCYS1RMnJKY19LUDdCM3l4QjZkQ0FUYjJXM3E5ZTVWLVJ1V2RVYXdFR3lRaFhGWWNld2xyNU1ULTJPMzh2NzhkWTZQSl9QLWlpRVp0M2JmYzg0N0piM3VqWjFzZWZDNWhxRmx5YzBIS0szek5DX0JGTVhUeEo3SEkzMS1CRXd6cXJmZGNRaDQ5S25LU3pkV0Q1d3FHU1ZSamJBbGZGeTZqb2Q2VUllOE5zU2RtQl9BUkVZZlh2Z0JHUVBKTEtkYlluclJuR0t5?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8795,
+          35.493
+        ],
+        [
+          33.878,
+          35.495
+        ]
+      ]
+    },
+    {
+      "id": "salim-salam-road-and-tunnel-traffic-2026-12-28T0839",
+      "spot": "Salim Salam road and tunnel#traffic",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-28T08:39:22Z",
+      "note": "التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام  https://www.akhbaralyawm.com/",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام - https://www.akhbaralyawm.com/. التحكم المروري: حركة المرور كثيفة من المدينة الرياضية باتجاه جسر الكولا وصولا الى نفق سليم سلام  https://www.akhbaralyawm.com/",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4AVBVV95cUxPU3dQdWVfRXJ6YWdlNlhLRWkwZ2d5UUpVOXZkZzVFcnB3S05iNk9IUGtQYVZ3U0VwM1NIbHNGOEw1bnAteHd5V0g1cTRnR0YzQ0hMWlY1NzBiQk1NeWl2WWNzNkNiRHF6djRwRHZZdWJZc3hTTi1zam1oUGtwckVkT2dPOUtDbG5KbThOa2ktUnFxTC02WDB5aHU1UEJRYlk4bmo4VjV6a28zaVV6V1FMM21GcjBSakVKMlhtNFZjTHBKZHpNVC1ZaWludlBvbzhfd2M2cXVRbk10UGxDZkxsRFNvUDFsalI1M2ZaanE0akltcm5hcnZyMERWWVlPWjNBcDFlaTFvNHgyb1Y5VVd3dzNKMTMwb0VrZl9WUGczU2d2X0VEakxLUmdUamF0MklTdkZzLVdIdFNEMVBEOEpyVTFLSi0yVVRjSUp0bUxHUWdSanhQLXgtUnJydU5LY1plYjgzYTJadWFoZkl4RTNhdVJnTjNEbW5XOTdtMUtHOEVxREdSLVE3RERrM0dwcDhFOU9heFBlWkp5TmgxQzFzTUtlYkswdW9Xd0tHUWFJS05iNE1qdEFGam5rTkFubTd5dVJ4X2ZQVU0wTGlCaDE3dk5SSVVrb1VwRXNSWnlUWjZHZHpDNVV6NkdHSEtMNGNCZ1lfZ283SXBSb2RxR05RZ2J4ZjRvQ3hRN01kTkFkRnZ5YkZXX3VZRnFCYS1RMnJKY19LUDdCM3l4QjZkQ0FUYjJXM3E5ZTVWLVJ1V2RVYXdFR3lRaFhGWWNld2xyNU1ULTJPMzh2NzhkWTZQSl9QLWlpRVp0M2JmYzg0N0piM3VqWjFzZWZDNWhxRmx5YzBIS0szek5DX0JGTVhUeEo3SEkzMS1CRXd6cXJmZGNRaDQ5S25LU3pkV0Q1d3FHU1ZSamJBbGZGeTZqb2Q2VUllOE5zU2RtQl9BUkVZZlh2Z0JHUVBKTEtkYlluclJuR0t5?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
+    }
+  ]
 }
