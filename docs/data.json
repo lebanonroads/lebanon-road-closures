@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-28T10:41:16Z",
+  "generated_at": "2026-12-28T11:06:16Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "justice-palace-adlieh-beit-al-mohami-traffic-2026-12-28T1059",
+      "spot": "Justice Palace / Adlieh / Beit al-Mohami#traffic",
+      "name": "Justice Palace / Adlieh / Beit al-Mohami",
+      "name_ar": "بيت المحامي",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-28T10:59:41Z",
+      "note": "\"التحكم المروري\": حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية إليها - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية إليها  www.akhbaralyawm.com",
+      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية إليها - www.akhbaralyawm.com. \"التحكم المروري\": حركة المرور كثيفة على مستديرة العدلية والطرقات المؤدية إليها  www.akhbaralyawm.com",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNOGh5bXU5RU4wbnB1VE1WRTE2cWFBXzZoaFFZcmdQY1g2dHEyTTJqS1VaWHNpc0hHUkJrMUFTQW84a1hnb3hpNkx3WXFGaWJ2M3E5dXFBMTFVcGdtT0gxcHV1Q3R6NjByOWNPR0dzc0hWODJRSzJVcC1uTm8wb1RGUGtYVUg0S3U4dDVpUUNkOWFfVlQ3TG5HMlYxaTZiWHBVN3MtLUwwWnRUdjREeGdQYWpPN3U1M3RmT2IwaW5sV01oQWlEU3V1eHdtbzhhNkMwXzB1ZHNBUWdrZVd5cTFpbjZRdEZSZVZLb3o2SlJkeV8tWjhQSnZpbnVGTXFzeHFWX2FDYXNjN1pfTUZRaW9la2ktT0d1SG10MHVhamdYRlBfMW4xQWRnanNhRVJkNlVjLVpKSjhMcnZzNVNZeU9iMkk1cmhPblZ5WGw1dlFGLURwcV9hRDMzVU80ZW1KdjRMc1JyMEl2ZmR4cGs0TFEyLUV3R1FMMV9rR084ajN4MTVuMXp6TDA2c29SODlya0Itc0xHNVJlTzVKdUJTVThxc1ItNnZFRE9jVEgxc1k2ZlAtOENNREF5bnQtZk9oMFByMXJlX2NkVVRMd2NVMmdqcVlJZmc3Vk40dXhpTENNQ3VrSGFwR0pXSHZLNGI5cGlQd05JSEEzU09kRUVBU2hockZfdlhuNlphTzRBTHF3UjRJUTNvTTR0d1ZTbzFla1RfOWRkMWtBVWpROUh5bEQ0NXJqd2FEaFNibTFjN00xM1Y5a18tWjVzM1Q5eXIyaEhYbGxuazFyQUhQSURCYTNMeGtRdGdoblJkclE?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.88,
+          35.512
+        ],
+        [
+          33.877,
+          35.515
+        ]
+      ]
+    }
+  ]
 }
