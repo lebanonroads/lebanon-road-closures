@@ -1,5 +1,66 @@
 {
-  "generated_at": "2026-12-28T04:40:51Z",
+  "generated_at": "2026-12-28T04:50:51Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "chtaura-2026-12-28T0447",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-28T04:47:08Z",
+      "note": "التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا - tayyar.org. التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا  tayyar.org",
+      "note_ar": "التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا - tayyar.org. التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا  tayyar.org",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxNZ1l5dGtBRXRHU0M3VnNDdDNpMGhMME1NR2M5TDk1cy0yMVBCNzFLNFVmYnpwYzVWZTVqUUd1eGgwQzlzekx6QTNnTEIwb2c0ZnBVUDh3SE13b0M5NUtUNjlBTENNVjFFbEdVUHV3eWhxUS1xeW8zclhWVjl2bC0ySVZtenZvcV9zc1BuT2Q4VXFYSHVwaVU0RXZLc2RFX2ZnV29iOU9uMlkwMkx1UGRSZ2FUVktRNUFSRk4zTm9sQzVVSDBkdnVOdFZXSm1NSkstcXRGWl9FVURVNUtWZzg0QUNjWmpaSkpVRzdRODVuelctZGZTZ3hibGwzS2ZueUdqR0ZSWjJRek1aRW5kZ3BWNHN6YWdYVGhVQXcyWFlrUmNuQ0tad0w3Sm5iTkVaMDQ4M3lQc2V4Vk5pNkhqVHpfVkZ5eEszVFBGcDlObS1sV3B3M09Kck1DQUU2ZDlCaF9Zbnh4WE1QblZXT281V1FybHFCMXduaUVyZGNqdFVIa1pCdHVNUHBEdDl4UkdWYWFMbGpOTV9wN21wRGNVM0FNTjhJZlJKT0VfZVdqcVc5N3lRZmVzSDNDVUZFcXcxa2k2V1lZbVYwME5zSUowQm5ValA0blMxUE83VDVaUkpiT180ZmJYejVXZG5CM05YWWJmMU9n?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ]
+    },
+    {
+      "id": "taalabaya-jalala-2026-12-28T0447",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-28T04:47:08Z",
+      "note": "التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا - tayyar.org. التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا  tayyar.org",
+      "note_ar": "التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا - tayyar.org. التحكم المروري: إعادة فتح السير على طريق شتورا عند مفرق جلالا  tayyar.org",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxNZ1l5dGtBRXRHU0M3VnNDdDNpMGhMME1NR2M5TDk1cy0yMVBCNzFLNFVmYnpwYzVWZTVqUUd1eGgwQzlzekx6QTNnTEIwb2c0ZnBVUDh3SE13b0M5NUtUNjlBTENNVjFFbEdVUHV3eWhxUS1xeW8zclhWVjl2bC0ySVZtenZvcV9zc1BuT2Q4VXFYSHVwaVU0RXZLc2RFX2ZnV29iOU9uMlkwMkx1UGRSZ2FUVktRNUFSRk4zTm9sQzVVSDBkdnVOdFZXSm1NSkstcXRGWl9FVURVNUtWZzg0QUNjWmpaSkpVRzdRODVuelctZGZTZ3hibGwzS2ZueUdqR0ZSWjJRek1aRW5kZ3BWNHN6YWdYVGhVQXcyWFlrUmNuQ0tad0w3Sm5iTkVaMDQ4M3lQc2V4Vk5pNkhqVHpfVkZ5eEszVFBGcDlObS1sV3B3M09Kck1DQUU2ZDlCaF9Zbnh4WE1QblZXT281V1FybHFCMXduaUVyZGNqdFVIa1pCdHVNUHBEdDl4UkdWYWFMbGpOTV9wN21wRGNVM0FNTjhJZlJKT0VfZVdqcVc5N3lRZmVzSDNDVUZFcXcxa2k2V1lZbVYwME5zSUowQm5ValA0blMxUE83VDVaUkpiT180ZmJYejVXZG5CM05YWWJmMU9n?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ]
+    }
+  ]
 }
