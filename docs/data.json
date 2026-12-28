@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:21:35Z",
+  "generated_at": "2026-12-28T17:41:36Z",
   "window_hours": 12,
   "entries": [
     {
@@ -9,7 +9,7 @@
       "name_ar": "شتورا",
       "area": "Bekaa",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-28T17:17:34Z",
@@ -23,6 +23,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210848"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcVprLVlPTDFoS3B5MzNTaVR6S2FKVGtYZlM0SDBQT0tNb1U4WXNLRVVGNGREVGZlY3dYczZWRlZwN1FCQW14ZW9RQQ?oc=5"
         }
       ],
       "path": [
@@ -35,7 +39,7 @@
           35.865
         ]
       ],
-      "last": "2026-12-28T17:20:11Z"
+      "last": "2026-12-28T17:37:24Z"
     },
     {
       "id": "zahle-karak-2026-12-28T1717",
