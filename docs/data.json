@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:22:21Z",
+  "generated_at": "2026-12-29T11:32:21Z",
   "window_hours": 12,
   "entries": [
     {
@@ -103,45 +103,6 @@
         "src": "photos/bintjbeilnews-205239.jpg",
         "url": "https://t.me/bintjbeilnews/205239"
       }
-    },
-    {
-      "id": "dbayeh-antelias-road-traffic-2026-12-29T0930",
-      "spot": "Dbayeh - Antelias road#traffic",
-      "name": "Dbayeh - Antelias road",
-      "name_ar": "الضبية - أنطلياس",
-      "area": "",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "between towns",
-      "t": "2026-12-29T09:30:26Z",
-      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه انطلياس وصولاً إلى الكرنتينا - https://www.akhbaralyawm.com/. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه انطلياس وصولاً إلى الكرنتينا  https://www.akhbaralyawm.com/",
-      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه انطلياس وصولاً إلى الكرنتينا - https://www.akhbaralyawm.com/. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه انطلياس وصولاً إلى الكرنتينا  https://www.akhbaralyawm.com/",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxQeE1kSVdSR3JJX2dIeUlLZjdpWlJ6dXE5MDJjLVR2a2RWdXB5TGI5N2hLVDd0cUNldWxDMjhLSG5Ebk8wUVNkMFUyVkc0YnFrZVZ5c3lMeS1YWWxPNmd5dEdNdDRNWTdYSWVWWEthVzBjMHZjZUlEVHVTZkRteDNEajJ4cTdKdWdnbHlpaUpZY290ekpHam05S0pRT24tY2RmTDRkVEhPQjVWUVRyMWk1VkRiRGVxQ2k2ZmdVSXR6eTY4UzcxTmttYmgxalZ3aS1GSEFRUnFoM2ZUUnU0U0hOYWZzc2tvbU1LUGZ2dUtjUXFkSFZ4bE1jQ2ZjNjllWlFPWm4wN2tab2IydDZsbU12Z0dvUEdkNGUxcHo0UzU3dmUxMG0yMlZ0bWhtMlk4Um5VQkJYX0E0MTlVSXFOaVJjbFh1eDAwQ3BVbnNRaFBDNmNXX2YwSTdMMUhMTkhBNjVORFYtY0VSckxPa0JWWDM1UEVqVVcwdk1EZlBjZ2N3RC1EcldNbzNQcXRxbVVBV2xoMDU3NHJEc2JHNGpZa3VxOWpETjdEcENVWkNKXzlKeUo3SDdLWVgzeXkzQUNUWGd5c3o4aDdJel9nUVV1UGMtdjVITi1Hc1NUVEFHckp5dXhLZ3BPRXptU2xVek13WnUzU2pDOE5vZWZ6VExrNnk4NTB0dkVsXzNXRDFmZDFab3pzRkZoQjNRa0UyS195aXg1U1o0VFFfTm91V3dEaUhYVThyUlVscWNwRzZyd2h1TkRoeWVsa19FcFpybXZOTms0d2s5UWlHd2hTalFfdFYtQXd3bzRZUkZJV1czQVdzaDNFa3JqNm1sZjVueS1iZzE1azZyOXJ5bHIwM1hwYVhjSjRabG9NYmw0elNMT2t2WWdrdm5GRW91TVNmeUY1Vm9FbGlBOW1WOWVOX1ROemQyMF9aekNNS1ppaVpjVA?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MYWdCQ2w3dllxQnhzR0p1VlBKWmhvWFFlSzBRWHJ1TC0xU05QczV5ZjZkVk5ZekJfZGlKaktnTEphZWNUalVQcExlbS04dw?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxQRDllTWQwN0ZtQmxKOXZ6eWluMTRkNVhtQ0xUakE0UGlwLVFVRUZpaGt0R09xendTMnlZSTVwM3U2aXg5SG5OVUttX05vUXNmWDliQTVoS0VKMXBxVGFCdjBrTzhsX21KYU84eVkzZWFxVU5ORzBTOF9SNDVub1A3WkFmQzduTFhRdVd3emlxVmV1bUItclVTRVBjSk1kVmc1aklxUjVQNXljOHoydjJkWFI0X3hxOEJwN0RrZGJvemlfX3g4Z3hycjBYY1hVaFRNVVdaTEwyRzA3S19VM1U2RmYteVhOUUJvWTlnU3JiaWZFbE95TTBlTnRYV0phTF8xYlVZTEIwNzFMSDlfRzZ1QXUzaG13NUxKQzlkTVlZVXNueTE2Z1BoYWp3aGZpTUhXUldoa1BsNGJjZUVxNlU0U3FJUnpGZFJwUUtvTlFkcm9selpFVDc3Q0tDRERVbHRnMFItdDhxdklrR0J4ME1LTGVSRVI4RGJLQTBfc3llOWtxcS1pUjNVZkt2cC1NTUlEZ2Y3V1lMNnR0TWYtUHdZSFI0NGx4RUpEc2VOQlJNYzRQUVFSQV9BSVZFQmNwTGZrWGZkdnFUMDRPS0xfSHUwZkV0dXJYVWRuYm1VeC1ueDdOSk9SWU91a1pNSXdJcGhKQjFEWnhyVnA2UkJSd19VclZZcjR6MmFVb3FsbVp6M3lXcno3X0tueVNGS1FsVzJFQjV5RDJNZE9qYnItSFpUUzRTSEpJa2wzcTF6NXlJcmZoZDZNSFFhX2Rfbk1hM3YwTUxrZmFjaE16dWNUZWRxY0xhUC01TlRXdUJEQ29DN2hERFlsaExHMkVLVW1jOFNHUmEyb29wZTNCZEZEbkdKUmxR?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.94202,
-          35.59379
-        ],
-        [
-          33.91236,
-          35.59362
-        ]
-      ],
-      "last": "2026-12-29T10:34:47Z"
     }
   ]
 }
