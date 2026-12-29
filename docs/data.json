@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-29T05:47:06Z",
+  "generated_at": "2026-12-29T06:12:06Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "nahr-el-mawt-highway-traffic-2026-12-29T0607",
+      "spot": "Nahr el-Mawt highway#traffic",
+      "name": "Nahr el-Mawt highway",
+      "name_ar": "نهر الموت",
+      "area": "Metn",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-29T06:07:25Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا - VDL NEWS. التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا  VDL NEWS",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا - VDL NEWS. التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5WmU4WDY3SF9rQWZwbHNZbVF4UGJDM1pvMDQ4MHh5alNBZzdBZHFTMDgwelRLeVpnd0VVeHhXZlVfQkl4RjBvZUVqcw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8961,
+          35.5641
+        ],
+        [
+          33.8985,
+          35.5679
+        ]
+      ]
+    },
     {
       "id": "khaldeh-traffic-2026-12-29T0515",
       "spot": "Khaldeh#traffic",
@@ -31,40 +61,6 @@
           35.474
         ]
       ]
-    },
-    {
-      "id": "beirut-place-33-897-35-477-2026-12-28T2252",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-28T22:52:02Z",
-      "note": "Placed at the town centre; the exact road is not known. مجددا.. \"الحزب\" يقطع الطرق في بيروت والبقاع - المركزية. مجددا.. \"الحزب\" يقطع الطرق في بيروت والبقاع  المركزية",
-      "note_ar": "مجددا.. \"الحزب\" يقطع الطرق في بيروت والبقاع - المركزية. مجددا.. \"الحزب\" يقطع الطرق في بيروت والبقاع  المركزية",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOOWJ2QmhNbkNSNzh0QnJya0ZMZHV1SUMtbDZoTUJZR1dkNFV0d1lxRUJRODExU3M2bS1WZzAzT0pETko0eS1fYm5sVzlsYV9Yb1hXbllTSlVEMXhMd1VCQlhmZnFBSU9xSmdpYTZ4X2xLbVVKR3JPa0txb0t0QjQ4SXdHMUFUT1NxVU9INlpvREZwUkdkVzlDVXN2ckx5Sy1MM1RBNGVKOWlwY1VVbnlqUUR6VjNZbE5nTGpweks5SV9NQlRJUDZ6UjFRUGQwa3dDZUljNi1LZUM1MWt3eFZObXlqZVBNT3JXWXNtM1JXcDBpS1VJWExqelFRSFFMcC0zVk1FQTU0ZkFxU2dlaXR2QmxUVm9ZMGFoRGstaUYxaWhBaUtzU04zSFhEQmZ4Mzg1QmNHb2o0aWZlWkpqeUVGTGkzMmVJRXJYdk9CYmNCUm82dE1EdkRMbDVSTVJZUXZMVEpPWmd5akVmQk1uZVVUaVR3?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "checked": "2026-12-29T05:07:06Z",
-      "checks": 1,
-      "since": "2026-12-29T05:07:06Z",
-      "traffic_check": "none"
     }
   ]
 }
