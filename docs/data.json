@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:42:38Z",
+  "generated_at": "2026-12-29T17:47:38Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205283"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210923"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.88,
           35.509
         ]
-      ]
+      ],
+      "last": "2026-12-29T17:45:38Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-29T1740",
@@ -49,6 +54,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205283"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210923"
         }
       ],
       "path": [
@@ -64,7 +73,8 @@
           33.877,
           35.488
         ]
-      ]
+      ],
+      "last": "2026-12-29T17:45:38Z"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-29T1730",
