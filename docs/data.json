@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:37:39Z",
+  "generated_at": "2026-12-29T18:52:40Z",
   "window_hours": 12,
   "entries": [
     {
@@ -23,6 +23,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210923"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210931"
         }
       ],
       "path": [
@@ -35,7 +39,11 @@
           35.509
         ]
       ],
-      "last": "2026-12-29T17:45:38Z"
+      "last": "2026-12-29T18:49:33Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-210931.jpg",
+        "url": "https://t.me/nabatiehchannel/210931"
+      }
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-29T1740",
