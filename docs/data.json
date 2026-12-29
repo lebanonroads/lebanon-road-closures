@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-29T17:37:38Z",
+  "generated_at": "2026-12-29T17:42:38Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "bechara-el-khoury-2026-12-29T1740",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-29T17:40:30Z",
+      "note": "قطع طريق بشارة الخوري - المالية وطريق سليم سلام",
+      "note_ar": "قطع طريق بشارة الخوري - المالية وطريق سليم سلام",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205283"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ]
+    },
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-29T1740",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-29T17:40:30Z",
+      "note": "قطع طريق بشارة الخوري - المالية وطريق سليم سلام",
+      "note_ar": "قطع طريق بشارة الخوري - المالية وطريق سليم سلام",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205283"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-29T1730",
       "spot": "Ring Bridge (Fouad Chehab)",
