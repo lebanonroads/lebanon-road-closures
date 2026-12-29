@@ -1,7 +1,109 @@
 {
-  "generated_at": "2026-12-29T10:37:21Z",
+  "generated_at": "2026-12-29T10:52:22Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "baalbek-place-34-011-36-211-2026-12-29T1048",
+      "spot": "Baalbek|place@34.011,36.211",
+      "name": "Baalbek",
+      "name_ar": "بعلبك",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-29T10:48:22Z",
+      "note": "Placed at the town centre; the exact road is not known. سوريون يقطعون طريق حمص – بعلبك في مدينة القصير احتجاجاً على وفاة سجين في سجن رومية\n\n__________\nقناة موقع بنت جبيل على واتساب",
+      "note_ar": "سوريون يقطعون طريق حمص – بعلبك في مدينة القصير احتجاجاً على وفاة سجين في سجن رومية\n\n__________\nقناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205239"
+        }
+      ],
+      "path": [
+        [
+          34.01085,
+          36.21051
+        ],
+        [
+          34.00845,
+          36.21291
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205239.jpg",
+        "url": "https://t.me/bintjbeilnews/205239"
+      }
+    },
+    {
+      "id": "el-qoussair-place-33-294-35-455-2026-12-29T1048",
+      "spot": "El Qoussair|place@33.294,35.455",
+      "name": "El Qoussair",
+      "name_ar": "القصير",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-29T10:48:22Z",
+      "note": "Placed at the town centre; the exact road is not known. سوريون يقطعون طريق حمص – بعلبك في مدينة القصير احتجاجاً على وفاة سجين في سجن رومية\n\n__________\nقناة موقع بنت جبيل على واتساب",
+      "note_ar": "سوريون يقطعون طريق حمص – بعلبك في مدينة القصير احتجاجاً على وفاة سجين في سجن رومية\n\n__________\nقناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205239"
+        }
+      ],
+      "path": [
+        [
+          33.29416,
+          35.45546
+        ],
+        [
+          33.29176,
+          35.45786
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205239.jpg",
+        "url": "https://t.me/bintjbeilnews/205239"
+      }
+    },
+    {
+      "id": "roumieh-place-33-883-35-613-2026-12-29T1048",
+      "spot": "Roumieh|place@33.883,35.613",
+      "name": "Roumieh",
+      "name_ar": "رومية",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-29T10:48:22Z",
+      "note": "Placed at the town centre; the exact road is not known. سوريون يقطعون طريق حمص – بعلبك في مدينة القصير احتجاجاً على وفاة سجين في سجن رومية\n\n__________\nقناة موقع بنت جبيل على واتساب",
+      "note_ar": "سوريون يقطعون طريق حمص – بعلبك في مدينة القصير احتجاجاً على وفاة سجين في سجن رومية\n\n__________\nقناة موقع بنت جبيل على واتساب",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205239"
+        }
+      ],
+      "path": [
+        [
+          33.88318,
+          35.61343
+        ],
+        [
+          33.88078,
+          35.61583
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205239.jpg",
+        "url": "https://t.me/bintjbeilnews/205239"
+      }
+    },
     {
       "id": "dbayeh-antelias-road-traffic-2026-12-29T0930",
       "spot": "Dbayeh - Antelias road#traffic",
