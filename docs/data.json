@@ -1,44 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:52:38Z",
+  "generated_at": "2026-12-29T15:02:38Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "airport-road-2026-12-29T0429",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-29T04:29:05Z",
-      "note": "قطع طريق المطار يدفع الدولة إلى خيارات بديلة.. والقليعات في الواجهة! - Lebanon ON. قطع طريق المطار يدفع الدولة إلى خيارات بديلة.. والقليعات في الواجهة!  Lebanon ON",
-      "note_ar": "قطع طريق المطار يدفع الدولة إلى خيارات بديلة.. والقليعات في الواجهة! - Lebanon ON. قطع طريق المطار يدفع الدولة إلى خيارات بديلة.. والقليعات في الواجهة!  Lebanon ON",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00VXhPUmVid1YzX1JkdDFqb0NwajA2WkxDVXJCMUZ4bWRyVXNWUnVoUjZzUVp2V004SlkyRm5xSThEaUhjZE5fcHh1MWtLdw?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ],
-      "checked": "2026-12-29T14:02:21Z",
-      "checks": 1,
-      "since": "2026-12-29T14:02:21Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
