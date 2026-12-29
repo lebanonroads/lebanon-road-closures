@@ -1,36 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:07:06Z",
+  "generated_at": "2026-12-29T08:12:06Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "nahr-el-mawt-highway-traffic-2026-12-29T0607",
-      "spot": "Nahr el-Mawt highway#traffic",
-      "name": "Nahr el-Mawt highway",
-      "name_ar": "نهر الموت",
-      "area": "Metn",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2026-12-29T06:07:25Z",
-      "note": "التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا - VDL NEWS. التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا  VDL NEWS",
-      "note_ar": "التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا - VDL NEWS. التحكم المروري: حركة المرور كثيفة على أوتوستراد أنطلياس باتجاه نهر الموت وصولًا إلى الكرنتينا  VDL NEWS",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5WmU4WDY3SF9rQWZwbHNZbVF4UGJDM1pvMDQ4MHh5alNBZzdBZHFTMDgwelRLeVpnd0VVeHhXZlVfQkl4RjBvZUVqcw?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8961,
-          35.5641
-        ],
-        [
-          33.8985,
-          35.5679
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
