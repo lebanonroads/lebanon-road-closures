@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:12:21Z",
+  "generated_at": "2026-12-29T10:32:21Z",
   "window_hours": 12,
   "entries": [
     {
@@ -36,36 +36,6 @@
         ]
       ],
       "last": "2026-12-29T10:09:32Z"
-    },
-    {
-      "id": "karantina-al-daoura-road-traffic-2026-12-29T0828",
-      "spot": "Karantina - Al Daoura road#traffic",
-      "name": "Karantina - Al Daoura road",
-      "name_ar": "الكرنتينا - الدورة",
-      "area": "",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "between towns",
-      "t": "2026-12-29T08:28:33Z",
-      "note": "التحكم المروري: حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولًا إلى الزلقا - الديار. التحكم المروري: حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولًا إلى الزلقا  الديار",
-      "note_ar": "التحكم المروري: حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولًا إلى الزلقا - الديار. التحكم المروري: حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولًا إلى الزلقا  الديار",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxQaXEtVVIyZ1BEQUlmZjNkdGl6a3ZFZVNSNVViWmF3MFNCa3ladWxoQ0tIT2pPellRZ1FpVlZ3UjNueW1adFZDSFNBQTBQbkJjbkZEOUlEYzZQMEhjOXhsNno0VlJEaTBaMWphU2kzdWlSZ2tqaDhiOGZFb1ZGeVp0OEdEVFpVQXJtMWZETVBZLWVNWl8yenB6ZTF6cm55RWlpUjh2WVc2UldjQWFINnZ0eWxNQkJNUFZ0bXY4WkRXRTRUMy1uUDlQdHBxNkkza1Y1ejBxeDlYRHVUOU5nQ2FvVlAxOWwyNnoxa1RQRjNoLW1WU3c4Q3hia3lTU3J5eFN4SXE3TlJoVnBKcW9yZjh6Z3pFaUlWa3VVMHJuQ1Zlc3NqU0FWYXJpVVluM1E5NEJRdzgwWXlEbWYyTHZFazFyX0kzVkowcFZZYnRsdzJ6a1FyNHdybjAta3JfMUZseXN1LVhNRC1VUnJDbkZINmdjN0VuQUlLWHpMVFhJeFhBNVhIMm02Ujh1TmY2Tm93d3E2bDNLZTRBVzZVZlIzNEc4cGVRbzJjejdvcWYwQ2UybmdEV25CaTBfTmlTRUtjNkN4a1lJMDVtVnRrTDN4eDJmdkRQZnMwY1JxajJpRmhEaERNYTlJZE5vbHFJX2pZMk1qXzVoeUZZTUxZVkNrUXVPZk04TXJ6a3ZSQXh2c1RGVmtVWGRFOFUzNzdSOVl1VlZKeDVwMTVBOV9LN01lLXBYeTU4STU0ZE95ZktEMFdNX3pUVjZuTE5aX3RPY1dRTEVqN2hkS1F6WGhfM0dISGloQ2lzMFdTaklQSEI5eXdlNVJYSzZjUUNRdnVKZnE2WXpYZWp5VUtR?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.89984,
-          35.53218
-        ],
-        [
-          33.89282,
-          35.5507
-        ]
-      ]
     }
   ]
 }
