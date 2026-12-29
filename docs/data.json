@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-29T12:22:21Z",
+  "generated_at": "2026-12-29T12:32:21Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hazmieh-traffic-2026-12-29T1230",
+      "spot": "Hazmieh#traffic",
+      "name": "Hazmieh",
+      "name_ar": "الحازمية",
+      "area": "Baabda",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-29T12:30:09Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على اوتوستراد الرئيس الهراوي باتجاه الحازمية - www.akhbaralyawm.com. التحكم المروري: حركة المرور كثيفة على اوتوستراد الرئيس الهراوي باتجاه الحازمية  www.akhbaralyawm.com",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على اوتوستراد الرئيس الهراوي باتجاه الحازمية - www.akhbaralyawm.com. التحكم المروري: حركة المرور كثيفة على اوتوستراد الرئيس الهراوي باتجاه الحازمية  www.akhbaralyawm.com",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitgVBVV95cUxOMHB0RlVQdGNiVl9DR1JFd0w4YjliSXk2U0tWMy1HQk5xaEQ1THBXdm1NeHhvdUEwcW9EeWJZX2dicEJvVGw1eGhBbVI1Zk9NY2UwZXRLemVVMGdFNUFjMTNMNXB5V1BLb0R2VjZ0TTUwZFhQYlkybWY0T0IyRUhzUEllUTdUWERpZDFTWGJvSkNzSDhDWTk5T1pqQm1zMEh2bG9jeGVOOTZvNW1SRzFmVmp3UDdvLVlQLVNNU2xmd0pUbHVESDJfYzRaR1FmbFpoV0dyVkoyQjdIanFLaklJRXFWYTFjWEg3WDl4UEtQLTN3YWRDcDc5QTM3c3d0dVdYWHRvZ0tCalp1RHVDNFRnQzlTSUM0Nzd0QU9mdGRCVjRWSDMwRU5BNllKczJhTlFrXzVPcWNRLXEyazJLMXotRHdwbEF6aVlLVmI2VldYTWpYa0c4akhnUkRVOVEzeWdDWFZwSE5uV2U3TnZwbXEtZVI5TmFfVG5iY29WSVdEdGU5T3dtTGRTbnJoY2dIanBmd2xjTF9FcExlT2dVZDREN2NfWTBkTzNmWkJianpuanRucU1vRUJ0REtuN1pkeDBMUTlFTXdqZ0tSZmdwXzVqbEF2S25pcVFtWk5SeDYwUllnQnllT3A5RW9velVXZkhWN3E3VXNsSGZselRwdmh6RVpMbFQ2bnpNeXhMRmd2RThaemdEWnlXM3FHQTVLclZuZ2oxRmRJOUl6TjlKYnZNaWxsZFdOZTVBNC1nOEVXRERjTDNPZ3dSbUJhTkVkNEsyeldnTnFEWmlLTkNLV2ZfcmZlQ2ZNQVpZUEVuekQ5UDVWMlF0ekRYVGI0S0dyb2xzVzdBODVLcDFNUHl5Q2hEdU5qTlZmcUZMRjN5RkFWZ0c3aXY4Wng4dzBYbGdxVS0xUm1XRm1n?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.858,
+          35.537
+        ],
+        [
+          33.854,
+          35.544
+        ]
+      ]
+    },
     {
       "id": "baalbek-place-34-011-36-211-2026-12-29T1048",
       "spot": "Baalbek|place@34.011,36.211",
