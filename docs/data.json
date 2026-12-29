@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-29T05:07:06Z",
+  "generated_at": "2026-12-29T05:22:06Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "khaldeh-traffic-2026-12-29T0515",
+      "spot": "Khaldeh#traffic",
+      "name": "Khaldeh",
+      "name_ar": "خلدة",
+      "area": "Aley",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-29T05:15:19Z",
+      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد خلدة باتجاه أنفاق المطار - https://www.akhbaralyawm.com/. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد خلدة باتجاه أنفاق المطار  https://www.akhbaralyawm.com/",
+      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد خلدة باتجاه أنفاق المطار - https://www.akhbaralyawm.com/. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد خلدة باتجاه أنفاق المطار  https://www.akhbaralyawm.com/",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNeE9oSk1Pblc0anY3S3A5eWN2VlUtemg4cWxaUXRtY2kxWTJCd08xMGVWYjhpaFQ4ZnZ3M1VlZjNJdkktWk8wX2lXVEZEenNlVVBKcFBBYXJUTVA5LUVTaW54a3BFOW45NktTM2JqM3dndlJjVHBrRmpJSXFHUkZkWXpiWVhVaTJYV1ZVbmtkWWJYeWRwQXBISVROYXAxQjlSTHJKdENuck03SU9tZC1FV2YyeXlTTlRCYUtVc1B5bk9RM2hpbl9yR05ZQjVPSk1Sd2ZHcVpyUFN5WS0zOHQzN1pPMjYtNzJPWlZsSmpWc1BtSVNkQkdMTEx4Mi1KRFBDU2xxWjE5WWVSMXp2MnJ0d291UFJKelVBMURwOE16ZjFhOXdxaXViUkdVSVFwR1VLaWNSc0lnaXJORC1abTNrd2l1VW5ORnVOVnEyZlRtQ3QzMldOY3ljcWdtcHFUb1drVUxiRWRJeTI0Qm1TR016aXItQzdYWXZyS2FQcDd3OEhaV3gzbDFXNWVoQUd4QkFfZ2pkekUxYkYyWWJPUFRwa2labW5CckctcUFKNktvOWVfb0ZyLVNCQlVKbEMzSFFhX1B6bnlEZmp4YjFMRjB1aEE2VGpPQ010MF9vUG9sMzZEb1h6RGRNTWJhTGtHaTNlSkhvUW5uekM4dXdJRmJfSldldWxQNE5LNDJvOHJ6dHpIcnlnWTdVYjNEdGhESDM4aUJHZk1PZjlaQnp2T05xU0JMNnpQTFJwWldEU2YzS3BVQks2cVJNM2hn?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.788,
+          35.478
+        ],
+        [
+          33.775,
+          35.474
+        ]
+      ]
+    },
     {
       "id": "beirut-place-33-897-35-477-2026-12-28T2252",
       "spot": "Beirut|place@33.897,35.477",
