@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-30T15:18:43Z",
+  "generated_at": "2026-12-30T15:43:42Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "al-daoura-jal-el-dib-road-traffic-2026-12-30T1424",
+      "spot": "Al Daoura - Jal El Dib road#traffic",
+      "name": "Al Daoura - Jal El Dib road",
+      "name_ar": "الدورة - جل الديب",
+      "area": "",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "between towns",
+      "t": "2026-12-30T14:24:53Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على أوتوستراد شارل الحلو باتجاه الدورة وصولاً إلى جل الديب - Lebanon Debate. التحكم المروري: حركة المرور كثيفة على أوتوستراد شارل الحلو باتجاه الدورة وصولاً إلى جل الديب  Lebanon Debate",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على أوتوستراد شارل الحلو باتجاه الدورة وصولاً إلى جل الديب - Lebanon Debate. التحكم المروري: حركة المرور كثيفة على أوتوستراد شارل الحلو باتجاه الدورة وصولاً إلى جل الديب  Lebanon Debate",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxPd3BLdk04U2dOY1lPa3lfVnFZdEFtaE1RZ2ZJNXp1bkMzZDVKaTVMZVg2dUZGRU43NXhkVnU3NHlJaHNyVUtqdFRxREpScENMNUJ2VE9waTU4SmpkREZJakxFRi1PMFlfU0Y2elF1VmdFcXdlX3d4b0t6R1hfN2UyVWptOTV5VFI2X3dtRE9XU0FLalZjRU5wMjlRVk5DY2QyT1NZR3FsRFg2bk1ESE9VQjJqcGpBbzNieDlmTWdTVEtvOU9UOUJidFhhN1hzQ0RqWE04bW9UZ0V0MGt0WlV6M3VlZlRkTzJqYm5zVjlESEN4MnhxZ1FSYjVhQ0xCU0F5RE9ZenN4YXdLQjZEUnExa3JYQ0F2MnEzc3ZxV0g2NGZOUFpZRWNhT2RrZlZHQ2JDc3VOMmtlYl9wZkViaFota09DSW95WFhubXFGZ1hHSHBiWWpjS2N1LXVxS0p6UVBHbGpHUUVaUzR3eUxMQjhOa0tybnJuWElwNFprd1U3cXZSVmlEWmR3M0VkczYxQ0dVV1BLUFNGdFNYdUtaWHl2YjlRMjREVTc4TXcxaTQwUzdZa1FuMUJhNU53QTQzRFVUblVkRVYtTjhQd0k3VkZVLXpxZldQM3lvSE40QnA5YnQyNU1NYTFhakp3ZXU0VVFVQlFRbWlBTkI2a0Z0cDBBelJfUkRIYTNkMG1Sa3M2SFQ2Zm1qb3M4OVpiZEZXeC1ld2NEQWR0MFljVks1LUMyd3ZIa1BRUDNsOHJmQkE4eHlZdXVaZExVSTJRQ0otUDBPUThyWGg0bjhFQXV5al8xREVVQ1hfMllYQVFoZ0dHY09WV2xKTEpIMGdwNW9qSUV3c1lIdkVFNVdwOWxjZXNTZ25n?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.89282,
+          35.5507
+        ],
+        [
+          33.90854,
+          35.58187
+        ]
+      ]
+    }
+  ]
 }
