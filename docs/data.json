@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:23:26Z",
+  "generated_at": "2026-12-30T10:28:27Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205317"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210980"
         }
       ],
       "path": [
@@ -34,7 +38,8 @@
           33.8925,
           35.509
         ]
-      ]
+      ],
+      "last": "2026-12-30T10:24:53Z"
     },
     {
       "id": "bechara-el-khoury-2026-12-30T1021",
@@ -53,6 +58,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205317"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210981"
         }
       ],
       "path": [
@@ -64,7 +73,8 @@
           33.88,
           35.509
         ]
-      ]
+      ],
+      "last": "2026-12-30T10:25:09Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-30T1012",
@@ -87,6 +97,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205317"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210979"
         }
       ],
       "path": [
@@ -103,7 +117,11 @@
           35.488
         ]
       ],
-      "last": "2026-12-30T10:21:20Z"
+      "last": "2026-12-30T10:24:41Z",
+      "photo": {
+        "src": "photos/nabatiehchannel-210979.jpg",
+        "url": "https://t.me/nabatiehchannel/210979"
+      }
     },
     {
       "id": "karantina-al-daoura-road-traffic-2026-12-30T0934",
