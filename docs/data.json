@@ -1,7 +1,114 @@
 {
-  "generated_at": "2026-12-30T11:08:26Z",
+  "generated_at": "2026-12-30T11:33:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-30T1129",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T11:29:59Z",
+      "note": "حركة السير تبدأ بالعودة تدريجياً في عدد من المحاور الحيوية (سليم سلام، بشارة الخوري، وجسر الرينغ)، بعد قيام المحتجين أنفسهم بإزالة العوائق وإعادة فتح الطرقات التي كانوا قد أغلقوها.",
+      "note_ar": "حركة السير تبدأ بالعودة تدريجياً في عدد من المحاور الحيوية (سليم سلام، بشارة الخوري، وجسر الرينغ)، بعد قيام المحتجين أنفسهم بإزالة العوائق وإعادة فتح الطرقات التي كانوا قد أغلقوها.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211000"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
+    },
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-30T1129",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T11:29:59Z",
+      "note": "حركة السير تبدأ بالعودة تدريجياً في عدد من المحاور الحيوية (سليم سلام، بشارة الخوري، وجسر الرينغ)، بعد قيام المحتجين أنفسهم بإزالة العوائق وإعادة فتح الطرقات التي كانوا قد أغلقوها.",
+      "note_ar": "حركة السير تبدأ بالعودة تدريجياً في عدد من المحاور الحيوية (سليم سلام، بشارة الخوري، وجسر الرينغ)، بعد قيام المحتجين أنفسهم بإزالة العوائق وإعادة فتح الطرقات التي كانوا قد أغلقوها.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211000"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    },
+    {
+      "id": "bechara-el-khoury-2026-12-30T1128",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T11:28:43Z",
+      "note": "🚨 مراسلة الجديد: الجيش \nيعمل على إعادة فتح \nطريق بشارة الخوري",
+      "note_ar": "🚨 مراسلة الجديد: الجيش \nيعمل على إعادة فتح \nطريق بشارة الخوري",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210998"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211000"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-210998.jpg",
+        "url": "https://t.me/nabatiehchannel/210998"
+      },
+      "last": "2026-12-30T11:29:59Z"
+    },
     {
       "id": "martyrs-square-2026-12-30T1049",
       "spot": "Martyrs' Square",
@@ -31,151 +138,6 @@
           35.5075
         ]
       ]
-    },
-    {
-      "id": "ring-bridge-fouad-chehab-2026-12-30T1021",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T10:21:20Z",
-      "note": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
-      "note_ar": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205317"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210980"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210983"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210992"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "last": "2026-12-30T11:04:07Z"
-    },
-    {
-      "id": "bechara-el-khoury-2026-12-30T1021",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T10:21:20Z",
-      "note": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
-      "note_ar": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205317"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210981"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210983"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210992"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
-        ]
-      ],
-      "last": "2026-12-30T11:04:07Z"
-    },
-    {
-      "id": "salim-salam-road-and-tunnel-2026-12-30T1012",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T10:12:25Z",
-      "note": "*قطع طريق سليم سلام الان*",
-      "note_ar": "*قطع طريق سليم سلام الان*",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210978"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205317"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210979"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210983"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/210992"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "last": "2026-12-30T11:04:07Z",
-      "photo": {
-        "src": "photos/nabatiehchannel-210979.jpg",
-        "url": "https://t.me/nabatiehchannel/210979"
-      }
     },
     {
       "id": "karantina-al-daoura-road-traffic-2026-12-30T0934",
