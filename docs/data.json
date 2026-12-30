@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:34:00Z",
+  "generated_at": "2026-12-30T19:53:59Z",
   "window_hours": 12,
   "entries": [
     {
@@ -61,49 +61,6 @@
           35.89
         ]
       ]
-    },
-    {
-      "id": "chtaura-2026-12-30T1852",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T18:52:49Z",
-      "note": "Traffic control: the Chtaura road at the Jalala junction has reopened.",
-      "note_ar": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sX01vMzQ1T252V0l5MXQ3cGlpNV94WDlfekwxcm13aG9sTDhPSUxMMjhza21nbFdSRXRNVjZReS1JSWtnb0hzMzVIVQ?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOMEtlenVXMVBad2h3MVExSEtUUWhxQTE1QnpwYWJGWmlnZmNGSXZhR0RMQnJ3NGt6eFgwQUNwWUNKVzQ2QUZmYkdYNEJ5UGZudVpXS2ZhQjZDcVZFeUlpUXdzckY2N1dKcXZkQWZUZm1wbmZTTXNvRDV3TFh0aEZ5OVN6VUR2UmZGQzRwMnFHN1Mwam5HZ3N1bTlWWThmdmFtTDliR3Q2cmVFLXVfa1ZtcnJjS2FsY3RKNmVOTGFucDlyWmNBeVRnRGpLQ0Q0N19yYVBEZFdycG1xbGw5MW5sOGNac2dvUW5pWGlYLVdUR0ZNNFBTVF91Zlp6c2ZBWWYzeVlhVzJDNVhjaXZyVzRYZjhkMUtwWFMtb1I3djI3ZE0zbTRKa2VMcmRRRzhVYmxXd3BvcFNGUmZXLXVoMXBmWGNKUm1aOUpzUnN3QjZBUm44RDVmWDBNb205N05haUtzYVN3NExGdmlDY2RFUkFjRF81M3JOeWxTOHpOMXRaa05ZZ0hJSEQxRGNkSHpHekI5QlZud3JyMjBRLVVkdE44SW03eTlHMG4yRHJacWtfTXpzWHh0Skp6WUtoY1lPTmFYSFJjZ2R6SXNFbWJjRUpvTldNWXYtMHR4VURfZUY0MWIxellYOTNxcm9iT2g4MHVkSmhaU2EyQ0VkLVd3ZUE?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QM0swamFDX01yeTByendLRUVkWUJuVGhJVnN1SzBDOWlLSzU2QmstNDkxaW1RR3NiNUI0?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNelZXUVE4dzVldDZ6MjBuSU14OUJvQS1naXFOVUQ0VlNSNlJ4ZjRGdmhFYkd0VW8wTmJ6eF9ET1FEOXpNVDA4WHNBbHZnam1UR19QVUE5UEcxZ3RSVGc3clNYaHNfVkM1VzZqbFBJY25SSHRXbEFrcGFLd1dPV0ZxZkY4WGdnSkFGeHEtZWZqVTVXVHczeXJWc3UyTS13a1RjUUxXblNGS0tnckxGLXVKMGI5MDJfTlllVS1GZVFhY2lyLWNSazlwNGh2NnB2cnFRdFEzSzRiSy1ab3dsbkhyV250b20wS3l1WmpCRHg2QnZLb2gtVzFOTkw2S2R5VkdTYjFKOEVURFMzN2NEYWxfblY3Z3FhUGRnR3ZYbURNX3VKWW0zVlhBZndDbkxoR2xEMlJUcWcxMG55bXBmcnU5MHZ6bkpRbVpmN0hWSXJoaVE0aXg5WW83OHYxY192ZUc1SFZLemdnbUJJYmJLeklXNF9WN1F1T1RiZkkxaXN6RjVQMGc2NFg3VmhUVkFHdGRBZjEyOU1tWHZUVmc3R25aalg1NV9MTzZ6UlZDUWRocERjc2FyZ1ViLW4wVFRsWDY3S3pNYWhFdG9yYlJsdU1SNnJyUUxBUGNMUlB1bUU2Tk9Cc3dzVWN1U0paZWRscEJROGRaRkV6TllxZ09BZWxV0gFeQVVfeXFMTWhqTFYxRTJ1M1UtclhfOGlxZVp5WnVJUHdUNjcxUVNvWk5GMGhMSHIxMTNCYjBBN1VkdUZJR3FiRlpzRlVMcnI3LXQ1WGh2R19XeFM5VW8yY2RFSmVFdw?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2026-12-30T19:14:05Z"
     }
   ]
 }
