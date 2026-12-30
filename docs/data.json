@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-30T18:48:42Z",
+  "generated_at": "2026-12-30T18:53:42Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "chtaura-2026-12-30T1852",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T18:52:49Z",
+      "note": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
+      "note_ar": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sX01vMzQ1T252V0l5MXQ3cGlpNV94WDlfekwxcm13aG9sTDhPSUxMMjhza21nbFdSRXRNVjZReS1JSWtnb0hzMzVIVQ?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ]
+    },
+    {
+      "id": "taalabaya-jalala-2026-12-30T1852",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T18:52:49Z",
+      "note": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
+      "note_ar": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sX01vMzQ1T252V0l5MXQ3cGlpNV94WDlfekwxcm13aG9sTDhPSUxMMjhza21nbFdSRXRNVjZReS1JSWtnb0hzMzVIVQ?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ]
+    },
     {
       "id": "zahle-karak-2026-12-30T1841",
       "spot": "Zahle / Karak",
@@ -19,6 +79,14 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQYUwyOXZScHE5T0V1MkxxZEJQTWRXRFlpYks2X0x5OE1RYWxKcDVhNmpJV1ZBaTdxZnR6aFl6QlZXNWw2b2gzVXU2Vjg0Z2MxdVQ2aEFnM0Fkdnp0eWpXbDBCWUgzZkxPbTdTUUJucUxrdnctOWFWd0ZDdEg2UlNvOGhhNjlobjUzajRucVI0MDIxbWNnaVVWUmZacUc5Vks4bTE2Qmc2MlpPaE9WcnFtVkFWNXAtZnpuOTY4aHlRa3ZqTWxHa0N5bmVybk9ITE5ITDlTbmpoVkE5Uy1OTjhzNTFudDFIQnREbTlDUm52c2dEb09EQVN2ZnAtMnBvLWdBemZkR09kVmFTRTBfcUlPLXR0QzVvaldBWFRaRnJLTS1ZMXB1OW8tNTBYdVVVOWd4a3FmcEllUElSN3J0ZkxDMXh3Ymp0SktDLUkxY2xWUm5RTHVDcDJfNFRTLTJlSExJZkpsUHNIb0gwZzA5NUNyVzJoaWtRUHZXaEpmUDhmTmVQN0N1M1hfWVZoaEhZS196My1vSVZESFNaMjhramJOVXozQnpUZXdTTVVaa01GSzgydkhZMUFjNHc2dEJhUW03NDRZOGpVZmRmTDhsb3ZWU0JuWmhVMThkbU1rZk9oNnlWaG5tcDBWeEEyLVNRR1B3YWVob3lKbHBBNFRRT29mWmk2b1R3MlU3NjBKWFRIUzRicmRXcWJkN0RHc3ZFTFozZ3pWcFdIZDh2cWl2cXNvOWpMS2d6d1lSN2I0Q0g3Wi1XRkIzaEpv?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPWHhLRUZ6aEZDakdqZzRxU0FVc1VCdTdlaXk3U3dIdUZPM0EydVVFUEVsQTktTlFnQ2hUY09VeDlrb3Vmd0NjSWpGZHBxcnc4Vkhiek5qOGdLWmswZENDUVBhaTh3YnVxcTR1aGU4RjAzaVg3S3hXOHA4bllrakQwMkl5ZncxblJ5RmhFS2U1TzlGOThuX3VROVNWWGw0dDZvTkw3YnVqYjVHWGNMcDM2eGlwOHMzc0xCMjRSeHpaNWlVcVRQZTVwREgta2hiWTZ2ZnpzbjJmNllFUlBmTHFYd2RRa3otNFVlQVY2Uldkb2FBX09FakNrQlU0V0VXWTR3M0NGalF0Y3o3dnZ0MEpheFJ3TEstdXhveGphM3NNNXA3SS1VWUV0ejZqUGtTZTY3NUhJNjhxUTMtbUpBbTducmRMQlZ1V1V2TDk0VW02emlSWENqajZpN3hBaHJ5ckcwS3RpQkk1c1NVY19CbEpTWVI1WklvRlV2cnNjYUtqRVVfd2twR3VGdTZMQjZPcTgzeElSUDJLblNjXzNlN3NocXpGdnVDeUticzVqSWtaaUoyaWx5MXRFZXl6UHRmUjZGWDFRMHl5UDZBT2R2M21YNjhUUjdGWmJkNFBzWUU4ZFdGMHpmTEd3NlpxWjBBdEFrQkg4aC0xYUg1SmFiZWdESUp1LThmYmRTZ2FGVnV5elJZTTg5Rks0ZUs2enlPR0hoNko3aUNVZGFONzlLdmViWFRUS21aYXYyS21CcE9TN2lVbC1DU1JUY3E3MWhqa0RRNl83eEpBUlpPVXczX1hVRThxenZDbkU?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zMnZJSHVPMl8xVllZLVIwNUJNU2tXS0Z4UTh3T2hES1VIX1Q3NEF3Z0I3eXM5UC1VZE9XRGhGekhVNGFhSllXWVlnMA?oc=5"
         }
       ],
       "path": [
@@ -30,80 +98,8 @@
           33.855,
           35.91
         ]
-      ]
-    },
-    {
-      "id": "taalabaya-jalala-2026-12-30T1719",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا",
-      "area": "Bekaa",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T17:19:26Z",
-      "note": "التحكم المروري: قطع طريق شتورا عند مفرق جلالا - Lebanon Debate. التحكم المروري: قطع طريق شتورا عند مفرق جلالا  Lebanon Debate",
-      "note_ar": "التحكم المروري: قطع طريق شتورا عند مفرق جلالا - Lebanon Debate. التحكم المروري: قطع طريق شتورا عند مفرق جلالا  Lebanon Debate",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNTGJlaUo3WDh1MERFVVdOUVRRczdONDhuTk9sZDdjeXQ4cEtralB0cUlsTXo1dlRJR1U5ZkYzeFhLOU45ci03d2p1UkpRS3J4WkpNN1ZhRTVNeTNCWGxKOVZpQ3hVREtHbEdJbzZLVjVDa2dLZDZ3RnlhQjF0dlk2M0R6LVdFQkpxYW9UX1RtQU5aSmRmbTEzd0xSXzEtQjdBYzIyMWZrQmw4T0ZCRkVKN1BGMnF5T1hCaURyZC10RFV0UFd0NnlkbS1CaUtrRklGYlZKYmE1ek5JMzRtMEg5Q1kxV1h1RmZFMnZpUV9vaTlvdThLZDFuV2R0SThjeU4xQ2lHNVRFMHVPR1E3ZUktTXU4amdwbzBKb2RleTNYMG1BQjRLYzRQMWtRWTJEMldhbGR1OTcyRkM3QjhBWW00Y1hIYXZkdHVpaE9fSk5TWTh5cXl2UmNTakplWE9WSFAtYVA2SFhEbmNoMFRRM1hPSG5VLXg3bERNQks3S0lkZTlieUJFT0tMRTliUDg?oc=5"
-        }
       ],
-      "path": [
-        [
-          33.813,
-          35.865
-        ],
-        [
-          33.818,
-          35.89
-        ]
-      ]
-    },
-    {
-      "id": "chtaura-2026-12-30T1708",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T17:08:19Z",
-      "note": "Chtaura road closed at the Jalala junction (traffic control).",
-      "note_ar": "قطع طريق شتورا عند مفرق جلالا (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Lebanon Debate",
-          "url": "https://t.me/lebanondebate/313209"
-        },
-        {
-          "name": "MTV Lebanon",
-          "url": "https://t.me/MTVLebanonNews/356888"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNdGRPVzQxa2JnLTRTQWJzMEZ0c19sTmVaZWdDR29OSEVwaFVWLVlPR08xWno2Tjh0dVl1UUdURWRlNG1pcjZwOEg1MDRfTlhIaV94N1ZHeXluVENrb3RoVW4wNXJTci1mTEVqY19Va0E5YWx0eTJBNnZNV2l6Qko0a2lwM1J6cGF0T0E2NGduYXdjdjFWcEF0M3JGaW80M2VTdGh5SEszMjNySE8wYmp6MlBsb3BZNFdKVE9BNHRrQ0d2a0NnRFdWQ2pOMTE2SjhleHFuWTYwQV9HTDQzcXN5X0xOWER5TlJfU2ZyakFhU0Z5MmFNSzlTMzJweXI2TmEwN0R6TzhMazQ2RzRoTEliTFl2WjNSd2J3bl83WXpoRTBEdFZWcldvNFd3VThqdXU1QVJXeTJzNDRrWGNnY29yam9TYnpyZ1BEZkF3cFhfNXpVX09xQVBYcHBFNzF3OVJlc183ODlMMnpNeXJaZ2NjZ2VGcWdZNERHWGlWc0FhR2VxTlF4Z29GVWczQjRGSmY0MEE?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNTGJlaUo3WDh1MERFVVdOUVRRczdONDhuTk9sZDdjeXQ4cEtralB0cUlsTXo1dlRJR1U5ZkYzeFhLOU45ci03d2p1UkpRS3J4WkpNN1ZhRTVNeTNCWGxKOVZpQ3hVREtHbEdJbzZLVjVDa2dLZDZ3RnlhQjF0dlk2M0R6LVdFQkpxYW9UX1RtQU5aSmRmbTEzd0xSXzEtQjdBYzIyMWZrQmw4T0ZCRkVKN1BGMnF5T1hCaURyZC10RFV0UFd0NnlkbS1CaUtrRklGYlZKYmE1ek5JMzRtMEg5Q1kxV1h1RmZFMnZpUV9vaTlvdThLZDFuV2R0SThjeU4xQ2lHNVRFMHVPR1E3ZUktTXU4amdwbzBKb2RleTNYMG1BQjRLYzRQMWtRWTJEMldhbGR1OTcyRkM3QjhBWW00Y1hIYXZkdHVpaE9fSk5TWTh5cXl2UmNTakplWE9WSFAtYVA2SFhEbmNoMFRRM1hPSG5VLXg3bERNQks3S0lkZTlieUJFT0tMRTliUDg?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2026-12-30T17:19:26Z"
+      "last": "2026-12-30T18:52:50Z"
     }
   ]
 }
