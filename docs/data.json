@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:13:42Z",
+  "generated_at": "2026-12-30T17:18:42Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNdGRPVzQxa2JnLTRTQWJzMEZ0c19sTmVaZWdDR29OSEVwaFVWLVlPR08xWno2Tjh0dVl1UUdURWRlNG1pcjZwOEg1MDRfTlhIaV94N1ZHeXluVENrb3RoVW4wNXJTci1mTEVqY19Va0E5YWx0eTJBNnZNV2l6Qko0a2lwM1J6cGF0T0E2NGduYXdjdjFWcEF0M3JGaW80M2VTdGh5SEszMjNySE8wYmp6MlBsb3BZNFdKVE9BNHRrQ0d2a0NnRFdWQ2pOMTE2SjhleHFuWTYwQV9HTDQzcXN5X0xOWER5TlJfU2ZyakFhU0Z5MmFNSzlTMzJweXI2TmEwN0R6TzhMazQ2RzRoTEliTFl2WjNSd2J3bl83WXpoRTBEdFZWcldvNFd3VThqdXU1QVJXeTJzNDRrWGNnY29yam9TYnpyZ1BEZkF3cFhfNXpVX09xQVBYcHBFNzF3OVJlc183ODlMMnpNeXJaZ2NjZ2VGcWdZNERHWGlWc0FhR2VxTlF4Z29GVWczQjRGSmY0MEE?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNNDNOVnl4N1F2QkdlTGRnVmpiWUtzd3lOSDRzOFpiM2dMVnE1M0lzOWFBMzY0aGsxalZvVGhaYXYxYjYyY2RRRWZ5MGQxUEtvMGRqbkV2U2FQaXY0a09SMEJaV205OEVxdWlZYWhTbVJwdzY3YkpUZFFUZnJwUXl0ZDUzZVo4QW5uVnRLTEd1dXVsMHZJR0JMWkJVekRBZFN2eTh0RWlhYmVpQ0ppcEZvMnFjSUVBd1JVWm1VbDVvdXI0SUl2V0o3R2lyYmFUVngtMHB1NGt2X3NsQVFGN1M0aHM0cXZxcHNYLXh0VnJKMkd4ekJtenJfUGtvbzU5dlBqUDJFTFJGTGVRcUxOMk5ETmgwWFlobXdURjVEU3ZXYlMyTlhRdHR4TjRzal9rTVgySDBYQmpyek83UDhkbnAzcjFlV25RMzQzMGRCQUVxSDdzTlVZTnp0UGpHOFJBNGtkdHVjTU9NUllqWEw2QTk0NjQ1OXRoZmdXM1BhVlRB?oc=5"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.813,
           35.865
         ]
-      ]
+      ],
+      "last": "2026-12-30T17:17:55Z"
     },
     {
       "id": "taalabaya-jalala-2026-12-30T1708",
@@ -49,6 +54,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNdGRPVzQxa2JnLTRTQWJzMEZ0c19sTmVaZWdDR29OSEVwaFVWLVlPR08xWno2Tjh0dVl1UUdURWRlNG1pcjZwOEg1MDRfTlhIaV94N1ZHeXluVENrb3RoVW4wNXJTci1mTEVqY19Va0E5YWx0eTJBNnZNV2l6Qko0a2lwM1J6cGF0T0E2NGduYXdjdjFWcEF0M3JGaW80M2VTdGh5SEszMjNySE8wYmp6MlBsb3BZNFdKVE9BNHRrQ0d2a0NnRFdWQ2pOMTE2SjhleHFuWTYwQV9HTDQzcXN5X0xOWER5TlJfU2ZyakFhU0Z5MmFNSzlTMzJweXI2TmEwN0R6TzhMazQ2RzRoTEliTFl2WjNSd2J3bl83WXpoRTBEdFZWcldvNFd3VThqdXU1QVJXeTJzNDRrWGNnY29yam9TYnpyZ1BEZkF3cFhfNXpVX09xQVBYcHBFNzF3OVJlc183ODlMMnpNeXJaZ2NjZ2VGcWdZNERHWGlWc0FhR2VxTlF4Z29GVWczQjRGSmY0MEE?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNNDNOVnl4N1F2QkdlTGRnVmpiWUtzd3lOSDRzOFpiM2dMVnE1M0lzOWFBMzY0aGsxalZvVGhaYXYxYjYyY2RRRWZ5MGQxUEtvMGRqbkV2U2FQaXY0a09SMEJaV205OEVxdWlZYWhTbVJwdzY3YkpUZFFUZnJwUXl0ZDUzZVo4QW5uVnRLTEd1dXVsMHZJR0JMWkJVekRBZFN2eTh0RWlhYmVpQ0ppcEZvMnFjSUVBd1JVWm1VbDVvdXI0SUl2V0o3R2lyYmFUVngtMHB1NGt2X3NsQVFGN1M0aHM0cXZxcHNYLXh0VnJKMkd4ekJtenJfUGtvbzU5dlBqUDJFTFJGTGVRcUxOMk5ETmgwWFlobXdURjVEU3ZXYlMyTlhRdHR4TjRzal9rTVgySDBYQmpyek83UDhkbnAzcjFlV25RMzQzMGRCQUVxSDdzTlVZTnp0UGpHOFJBNGtkdHVjTU9NUllqWEw2QTk0NjQ1OXRoZmdXM1BhVlRB?oc=5"
         }
       ],
       "path": [
@@ -60,7 +69,8 @@
           33.818,
           35.89
         ]
-      ]
+      ],
+      "last": "2026-12-30T17:17:55Z"
     }
   ]
 }
