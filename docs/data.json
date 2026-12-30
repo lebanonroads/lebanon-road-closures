@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-30T10:13:26Z",
+  "generated_at": "2026-12-30T10:23:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-30T1021",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T10:21:20Z",
+      "note": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
+      "note_ar": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205317"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    },
+    {
+      "id": "bechara-el-khoury-2026-12-30T1021",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T10:21:20Z",
+      "note": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
+      "note_ar": "قطع طريق الرينغ وبشارة الخوري وسليم سلام",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205317"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ]
+    },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-30T1012",
       "spot": "Salim Salam road and tunnel",
@@ -19,6 +83,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210978"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205317"
         }
       ],
       "path": [
@@ -34,7 +102,8 @@
           33.877,
           35.488
         ]
-      ]
+      ],
+      "last": "2026-12-30T10:21:20Z"
     },
     {
       "id": "karantina-al-daoura-road-traffic-2026-12-30T0934",
