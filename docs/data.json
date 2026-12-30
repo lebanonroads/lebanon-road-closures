@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:33:26Z",
+  "generated_at": "2026-12-30T11:38:26Z",
   "window_hours": 12,
   "entries": [
     {
@@ -138,41 +138,6 @@
           35.5075
         ]
       ]
-    },
-    {
-      "id": "karantina-al-daoura-road-traffic-2026-12-30T0934",
-      "spot": "Karantina - Al Daoura road#traffic",
-      "name": "Karantina - Al Daoura road",
-      "name_ar": "الكرنتينا - الدورة",
-      "area": "",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "between towns",
-      "t": "2026-12-30T09:34:58Z",
-      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولاً إلى الزلقا - https://www.akhbaralyawm.com/. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولاً إلى الزلقا  https://www.akhbaralyawm.com/",
-      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولاً إلى الزلقا - https://www.akhbaralyawm.com/. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الكرنتينا باتجاه الدورة وصولاً إلى الزلقا  https://www.akhbaralyawm.com/",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMixAVBVV95cUxQSGVQa3dyMXFhQkRfMlNuT0dSb0ktRV81WFFTdWoycjl1bHEwU2t5RHRhT1UzOGRuejhBYWhjS0VtM3J6XzBCTG1ZVXZqSFlUMWdKVTRrRnVNbUlsR0g0eFp1TWVManF6c2tlWWdwMmllOFB4QmVxeHJHTldxSUt3RHdFVjIwUnZuSGxkT1drR0ZUdW5jWXRZUS15R3I3cmdWYzlfaGJqb1B2dktvWTRrdXhpYWtfR19UMTMwZ1p3T0RqU3NiNzJQaGU0QWxNWEJEYmxqREpKd20yRVdwZmpMcDB0VXpvY2tBb1dzVUtYNnRyTGNYczd6S0ZVRmtNTUVZb3RxMy1Oajc0UVhRLWhmY1RpaHYtVTBUemlmQ290c0Q2TVZGei1pQ3hHa3VFdEdySElqMEJXMF9QT3VRVVpnMUNlSGpVZllJVmxhUGdaZk9LOWl1dGYtTFppQnh2MVM3LVg5WUZNVllZNmJRX09IUWxIVVRhSEVQYktMUy1mcDdmZVU2Zks4enktWXI0c0ZXTzlTRHNVaGV1OFFRWVQ5bmg4VHViZkRMNk5LMUhCRVZvd2thTWt2bEhWMFNCVy1meHIxSnNjdml3T200bjBnbUZFNjJzbFp1X1FHYlRhc0s3ZktKeEM4NFN2UDctbjNiUGZleXhoNVI4N1B5QWVXRXk0Q3RQWlZPdHMyZnVkOTkyNVhMM09IOXVYWUtvNWRpYkktaUlaYXYtQWl1NGJ5MTlsT3lhYWRhQjdzdzhURXl4cnRoYWR1eWdyaGREV1dhSTFnclBwRU55SEtESjZuTGM4N2FQNVg2RFVZbDd3dEtST2ZHeEtiT0xhZWVaeEZtd2ZMVWFmM1RsdGRpcm00TUtLWnZQWFlQcTI5V29oeHIzajNCam54YS1uTUhlS0hDam0teDVGdWJsRkNnVWtNV3BMMTA?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aMXZNWGRCR25oYjFwS3JienFtRmxTOHBUYXNIR2x5Y0ROZ0tzRVpILTZ2MXdGdEVNTmtuWEVsOHloeXZDX2UzdTNHUQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.89984,
-          35.53218
-        ],
-        [
-          33.89282,
-          35.5507
-        ]
-      ],
-      "last": "2026-12-30T09:37:18Z"
     }
   ]
 }
