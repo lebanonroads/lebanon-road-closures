@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-30T20:08:59Z",
+  "generated_at": "2026-12-30T20:29:00Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "zahle-karak-2026-12-30T1849",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T18:49:39Z",
+      "note": "التحكم المروري: طريق ترشيش – زحلة مقطوعة أمام جميع المركبات بسبب الجليد - Lebanon Debate. التحكم المروري: طريق ترشيش – زحلة مقطوعة أمام جميع المركبات بسبب الجليد  Lebanon Debate",
+      "note_ar": "التحكم المروري: طريق ترشيش – زحلة مقطوعة أمام جميع المركبات بسبب الجليد - Lebanon Debate. التحكم المروري: طريق ترشيش – زحلة مقطوعة أمام جميع المركبات بسبب الجليد  Lebanon Debate",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQQlFrZDlBYzhsd01VNktrYWlBT2JQdENnTkV5QUhEcDZWTlduX1FSaFpiajFwOVpfWXJIa25KdlN4ejJ5NWhla1Q2WlR6YzlQd0Nsdi1CWnk3R0tDaUFWMGFEVTZWZlVkbU5XQ0N1TDBhMGE4STVETkVnbGpHN3R4WDMySmNGZDhpcVRnZGVuVm9SbzRRTnIwNGZxMkh5RE9neFVyVDhZUDc3Z1hjdldLLTAtS1doeC16UVFNVzlJSDJ3TFJlZmctY1VNNEhCU1E0VEVMdGlSV19ZNGhySnhZME9IWTRJNDZNUjkwWWM4MFNjVEtkV25ROWQ0Y1VzQUtYTDd5VnFHM2tGR2xIRWo0b3JXOE5LTlZKcDdRMFhVOEVoVms4alZoU1NCWV8xTlQtSnBfVUhWcnFTUEJlV0ZITDVjNXJkVmhtQmJzbnJQbzFHTFBndUs4YTIwdFlIdGYxWGFWN2lrOTk1TExlZXJJSUk3ZTBRLWtyRTRYRlhfTW82ellvMHZ5cGdFeFJaRmp5OEc4MFA1R1NhY1F1QVlQTGI0U0JhcC1vOHhyYktzamFic0I3MUZUVHZRVmw0Q1lRamNieFV5ZjhqbW9OcWFjY0Q4YU5XWGFKd0RCbmYyUFl6bWpKWU5OM2FucXZLV2RUbUJ5aWlaa3VLcjVyTzQ1bUVzZ3dla19mYkdaNVpXMzF0VmhpMEozeE5YSjQtS2VBUmdkQzhaNDVmcDRRRTNlRi1nSDJsZw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ]
+    }
+  ]
 }
