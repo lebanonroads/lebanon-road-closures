@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-30T10:38:26Z",
+  "generated_at": "2026-12-30T10:53:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "martyrs-square-2026-12-30T1049",
+      "spot": "Martyrs' Square",
+      "name": "Martyrs' Square",
+      "name_ar": "ساحة الشهداء",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T10:49:59Z",
+      "note": "🚨قطع مداخل الصيفي من جهة ساحة الشهــ.ـداء",
+      "note_ar": "🚨قطع مداخل الصيفي من جهة ساحة الشهــ.ـداء",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210986"
+        }
+      ],
+      "path": [
+        [
+          33.896,
+          35.507
+        ],
+        [
+          33.8935,
+          35.5075
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-30T1021",
       "spot": "Ring Bridge (Fouad Chehab)",
