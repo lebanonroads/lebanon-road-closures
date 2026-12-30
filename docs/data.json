@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-30T19:24:00Z",
+  "generated_at": "2026-12-30T19:34:00Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "zahle-karak-2026-12-30T1920",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T19:20:54Z",
+      "note": "طريق ترشيش- زحلة مقطوعة أمام جميع المركبات حاليًا بسبب تكوّن طبقة من الجليد - Elnashra. طريق ترشيش- زحلة مقطوعة أمام جميع المركبات حاليًا بسبب تكوّن طبقة من الجليد  Elnashra",
+      "note_ar": "طريق ترشيش- زحلة مقطوعة أمام جميع المركبات حاليًا بسبب تكوّن طبقة من الجليد - Elnashra. طريق ترشيش- زحلة مقطوعة أمام جميع المركبات حاليًا بسبب تكوّن طبقة من الجليد  Elnashra",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPX2N0Mi00QXZyVllCSWlIQ3JlcE42ZEF2OEg4LTc5LXlNNVAwbUVfTy1ZWmlEd3NfRTFiYU9zV2tIdVdjSDg4MVFqSFVQWFNLY296NklNVTBVdmJseWNHcWp4ZDJEVUxad1F0YWZ4em5rVTk4OXhmS1hqdE45Um9ZVDRUV1ljZ1ZGc2FqdFN6Y2JIRDVyUlY1cDVnWGhUMmV3SGpWMnZKdk1hdWktblRlNVpfVURsT2IyYkRQRy1xLXJzejdPRWR2OEllcmNxbFNybmVOenRnTDc0bG9ZZFFLTkFjV2kxd2JJRXBzNzRoczROakw1dmh0V0I5d1BhT2JYcjBnOTJNaDNlZTNLbG56T2dBRTU1ak9VT1k4WkJQUXpzUWt4bUJCR1lOQ1I5RzVjMHZuVGtobktqXzFwSTVvRVZRdGdidXBWV1JsNnl2cklCdXo4UGE0c0o1RlUzWDhMTG8zd2dQZHRkdWhCZ01xaGRHcHRHUm5aTFFQX3QxcUlKcGtxcE9hZ3dnR2JLb09TRmNoNThnUkVJVXFmUnYtSlRvOU1XYjI2Snc?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ]
+    },
     {
       "id": "taalabaya-jalala-2026-12-30T1905",
       "spot": "Taalabaya / Jalala",
