@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-30T09:53:26Z",
+  "generated_at": "2026-12-30T10:13:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "salim-salam-road-and-tunnel-2026-12-30T1012",
+      "spot": "Salim Salam road and tunnel",
+      "name": "Salim Salam road and tunnel",
+      "name_ar": "سليم سلام",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T10:12:25Z",
+      "note": "*قطع طريق سليم سلام الان*",
+      "note_ar": "*قطع طريق سليم سلام الان*",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210978"
+        }
+      ],
+      "path": [
+        [
+          33.893,
+          35.493
+        ],
+        [
+          33.884,
+          35.4905
+        ],
+        [
+          33.877,
+          35.488
+        ]
+      ]
+    },
     {
       "id": "karantina-al-daoura-road-traffic-2026-12-30T0934",
       "spot": "Karantina - Al Daoura road#traffic",
