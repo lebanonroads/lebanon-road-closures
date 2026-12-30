@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-30T12:33:26Z",
+  "generated_at": "2026-12-30T12:43:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "corniche-al-mazraa-traffic-2026-12-30T1240",
+      "spot": "Corniche al-Mazraa#traffic",
+      "name": "Corniche al-Mazraa",
+      "name_ar": "كورنيش المزرعة",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2026-12-30T12:40:48Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على طريق كورنيش المزرعة بالاتجاهين - برس بي. التحكم المروري: حركة المرور كثيفة على طريق كورنيش المزرعة بالاتجاهين  برس بي",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على طريق كورنيش المزرعة بالاتجاهين - برس بي. التحكم المروري: حركة المرور كثيفة على طريق كورنيش المزرعة بالاتجاهين  برس بي",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPUGtXUnk4emVWZ1JCamgxVHYtSW1ETXpZZ3hHTDRSVTZkYTVOeXdROVJSUlpwU2RXajZFSEFya25kQUlKWHUyNjRYVHFyT19FS2NrNFpOclphMDhkLVg5OWRveC0yOENRYjdEYzBBRGJNczJBeDFpbE04VUZHUWRVQ3JxemcyN3RYd1VGRHdxN2thaXktX0FGdUhHcmhrSExaa1psdlBadmtMTDg1dDhHdmtpWVhKR2RGVmFWbXNqdEx4ZVdSMXg0cEJoOWhWQlZfVmhHZ0Q4U0hRN29BWmo5X2oxNUY0VURVOHdRdzhKbUVFbGVERGJ0cmxJdmlzeUtkYk1ha1ZRT2lMb3o2ejhBMGtpQzczdHctcG1rY09WRFZYREFBQjhmZEExbDlhWEljT05pMDV0MVFZMDNRb0dEZlVXek1wRlEtejVJNDlmckpjWXhBUWpMNnFQOHlHRUgtbWtpMkhxSGdiaDVHSWh2R05XdlhiM04wUi1WNS1uVml1R1JGbE1GMUF4MGctR2NHempBRHA1Zy1CRUZPMl9BNVBLZllrMUFPRGM3Ukp3VXVJMkF2V19fd3JMdWpyVWdVZG9TZEdPLXBFMF9aOWFqc0sxb1Y0RGVkX2VyeEg3a19vVGo5bmRJellPMmg0VWJOWVljM2NtRnNaVlU2T0JvMVZ3ZGg5TG1XUy1RalVZTHM4UE1jYl9sVExMWWlVckZvVk5GakhQbDVpa2pDa2fSAV5BVV95cUxOU1RVWXo4b2o3WlZUdFNQMzE3Vlo4VkdyYW5jUWZZbmxETEpaWHFBTUNIZlZIZFloRmJfZmdoa3plWlU4WWRscVNtZFNfeDRVSk5NVXZHVC1Nd0dQS0hB?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.883,
+          35.49
+        ],
+        [
+          33.8805,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "martyrs-square-2026-12-30T1049",
       "spot": "Martyrs' Square",
