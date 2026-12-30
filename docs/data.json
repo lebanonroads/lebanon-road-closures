@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-30T18:52:49Z",
-      "note": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
-      "note_ar": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
+      "note": "Traffic control: the Chtaura road at the Jalala junction has reopened.",
+      "note_ar": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا.",
       "sources": [
         {
           "name": "Google News",
@@ -40,88 +40,6 @@
         ]
       ],
       "last": "2026-12-30T19:14:05Z"
-    },
-    {
-      "id": "taalabaya-jalala-2026-12-30T1852",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا",
-      "area": "Bekaa",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T18:52:49Z",
-      "note": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
-      "note_ar": "التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير - VDL NEWS. التحكم المروري: إعادة فتح طريق شتورا عند مفرق جلالا أمام حركة السير  VDL NEWS",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sX01vMzQ1T252V0l5MXQ3cGlpNV94WDlfekwxcm13aG9sTDhPSUxMMjhza21nbFdSRXRNVjZReS1JSWtnb0hzMzVIVQ?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOMEtlenVXMVBad2h3MVExSEtUUWhxQTE1QnpwYWJGWmlnZmNGSXZhR0RMQnJ3NGt6eFgwQUNwWUNKVzQ2QUZmYkdYNEJ5UGZudVpXS2ZhQjZDcVZFeUlpUXdzckY2N1dKcXZkQWZUZm1wbmZTTXNvRDV3TFh0aEZ5OVN6VUR2UmZGQzRwMnFHN1Mwam5HZ3N1bTlWWThmdmFtTDliR3Q2cmVFLXVfa1ZtcnJjS2FsY3RKNmVOTGFucDlyWmNBeVRnRGpLQ0Q0N19yYVBEZFdycG1xbGw5MW5sOGNac2dvUW5pWGlYLVdUR0ZNNFBTVF91Zlp6c2ZBWWYzeVlhVzJDNVhjaXZyVzRYZjhkMUtwWFMtb1I3djI3ZE0zbTRKa2VMcmRRRzhVYmxXd3BvcFNGUmZXLXVoMXBmWGNKUm1aOUpzUnN3QjZBUm44RDVmWDBNb205N05haUtzYVN3NExGdmlDY2RFUkFjRF81M3JOeWxTOHpOMXRaa05ZZ0hJSEQxRGNkSHpHekI5QlZud3JyMjBRLVVkdE44SW03eTlHMG4yRHJacWtfTXpzWHh0Skp6WUtoY1lPTmFYSFJjZ2R6SXNFbWJjRUpvTldNWXYtMHR4VURfZUY0MWIxellYOTNxcm9iT2g4MHVkSmhaU2EyQ0VkLVd3ZUE?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QM0swamFDX01yeTByendLRUVkWUJuVGhJVnN1SzBDOWlLSzU2QmstNDkxaW1RR3NiNUI0?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.813,
-          35.865
-        ],
-        [
-          33.818,
-          35.89
-        ]
-      ],
-      "last": "2026-12-30T19:14:05Z"
-    },
-    {
-      "id": "zahle-karak-2026-12-30T1841",
-      "spot": "Zahle / Karak",
-      "name": "Zahle / Karak",
-      "name_ar": "زحلة",
-      "area": "Bekaa",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-30T18:41:18Z",
-      "note": "التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد - LBCI Lebanon. التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد  LBCI Lebanon",
-      "note_ar": "التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد - LBCI Lebanon. التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد  LBCI Lebanon",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQYUwyOXZScHE5T0V1MkxxZEJQTWRXRFlpYks2X0x5OE1RYWxKcDVhNmpJV1ZBaTdxZnR6aFl6QlZXNWw2b2gzVXU2Vjg0Z2MxdVQ2aEFnM0Fkdnp0eWpXbDBCWUgzZkxPbTdTUUJucUxrdnctOWFWd0ZDdEg2UlNvOGhhNjlobjUzajRucVI0MDIxbWNnaVVWUmZacUc5Vks4bTE2Qmc2MlpPaE9WcnFtVkFWNXAtZnpuOTY4aHlRa3ZqTWxHa0N5bmVybk9ITE5ITDlTbmpoVkE5Uy1OTjhzNTFudDFIQnREbTlDUm52c2dEb09EQVN2ZnAtMnBvLWdBemZkR09kVmFTRTBfcUlPLXR0QzVvaldBWFRaRnJLTS1ZMXB1OW8tNTBYdVVVOWd4a3FmcEllUElSN3J0ZkxDMXh3Ymp0SktDLUkxY2xWUm5RTHVDcDJfNFRTLTJlSExJZkpsUHNIb0gwZzA5NUNyVzJoaWtRUHZXaEpmUDhmTmVQN0N1M1hfWVZoaEhZS196My1vSVZESFNaMjhramJOVXozQnpUZXdTTVVaa01GSzgydkhZMUFjNHc2dEJhUW03NDRZOGpVZmRmTDhsb3ZWU0JuWmhVMThkbU1rZk9oNnlWaG5tcDBWeEEyLVNRR1B3YWVob3lKbHBBNFRRT29mWmk2b1R3MlU3NjBKWFRIUzRicmRXcWJkN0RHc3ZFTFozZ3pWcFdIZDh2cWl2cXNvOWpMS2d6d1lSN2I0Q0g3Wi1XRkIzaEpv?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPWHhLRUZ6aEZDakdqZzRxU0FVc1VCdTdlaXk3U3dIdUZPM0EydVVFUEVsQTktTlFnQ2hUY09VeDlrb3Vmd0NjSWpGZHBxcnc4Vkhiek5qOGdLWmswZENDUVBhaTh3YnVxcTR1aGU4RjAzaVg3S3hXOHA4bllrakQwMkl5ZncxblJ5RmhFS2U1TzlGOThuX3VROVNWWGw0dDZvTkw3YnVqYjVHWGNMcDM2eGlwOHMzc0xCMjRSeHpaNWlVcVRQZTVwREgta2hiWTZ2ZnpzbjJmNllFUlBmTHFYd2RRa3otNFVlQVY2Uldkb2FBX09FakNrQlU0V0VXWTR3M0NGalF0Y3o3dnZ0MEpheFJ3TEstdXhveGphM3NNNXA3SS1VWUV0ejZqUGtTZTY3NUhJNjhxUTMtbUpBbTducmRMQlZ1V1V2TDk0VW02emlSWENqajZpN3hBaHJ5ckcwS3RpQkk1c1NVY19CbEpTWVI1WklvRlV2cnNjYUtqRVVfd2twR3VGdTZMQjZPcTgzeElSUDJLblNjXzNlN3NocXpGdnVDeUticzVqSWtaaUoyaWx5MXRFZXl6UHRmUjZGWDFRMHl5UDZBT2R2M21YNjhUUjdGWmJkNFBzWUU4ZFdGMHpmTEd3NlpxWjBBdEFrQkg4aC0xYUg1SmFiZWdESUp1LThmYmRTZ2FGVnV5elJZTTg5Rks0ZUs2enlPR0hoNko3aUNVZGFONzlLdmViWFRUS21aYXYyS21CcE9TN2lVbC1DU1JUY3E3MWhqa0RRNl83eEpBUlpPVXczX1hVRThxenZDbkU?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zMnZJSHVPMl8xVllZLVIwNUJNU2tXS0Z4UTh3T2hES1VIX1Q3NEF3Z0I3eXM5UC1VZE9XRGhGekhVNGFhSllXWVlnMA?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxOMW5IZGxacmlseTJDSFlpNzZfaGNFYmxvaGtMSm1LUERKQWJHUlF2U29SWFprTTl2UTdjVmQwaXkwcS0tWG9GZUNERWthbDM5US1kWmxmOVdDX0M1akQ1bEh0bDlOd0xjRmZ1UnRpbVZZTVZJeEo5VlppMWtJOGhuLXgzcnQ4UERBaDBmcDFfVkViaDZyU2d5d3pNdmtvakt3ZmJsaUNyRjl1N0h1RlRrV3kzRUUtRXNpQUEyblNzTHNSTllYQ0F3NDZpVHVmZXNOUVdBR1prS285allhNDJnTDloSkQxYkR3bGtJdE5SajJtcW5zSVE0MTd4S0VsTFg2SllrT2RVVFZLNk5kM1A4MG5oT3hqWTZ4YlRMam9iWE5vWVpjYXk2MWRoS21jTURSbjZmZmFvajQ2dVBpb3FGeGgxQ0kzd0FKYzZrSHlPYmlBcUdac043TVpDOExrRW56d1RfTzlCbVpydlQ3bG5hLTJVc1l2UjlDWGJWeDJOVUYzRF9lYWFaRVV0cVF6V0xIckd1WXZTVFpCN1pKNFlhcUZOSUdVb25mTXpHdEZaZnFiOC1DdTU0Sk83aDZNMmFrWXYtX0VodlNRRklYMjNwR1FMaVdIZTg1ZzZDNzJJRmdJUUNudXBuMS1mdUcwUFY0RUhEZ2I2WGhzQlp5d3loYWZzWEV6ZGIxeXNIaUdSTW9MSWZaTlJwOWNSNVRiQzVBam1rLXBRY1JCaWhOM0ROTTJINmZKd2xtdTBRanFzRFc4RHoyYlpmN0Vhb1JlUVg4Zi04V3ZMZjJVN2VMcHM1ckUzaVZ4SzIzem1obmdHS1A5YmdyUjUzSkZmeU5xTzVheFdGZC00WkdPaUNwQkNXdWpVYlQtTUdPSEpRMEZhN250d1AwMUlPV1Jn?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.835,
-          35.895
-        ],
-        [
-          33.855,
-          35.91
-        ]
-      ],
-      "last": "2026-12-30T19:04:59Z"
     }
   ]
 }
