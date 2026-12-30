@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:28:27Z",
+  "generated_at": "2026-12-30T10:38:26Z",
   "window_hours": 12,
   "entries": [
     {
@@ -23,6 +23,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210980"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210983"
         }
       ],
       "path": [
@@ -39,7 +43,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-30T10:24:53Z"
+      "last": "2026-12-30T10:35:22Z"
     },
     {
       "id": "bechara-el-khoury-2026-12-30T1021",
@@ -62,6 +66,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210981"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210983"
         }
       ],
       "path": [
@@ -74,7 +82,7 @@
           35.509
         ]
       ],
-      "last": "2026-12-30T10:25:09Z"
+      "last": "2026-12-30T10:35:22Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-30T1012",
@@ -101,6 +109,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/210979"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/210983"
         }
       ],
       "path": [
@@ -117,7 +129,7 @@
           35.488
         ]
       ],
-      "last": "2026-12-30T10:24:41Z",
+      "last": "2026-12-30T10:35:22Z",
       "photo": {
         "src": "photos/nabatiehchannel-210979.jpg",
         "url": "https://t.me/nabatiehchannel/210979"
