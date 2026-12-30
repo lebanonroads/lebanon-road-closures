@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:58:08Z",
+  "generated_at": "2026-12-30T06:03:08Z",
   "window_hours": 12,
   "entries": [
     {
@@ -31,40 +31,6 @@
           35.91
         ]
       ]
-    },
-    {
-      "id": "grand-serail-riad-al-solh-2026-12-29T2351",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-29T23:51:00Z",
-      "note": "ليلة جديدة من التوتر في بيروت.. قطع طرق ورصاص يصيب زجاج السراي الحكومي من قبل عناصر ومناصري حزب الله - جريدة اللواء. ليلة جديدة من التوتر في بيروت.. قطع طرق ورصاص يصيب زجاج السراي الحكومي من قبل عناصر ومناصري حزب الله  جريدة اللواء",
-      "note_ar": "ليلة جديدة من التوتر في بيروت.. قطع طرق ورصاص يصيب زجاج السراي الحكومي من قبل عناصر ومناصري حزب الله - جريدة اللواء. ليلة جديدة من التوتر في بيروت.. قطع طرق ورصاص يصيب زجاج السراي الحكومي من قبل عناصر ومناصري حزب الله  جريدة اللواء",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMizgZBVV95cUxQU3NCVk1oYW1rWlRZTjlGTXpsd2FPYmhDRi1XbWUzOVlkTkxqTkZGcGRlNWRGaVMyeFhLdTByNGhmcVFDNk1HRkoxUnZ5NVlqYThtckN0V1VLTlIyblA0NW9qd0VYOFZEa3hYN3NaaHhfZGhOUFNQZkJSS3dJcDRYdUJtZVE5RERyOEtKOGhxLTF0LUlNTzZhQlZyNDZZeXdQajVSTU53bDh6aFZ0enRGU00tUnJwN1VkVEZnSlMxTEh0ZDdqZk50amNSMndTWTZHSzRVVWtmTmpkOF9MY1FBZE12Nnp5bUl1dTFFSFQxcThMRUFhUU5UWDBvQW1CemJFbnZDTGVjRTlvakZJVkhKV3JHZGpyajU3eWNEdE1pZzdzdGVMdHYyWEpHNTJpbmtpMjlOc1BIeUhsd09hR0lhWjVtNjMzSElTUkoyejZDMGJQdnh6R0FMMGp6UFNtXzZidEVpQmZvbTNFQmptVEdzQ0ltYllzR1JaT2dPSFQ3QTY5bk1MQ0xXOWZaNXg2UXFkdzYtTDVOcUhPRGV4YWNHV09jOUtwSDhCZnBaeVluRmZFejVxMVN4U3ozdFhTZXRQSVRQX0UwWXJMeTZ2bC1pdllBODVzU3dVVzBXVzVMM1doMnpUZmdrTHltZ2lFb29qaWhST1JMaGhjTm1OR0IzR0VMcHJfbXRTeFVGWEhJQUhiNm1hVkR6UjBCTlE0Mm93MGVabmhFdFQ4TW5JOTZOQkNzTHctSHhDbVd1elBpMHNlanMzRU4zeUZNNXBkMjlrTGdHWElyMXN3c3JqUVF1UmNrV1hsZGwwc3RwSGtxSjFhQmNYd3ZYOS1GdjliYzBzbUx3YUhmazdjeVhnYk1CVnVvcjVOYmRQSWN3YmJ6cHlTakNJMUQ2ZGVBc1VvLWI1NDlTbnFDb0RyWjZINjNyaTJPT3licmZBM1lWLWtpeVZmYjlYN0V4Y1huT0dZaklneG5vSUZZT1QySDB0bnZLaWxMSVRod0IyM2tjN0lYS2RYSEc2Ui1vbFo0d09XMEctZHQ4Q0xZS0NFZk5OQkI5cWc5ZVMwY2pwcWEzcXhNSXUySDMxSXp2eTF6UWZtTl9PNXhPOEM4Y2lBUy1naHc?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ],
-      "checked": "2026-12-30T05:03:08Z",
-      "checks": 1,
-      "since": "2026-12-30T05:03:08Z",
-      "traffic_check": "none"
     }
   ]
 }
