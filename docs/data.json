@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-30T18:38:42Z",
+  "generated_at": "2026-12-30T18:43:42Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "zahle-karak-2026-12-30T1841",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T18:41:18Z",
+      "note": "التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد - LBCI Lebanon. التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد  LBCI Lebanon",
+      "note_ar": "التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد - LBCI Lebanon. التحكم المروري: طريق ترشيش - زحلة مقطوعة امام كل المركبات حالياً بسبب تكون طبقة من الجليد  LBCI Lebanon",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQYUwyOXZScHE5T0V1MkxxZEJQTWRXRFlpYks2X0x5OE1RYWxKcDVhNmpJV1ZBaTdxZnR6aFl6QlZXNWw2b2gzVXU2Vjg0Z2MxdVQ2aEFnM0Fkdnp0eWpXbDBCWUgzZkxPbTdTUUJucUxrdnctOWFWd0ZDdEg2UlNvOGhhNjlobjUzajRucVI0MDIxbWNnaVVWUmZacUc5Vks4bTE2Qmc2MlpPaE9WcnFtVkFWNXAtZnpuOTY4aHlRa3ZqTWxHa0N5bmVybk9ITE5ITDlTbmpoVkE5Uy1OTjhzNTFudDFIQnREbTlDUm52c2dEb09EQVN2ZnAtMnBvLWdBemZkR09kVmFTRTBfcUlPLXR0QzVvaldBWFRaRnJLTS1ZMXB1OW8tNTBYdVVVOWd4a3FmcEllUElSN3J0ZkxDMXh3Ymp0SktDLUkxY2xWUm5RTHVDcDJfNFRTLTJlSExJZkpsUHNIb0gwZzA5NUNyVzJoaWtRUHZXaEpmUDhmTmVQN0N1M1hfWVZoaEhZS196My1vSVZESFNaMjhramJOVXozQnpUZXdTTVVaa01GSzgydkhZMUFjNHc2dEJhUW03NDRZOGpVZmRmTDhsb3ZWU0JuWmhVMThkbU1rZk9oNnlWaG5tcDBWeEEyLVNRR1B3YWVob3lKbHBBNFRRT29mWmk2b1R3MlU3NjBKWFRIUzRicmRXcWJkN0RHc3ZFTFozZ3pWcFdIZDh2cWl2cXNvOWpMS2d6d1lSN2I0Q0g3Wi1XRkIzaEpv?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ]
+    },
     {
       "id": "chtaura-2026-12-30T1708",
       "spot": "Chtaura",
