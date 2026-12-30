@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:08:42Z",
+  "generated_at": "2026-12-30T19:14:00Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sX01vMzQ1T252V0l5MXQ3cGlpNV94WDlfekwxcm13aG9sTDhPSUxMMjhza21nbFdSRXRNVjZReS1JSWtnb0hzMzVIVQ?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOMEtlenVXMVBad2h3MVExSEtUUWhxQTE1QnpwYWJGWmlnZmNGSXZhR0RMQnJ3NGt6eFgwQUNwWUNKVzQ2QUZmYkdYNEJ5UGZudVpXS2ZhQjZDcVZFeUlpUXdzckY2N1dKcXZkQWZUZm1wbmZTTXNvRDV3TFh0aEZ5OVN6VUR2UmZGQzRwMnFHN1Mwam5HZ3N1bTlWWThmdmFtTDliR3Q2cmVFLXVfa1ZtcnJjS2FsY3RKNmVOTGFucDlyWmNBeVRnRGpLQ0Q0N19yYVBEZFdycG1xbGw5MW5sOGNac2dvUW5pWGlYLVdUR0ZNNFBTVF91Zlp6c2ZBWWYzeVlhVzJDNVhjaXZyVzRYZjhkMUtwWFMtb1I3djI3ZE0zbTRKa2VMcmRRRzhVYmxXd3BvcFNGUmZXLXVoMXBmWGNKUm1aOUpzUnN3QjZBUm44RDVmWDBNb205N05haUtzYVN3NExGdmlDY2RFUkFjRF81M3JOeWxTOHpOMXRaa05ZZ0hJSEQxRGNkSHpHekI5QlZud3JyMjBRLVVkdE44SW03eTlHMG4yRHJacWtfTXpzWHh0Skp6WUtoY1lPTmFYSFJjZ2R6SXNFbWJjRUpvTldNWXYtMHR4VURfZUY0MWIxellYOTNxcm9iT2g4MHVkSmhaU2EyQ0VkLVd3ZUE?oc=5"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.813,
           35.865
         ]
-      ]
+      ],
+      "last": "2026-12-30T18:58:52Z"
     },
     {
       "id": "taalabaya-jalala-2026-12-30T1852",
@@ -49,6 +54,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sX01vMzQ1T252V0l5MXQ3cGlpNV94WDlfekwxcm13aG9sTDhPSUxMMjhza21nbFdSRXRNVjZReS1JSWtnb0hzMzVIVQ?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOMEtlenVXMVBad2h3MVExSEtUUWhxQTE1QnpwYWJGWmlnZmNGSXZhR0RMQnJ3NGt6eFgwQUNwWUNKVzQ2QUZmYkdYNEJ5UGZudVpXS2ZhQjZDcVZFeUlpUXdzckY2N1dKcXZkQWZUZm1wbmZTTXNvRDV3TFh0aEZ5OVN6VUR2UmZGQzRwMnFHN1Mwam5HZ3N1bTlWWThmdmFtTDliR3Q2cmVFLXVfa1ZtcnJjS2FsY3RKNmVOTGFucDlyWmNBeVRnRGpLQ0Q0N19yYVBEZFdycG1xbGw5MW5sOGNac2dvUW5pWGlYLVdUR0ZNNFBTVF91Zlp6c2ZBWWYzeVlhVzJDNVhjaXZyVzRYZjhkMUtwWFMtb1I3djI3ZE0zbTRKa2VMcmRRRzhVYmxXd3BvcFNGUmZXLXVoMXBmWGNKUm1aOUpzUnN3QjZBUm44RDVmWDBNb205N05haUtzYVN3NExGdmlDY2RFUkFjRF81M3JOeWxTOHpOMXRaa05ZZ0hJSEQxRGNkSHpHekI5QlZud3JyMjBRLVVkdE44SW03eTlHMG4yRHJacWtfTXpzWHh0Skp6WUtoY1lPTmFYSFJjZ2R6SXNFbWJjRUpvTldNWXYtMHR4VURfZUY0MWIxellYOTNxcm9iT2g4MHVkSmhaU2EyQ0VkLVd3ZUE?oc=5"
         }
       ],
       "path": [
@@ -60,7 +69,8 @@
           33.818,
           35.89
         ]
-      ]
+      ],
+      "last": "2026-12-30T18:58:52Z"
     },
     {
       "id": "zahle-karak-2026-12-30T1841",
