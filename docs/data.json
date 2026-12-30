@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-30T19:18:59Z",
+  "generated_at": "2026-12-30T19:24:00Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "taalabaya-jalala-2026-12-30T1905",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-30T19:05:54Z",
+      "note": "التحكم المروري: إعادة فتح السير على طريق ⁧شتورا⁩ عند مفرق ⁧جلالا⁩ - برس بي. التحكم المروري: إعادة فتح السير على طريق ⁧شتورا⁩ عند مفرق ⁧جلالا⁩  برس بي",
+      "note_ar": "التحكم المروري: إعادة فتح السير على طريق ⁧شتورا⁩ عند مفرق ⁧جلالا⁩ - برس بي. التحكم المروري: إعادة فتح السير على طريق ⁧شتورا⁩ عند مفرق ⁧جلالا⁩  برس بي",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNelZXUVE4dzVldDZ6MjBuSU14OUJvQS1naXFOVUQ0VlNSNlJ4ZjRGdmhFYkd0VW8wTmJ6eF9ET1FEOXpNVDA4WHNBbHZnam1UR19QVUE5UEcxZ3RSVGc3clNYaHNfVkM1VzZqbFBJY25SSHRXbEFrcGFLd1dPV0ZxZkY4WGdnSkFGeHEtZWZqVTVXVHczeXJWc3UyTS13a1RjUUxXblNGS0tnckxGLXVKMGI5MDJfTlllVS1GZVFhY2lyLWNSazlwNGh2NnB2cnFRdFEzSzRiSy1ab3dsbkhyV250b20wS3l1WmpCRHg2QnZLb2gtVzFOTkw2S2R5VkdTYjFKOEVURFMzN2NEYWxfblY3Z3FhUGRnR3ZYbURNX3VKWW0zVlhBZndDbkxoR2xEMlJUcWcxMG55bXBmcnU5MHZ6bkpRbVpmN0hWSXJoaVE0aXg5WW83OHYxY192ZUc1SFZLemdnbUJJYmJLeklXNF9WN1F1T1RiZkkxaXN6RjVQMGc2NFg3VmhUVkFHdGRBZjEyOU1tWHZUVmc3R25aalg1NV9MTzZ6UlZDUWRocERjc2FyZ1ViLW4wVFRsWDY3S3pNYWhFdG9yYlJsdU1SNnJyUUxBUGNMUlB1bUU2Tk9Cc3dzVWN1U0paZWRscEJROGRaRkV6TllxZ09BZWxV0gFeQVVfeXFMTWhqTFYxRTJ1M1UtclhfOGlxZVp5WnVJUHdUNjcxUVNvWk5GMGhMSHIxMTNCYjBBN1VkdUZJR3FiRlpzRlVMcnI3LXQ1WGh2R19XeFM5VW8yY2RFSmVFdw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ]
+    },
     {
       "id": "chtaura-2026-12-30T1852",
       "spot": "Chtaura",
@@ -27,6 +57,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QM0swamFDX01yeTByendLRUVkWUJuVGhJVnN1SzBDOWlLSzU2QmstNDkxaW1RR3NiNUI0?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNelZXUVE4dzVldDZ6MjBuSU14OUJvQS1naXFOVUQ0VlNSNlJ4ZjRGdmhFYkd0VW8wTmJ6eF9ET1FEOXpNVDA4WHNBbHZnam1UR19QVUE5UEcxZ3RSVGc3clNYaHNfVkM1VzZqbFBJY25SSHRXbEFrcGFLd1dPV0ZxZkY4WGdnSkFGeHEtZWZqVTVXVHczeXJWc3UyTS13a1RjUUxXblNGS0tnckxGLXVKMGI5MDJfTlllVS1GZVFhY2lyLWNSazlwNGh2NnB2cnFRdFEzSzRiSy1ab3dsbkhyV250b20wS3l1WmpCRHg2QnZLb2gtVzFOTkw2S2R5VkdTYjFKOEVURFMzN2NEYWxfblY3Z3FhUGRnR3ZYbURNX3VKWW0zVlhBZndDbkxoR2xEMlJUcWcxMG55bXBmcnU5MHZ6bkpRbVpmN0hWSXJoaVE0aXg5WW83OHYxY192ZUc1SFZLemdnbUJJYmJLeklXNF9WN1F1T1RiZkkxaXN6RjVQMGc2NFg3VmhUVkFHdGRBZjEyOU1tWHZUVmc3R25aalg1NV9MTzZ6UlZDUWRocERjc2FyZ1ViLW4wVFRsWDY3S3pNYWhFdG9yYlJsdU1SNnJyUUxBUGNMUlB1bUU2Tk9Cc3dzVWN1U0paZWRscEJROGRaRkV6TllxZ09BZWxV0gFeQVVfeXFMTWhqTFYxRTJ1M1UtclhfOGlxZVp5WnVJUHdUNjcxUVNvWk5GMGhMSHIxMTNCYjBBN1VkdUZJR3FiRlpzRlVMcnI3LXQ1WGh2R19XeFM5VW8yY2RFSmVFdw?oc=5"
         }
       ],
       "path": [
