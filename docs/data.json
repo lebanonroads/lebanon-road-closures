@@ -3,41 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "dahr-el-baydar-2026-12-31T0615",
-      "spot": "Dahr el-Baydar",
-      "name": "Dahr el-Baydar",
-      "name_ar": "ضهر البيدر",
-      "area": "Mount Lebanon",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T06:15:08Z",
-      "note": "التحكم المروري: طريق ضهر البيدر سالكة أمام جميع السيارات حالياً - الديار. التحكم المروري: طريق ضهر البيدر سالكة أمام جميع السيارات حالياً  الديار",
-      "note_ar": "التحكم المروري: طريق ضهر البيدر سالكة أمام جميع السيارات حالياً - الديار. التحكم المروري: طريق ضهر البيدر سالكة أمام جميع السيارات حالياً  الديار",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQQkVUaGVOYXhoTUVkZGVXcUd2THZIYWV2dndMQUZvT2k4cHlIRms5bm9mSFRoSUYzRWM3eWVQQ0dkSzAzenJTcUpfcy0xNUV6azdiam9PU1lOcjdJd281ZGJXWHZpU1NBemVBUjRHZ1FmREowcGlYYTJnaUZ1emE3aFpxajNzMk1JckRGdHE4UU1JTjhnclV1LWoyTTlGbURnN0s0eVl0eXNPQldXTTBuUVRkLUtIN1N5UzN1cG5kS3U1eTdYVVlzV29zTlZ3Z3hfd3kwdmVmUGlOT1lKeUR5V01CbHg1eEh4dWNQTUhYdE1hVDNVY25jSldranYydWtYTERRaG5tNXpfRXBDWkM0dnFHeUtaOXJKVDgxd0xrcGVsRzV0QWgwWmpqTEJPQ21ZVUJFS2ZDRk13djZBQ0dZLUR4Tl9oWVcxcXJtbnVjV2c0RXRPbDQzc1BXVF94d0RCUDh0V2pRNV9BQnF3X1JKTkhYMzltZzJNUVRLZzJ3a0VqTGZQQXdKbklFZUdONGlKcWhiQUJjWlJSWVhTcU0yMnhLOThQOVpTVXVtODJka0FqX20xUWU2UHJ0Wnkzcmxhdi1ZMS1rR0g3LUZhUlBHWlFqUDZnSWg3RUxydnFubTVlQksxbzY2RWE2eFZDQnoyWXdJTjJxU24?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQSEhhZmVKR0xwWHZLdHEyMklKbVRDZXV2NUw3Wlpwd3ZKcVJVQ1dxSlR4MF94dnBGcVM0NzdEZy05VG1obVIyWm9YQko5Smh2QXZnVllzQTlVRlRKVFpwRmFHdlZhYXRrNHpDYy1hc3R1akxUR0ZqbE5pYWc0NWdQYmc3cmNTSFZCWWplRThkMXZpNXpvTktyZWFza3I1RmpsN3N2R0VJUFBJc0dwT3RoS0ZncV9mR05BNHp4RVV0QWJ6VWh3ZjFYWk9zYVZldkFIRzI3WHllV0k1WEhTM0Y5dDhXZWNjYkhQeHU4UE1lcmNYTTcwWjZJcU5uYUpnUlU0ZU5odjZLSklEVlZlekxuWm55X3ZxbEVYc3F6X2dIYWlrVFB5SFcxY181bDQ2aXNBUVMwYXlOZGlTOVlsU2l6amNId0cyS3NPbVhlT3hENnBKbjNIZFBZLW9sNXpyTi1aZDdJNC1hVXVmOUszc3JVWnRsamRDbkNKSGs4aUlVZktBTHV3X0NfaE9DUTYxcl9IQUdfeVFJQ1FKWmNn?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8,
-          35.76
-        ],
-        [
-          33.803,
-          35.78
-        ]
-      ],
-      "last": "2026-12-31T06:15:34Z"
-    },
-    {
       "id": "banks-street-2026-12-31T0506",
       "spot": "Banks Street (Downtown)",
       "name": "Banks Street (Downtown)",
