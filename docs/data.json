@@ -1,50 +1,7 @@
 {
-  "generated_at": "2026-12-31T05:04:18Z",
+  "generated_at": "2026-12-31T05:34:18Z",
   "window_hours": 12,
   "entries": [
-    {
-      "id": "hamra-st-central-bank-2026-12-31T0500",
-      "spot": "Hamra St / Central Bank",
-      "name": "Hamra St / Central Bank",
-      "name_ar": "شارع الحمرا - مصرف لبنان",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T05:00:00Z",
-      "last": "2026-12-31T05:06:00Z",
-      "note": "Protesters have cut Hamra Street at the Central Bank and all roads leading to it.",
-      "note_ar": "المحتجون يقطعون شارع الحمرا أمام مصرف لبنان وجميع الطرقات المؤدية إليه.",
-      "sources": [
-        {
-          "name": "Lebanon Debate",
-          "url": "https://t.me/lebanondebate/313281"
-        },
-        {
-          "name": "Bint Jbeil News",
-          "url": "https://t.me/bintjbeilnews/205405"
-        },
-        {
-          "name": "MTV Lebanon",
-          "url": "https://t.me/MTVLebanonNews/356919"
-        }
-      ],
-      "path": [
-        [
-          33.89539,
-          35.48438
-        ],
-        [
-          33.89529,
-          35.48761
-        ],
-        [
-          33.8952,
-          35.4893
-        ]
-      ]
-    },
     {
       "id": "banks-street-2026-12-31T0506",
       "spot": "Banks Street (Downtown)",
@@ -81,6 +38,68 @@
         [
           33.89612,
           35.50288
+        ]
+      ]
+    },
+    {
+      "id": "aresco-palace-junction-2026-12-31T0506",
+      "spot": "Aresco Palace junction (Hamra)",
+      "name": "Aresco Palace junction (Hamra)",
+      "name_ar": "تقاطع ارسكو بالاس",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T05:06:00Z",
+      "last": "2026-12-31T05:06:00Z",
+      "note": "The Aresco Palace junction near the Central Bank is closed.",
+      "note_ar": "تقاطع ارسكو بالاس قرب مصرف لبنان مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News",
+          "url": "https://t.me/bintjbeilnews/205405"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.4885
+        ],
+        [
+          33.8953,
+          35.4888
+        ]
+      ]
+    },
+    {
+      "id": "wardieh-station-junction-2026-12-31T0506",
+      "spot": "Wardieh station junction (Hamra)",
+      "name": "Wardieh station junction (Hamra)",
+      "name_ar": "تقاطع محطة الوردية",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T05:06:00Z",
+      "last": "2026-12-31T05:06:00Z",
+      "note": "The Wardieh station junction in Hamra is closed.",
+      "note_ar": "تقاطع محطة الوردية في الحمرا مقطوع.",
+      "sources": [
+        {
+          "name": "Bint Jbeil News",
+          "url": "https://t.me/bintjbeilnews/205405"
+        }
+      ],
+      "path": [
+        [
+          33.8959,
+          35.4866
+        ],
+        [
+          33.895,
+          35.4868
         ]
       ]
     },
@@ -155,64 +174,45 @@
       ]
     },
     {
-      "id": "aresco-palace-junction-2026-12-31T0506",
-      "spot": "Aresco Palace junction (Hamra)",
-      "name": "Aresco Palace junction (Hamra)",
-      "name_ar": "تقاطع ارسكو بالاس",
+      "id": "hamra-st-central-bank-2026-12-31T0500",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "شارع الحمرا - مصرف لبنان",
       "area": "Beirut",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T05:06:00Z",
+      "t": "2026-12-31T05:00:00Z",
       "last": "2026-12-31T05:06:00Z",
-      "note": "The Aresco Palace junction near the Central Bank is closed.",
-      "note_ar": "تقاطع ارسكو بالاس قرب مصرف لبنان مقطوع.",
+      "note": "Protesters have cut Hamra Street at the Central Bank and all roads leading to it.",
+      "note_ar": "المحتجون يقطعون شارع الحمرا أمام مصرف لبنان وجميع الطرقات المؤدية إليه.",
       "sources": [
+        {
+          "name": "Lebanon Debate",
+          "url": "https://t.me/lebanondebate/313281"
+        },
         {
           "name": "Bint Jbeil News",
           "url": "https://t.me/bintjbeilnews/205405"
+        },
+        {
+          "name": "MTV Lebanon",
+          "url": "https://t.me/MTVLebanonNews/356919"
         }
       ],
       "path": [
         [
-          33.8962,
-          35.4885
+          33.89539,
+          35.48438
         ],
         [
-          33.8953,
-          35.4888
-        ]
-      ]
-    },
-    {
-      "id": "wardieh-station-junction-2026-12-31T0506",
-      "spot": "Wardieh station junction (Hamra)",
-      "name": "Wardieh station junction (Hamra)",
-      "name_ar": "تقاطع محطة الوردية",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:06:00Z",
-      "note": "The Wardieh station junction in Hamra is closed.",
-      "note_ar": "تقاطع محطة الوردية في الحمرا مقطوع.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News",
-          "url": "https://t.me/bintjbeilnews/205405"
-        }
-      ],
-      "path": [
-        [
-          33.8959,
-          35.4866
+          33.89529,
+          35.48761
         ],
         [
-          33.895,
-          35.4868
+          33.8952,
+          35.4893
         ]
       ]
     }
