@@ -3,71 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "beirut-place-33-897-35-477-2026-12-31T0736",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-31T07:36:53Z",
-      "note": "Placed at the town centre; the exact road is not known. لبنان.. أنصار \"حزب الله\" يقطعون عدة طرق في بيروت - الشرق. لبنان.. أنصار \"حزب الله\" يقطعون عدة طرق في بيروت  الشرق",
-      "note_ar": "لبنان.. أنصار \"حزب الله\" يقطعون عدة طرق في بيروت - الشرق. لبنان.. أنصار \"حزب الله\" يقطعون عدة طرق في بيروت  الشرق",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNTXZrNm5kN3NPWVF4cHV5dDFXLVRPVWRZOGloTEtiXzQ2VjlMZXdNU1FHaVFJdUd1cWJpYjVqZFNRdWNxcEZ4bk1lUHR4bWpQbFhDVlI2Q05JR3UzZjU5aEo1Tk1MQ3d0MWtPS2gxSGZUR3QySnViT1ZHOWxRb21kUjZyLTk5Z25KcHM1VVVTRnY2T1U2dXlWVXpnTHdrR1J5cDdUa0VSOVc3XzFQZVpCRDRBWTAtclJjUUZRY015R3lxaHU2SF8tcWliWXF5Z1ZwdGR6VG01QjJSb1VVcU5xVW1jVWhfcXFtWG12VnNYZ0JFNG5DdWVSUWNoTkR4Qy1VTFA0QmRlcEhEblBPdVA0Q3Z0NVBtR0tRN0VhWGxSSDQ3eWpXc0pGTHRaV05FSzYtWVVSN04zSWpLUVVWR2ZYVmFsWXVZVkdLUE5NQ212UDJudll4SThmVThsLWpYd2FsV0tPdmU5TVZvYXBjLU51SW9lY294TE0?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEN2X2lMWER0REwyOERpNjRYSGtCejhxeWluU0dmMEIwVjl6blJyNHJhZF96c1BIT1ZLN1hnYlJSNl9HREFma2YzbG94aFZVNng0emtGTi1tbTRudGFkTDR6YUlkYzNEYnFxa2lnYWkxdExjRGFQeXlKTi0ycl8walp1VDZTVUdKQnlDWUxxcENQOVBkUWw5SW85YnM0ZG91Z3ZUSWF5SQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "last": "2026-12-31T07:57:30Z"
-    },
-    {
-      "id": "grand-serail-riad-al-solh-2026-12-31T0730",
-      "spot": "Grand Serail / Riad al-Solh",
-      "name": "Grand Serail / Riad al-Solh",
-      "name_ar": "السراي",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T07:30:00Z",
-      "note": "الطرقات المقطوعة حتى الساعة\n• شارع الحمرا امام مصرف لبنان\nتقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف رياض الصلح\n\nجميع الطرقات المؤدية الى مصرف لبنان",
-      "note_ar": "الطرقات المقطوعة حتى الساعة\n• شارع الحمرا امام مصرف لبنان\nتقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف رياض الصلح\n\nجميع الطرقات المؤدية الى مصرف لبنان",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205410"
-        }
-      ],
-      "path": [
-        [
-          33.897,
-          35.501
-        ],
-        [
-          33.8955,
-          35.505
-        ]
-      ]
-    },
-    {
       "id": "banks-street-2026-12-31T0506",
       "spot": "Banks Street (Downtown)",
       "name": "Banks Street (Downtown)",
@@ -78,7 +13,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T07:30:00Z",
+      "last": "2026-12-31T07:52:00Z",
       "note": "Protesters have cut Banks Street at Riad al-Solh.",
       "note_ar": "المحتجون يقطعون شارع المصارف في رياض الصلح.",
       "sources": [
@@ -105,6 +40,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205410"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211074"
         }
       ],
       "path": [
@@ -129,7 +68,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T07:30:00Z",
+      "last": "2026-12-31T07:52:00Z",
       "note": "The Aresco Palace junction near the Central Bank is closed.",
       "note_ar": "تقاطع ارسكو بالاس قرب مصرف لبنان مقطوع.",
       "sources": [
@@ -152,6 +91,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205410"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211074"
         }
       ],
       "path": [
@@ -176,7 +119,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T07:30:00Z",
+      "last": "2026-12-31T07:52:00Z",
       "note": "The Wardieh station junction in Hamra is closed.",
       "note_ar": "تقاطع محطة الوردية في الحمرا مقطوع.",
       "sources": [
@@ -199,6 +142,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205410"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211074"
         }
       ],
       "path": [
@@ -301,7 +248,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:00:00Z",
-      "last": "2026-12-31T07:30:00Z",
+      "last": "2026-12-31T07:52:00Z",
       "note": "Protesters have cut Hamra Street from its main entrance (Hotel Etoile junction) to the Central Bank, and all roads leading to the bank.",
       "note_ar": "المحتجون يقطعون شارع الحمرا من مدخله الرئيسي (تقاطع فندق الإتوال) حتى مصرف لبنان وجميع الطرقات المؤدية إليه.",
       "sources": [
@@ -332,6 +279,18 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205410"
+        },
+        {
+          "name": "Lebanon Debate",
+          "url": "https://t.me/lebanondebate/313323"
+        },
+        {
+          "name": "MTV Lebanon",
+          "url": "https://t.me/MTVLebanonNews/356934"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211074"
         }
       ],
       "path": [
