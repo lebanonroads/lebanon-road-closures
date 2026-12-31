@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:50:27Z",
+  "generated_at": "2026-12-31T21:55:25Z",
   "window_hours": 12,
   "entries": [
     {
@@ -343,44 +343,6 @@
       "checked": "2026-12-31T21:50:27Z",
       "checks": 1,
       "since": "2026-12-31T21:50:27Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "airport-road-2026-12-31T1752",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T17:52:00Z",
-      "note": "Closed by protesters with rubble and burning tyres.",
-      "note_ar": "محتجون يقطعون طريق المطار بالردميات والإطارات المشتعلة.",
-      "sources": [
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356981"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ],
-      "checked": "2026-12-31T20:55:24Z",
-      "checks": 1,
-      "since": "2026-12-31T20:55:24Z",
       "traffic_check": "none"
     },
     {
