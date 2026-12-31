@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:10:27Z",
+  "generated_at": "2026-12-31T21:15:23Z",
   "window_hours": 12,
   "entries": [
     {
@@ -579,40 +579,6 @@
         ]
       ],
       "last": "2026-12-31T20:17:07Z"
-    },
-    {
-      "id": "spears-street-2026-12-31T1712",
-      "spot": "Spears Street",
-      "name": "Spears Street",
-      "name_ar": "شارع سبيرز",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T17:12:00Z",
-      "note": "Spears Street closed by protesters.",
-      "note_ar": "محتجون يقطعون شارع سبيرز.",
-      "sources": [
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356978"
-        }
-      ],
-      "path": [
-        [
-          33.89452,
-          35.49107
-        ],
-        [
-          33.89468,
-          35.49418
-        ]
-      ],
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
     },
     {
       "id": "bliss-street-hamra-2026-12-31T1702",
