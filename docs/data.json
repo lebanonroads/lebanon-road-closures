@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:59:35Z",
+  "generated_at": "2026-12-31T08:04:35Z",
   "window_hours": 12,
   "entries": [
     {
@@ -218,7 +218,7 @@
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -245,7 +245,11 @@
           33.8925,
           35.509
         ]
-      ]
+      ],
+      "checked": "2026-12-31T08:04:35Z",
+      "checks": 1,
+      "since": "2026-12-31T08:04:35Z",
+      "traffic_check": "none"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-31T0502",
@@ -253,7 +257,7 @@
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -280,7 +284,11 @@
           33.877,
           35.488
         ]
-      ]
+      ],
+      "checked": "2026-12-31T08:04:35Z",
+      "checks": 1,
+      "since": "2026-12-31T08:04:35Z",
+      "traffic_check": "none"
     },
     {
       "id": "hamra-st-central-bank-2026-12-31T0500",
