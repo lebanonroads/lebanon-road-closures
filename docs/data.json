@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:30:19Z",
+  "generated_at": "2026-12-31T19:45:18Z",
   "window_hours": 12,
   "entries": [
     {
@@ -29,48 +29,6 @@
         [
           33.813,
           35.492
-        ]
-      ]
-    },
-    {
-      "id": "phoenicia-tunnel-2026-12-31T1652",
-      "spot": "Phoenicia tunnel",
-      "name": "Phoenicia tunnel",
-      "name_ar": "نفق فينيسيا",
-      "area": "Beirut",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T18:41:00Z",
-      "note": "The army forced the road open around the Phoenicia hotel.",
-      "note_ar": "الجيش يفتح الطريق بالقوة في محيط فندق فينيسيا.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313516"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313481"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        }
-      ],
-      "path": [
-        [
-          33.9008,
-          35.4937
-        ],
-        [
-          33.9003,
-          35.4968
         ]
       ]
     },
