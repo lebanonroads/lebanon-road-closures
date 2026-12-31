@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:54:35Z",
+  "generated_at": "2026-12-31T07:59:35Z",
   "window_hours": 12,
   "entries": [
     {
@@ -19,6 +19,10 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNTXZrNm5kN3NPWVF4cHV5dDFXLVRPVWRZOGloTEtiXzQ2VjlMZXdNU1FHaVFJdUd1cWJpYjVqZFNRdWNxcEZ4bk1lUHR4bWpQbFhDVlI2Q05JR3UzZjU5aEo1Tk1MQ3d0MWtPS2gxSGZUR3QySnViT1ZHOWxRb21kUjZyLTk5Z25KcHM1VVVTRnY2T1U2dXlWVXpnTHdrR1J5cDdUa0VSOVc3XzFQZVpCRDRBWTAtclJjUUZRY015R3lxaHU2SF8tcWliWXF5Z1ZwdGR6VG01QjJSb1VVcU5xVW1jVWhfcXFtWG12VnNYZ0JFNG5DdWVSUWNoTkR4Qy1VTFA0QmRlcEhEblBPdVA0Q3Z0NVBtR0tRN0VhWGxSSDQ3eWpXc0pGTHRaV05FSzYtWVVSN04zSWpLUVVWR2ZYVmFsWXVZVkdLUE5NQ212UDJudll4SThmVThsLWpYd2FsV0tPdmU5TVZvYXBjLU51SW9lY294TE0?oc=5"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEN2X2lMWER0REwyOERpNjRYSGtCejhxeWluU0dmMEIwVjl6blJyNHJhZF96c1BIT1ZLN1hnYlJSNl9HREFma2YzbG94aFZVNng0emtGTi1tbTRudGFkTDR6YUlkYzNEYnFxa2lnYWkxdExjRGFQeXlKTi0ycl8walp1VDZTVUdKQnlDWUxxcENQOVBkUWw5SW85YnM0ZG91Z3ZUSWF5SQ?oc=5"
         }
       ],
       "path": [
@@ -30,7 +34,8 @@
           33.89472,
           35.47963
         ]
-      ]
+      ],
+      "last": "2026-12-31T07:57:30Z"
     },
     {
       "id": "grand-serail-riad-al-solh-2026-12-31T0730",
