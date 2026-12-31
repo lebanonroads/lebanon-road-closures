@@ -8,14 +8,22 @@
       "name": "Hamra St / Central Bank",
       "name_ar": "مصرف لبنان",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Hamra main street and its side streets closed by protesters.",
-      "note_ar": "محتجون يقطعون شارع الحمرا الرئيسي ومتفرعاته.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211109"
@@ -38,14 +46,22 @@
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Ring Bridge closed by protesters.",
-      "note_ar": "محتجون يقطعون جسر الرينغ.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
@@ -80,14 +96,22 @@
       "name": "Phoenicia tunnel",
       "name_ar": "نفق فينيسيا",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Phoenicia tunnel and the junction above it closed again, with skirmishes nearby.",
-      "note_ar": "قطع نفق فينيسيا والتقاطع أعلاه مجدداً مع مناوشات في المكان.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211109"
@@ -106,8 +130,7 @@
           33.9003,
           35.4968
         ]
-      ],
-      "last": "2026-12-31T20:21:09Z"
+      ]
     },
     {
       "id": "burj-al-murr-2026-12-31T2017",
@@ -115,14 +138,22 @@
       "name": "Burj al-Murr",
       "name_ar": "برج المر",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Burj al-Murr intersection closed by protesters.",
-      "note_ar": "محتجون يقطعون تقاطع برج المر.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
@@ -153,14 +184,22 @@
       "name": "Bechara el-Khoury",
       "name_ar": "بشارة الخوري",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Intersection closed by protesters, including the Sahyoun and Malieh junctions.",
-      "note_ar": "محتجون يقطعون تقاطع بشارة الخوري عند نزلة صهيون وطلعة المالية.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
@@ -191,14 +230,22 @@
       "name": "Hazmieh",
       "name_ar": "الحازمية",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Closed by protesters at the end of the Hazmieh bridge near Marjouha cafe.",
-      "note_ar": "محتجون يقطعون الطريق عند نهاية جسر الحازمية قرب مقهى مرجوحة.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211089"
@@ -233,14 +280,22 @@
       "name": "Galerie Semaan",
       "name_ar": "غاليري سمعان",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Intersection closed by protesters with burning tyres.",
-      "note_ar": "محتجون يقطعون تقاطع غاليري سمعان بالإطارات المشتعلة.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211089"
@@ -275,14 +330,22 @@
       "name": "Camille Chamoun Boulevard (Galerie Semaan)",
       "name_ar": "بوليفار كميل شمعون",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T20:17:07Z",
-      "note": "Boulevard closed by protesters near Kaakat Abou Arab.",
-      "note_ar": "محتجون يقطعون البوليفار قرب كعكة أبو عرب.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211089"
@@ -317,14 +380,22 @@
       "name": "Choueifat - Sahra road",
       "name_ar": "طريق الشويفات - الصحراء",
       "area": "Aley",
-      "status": "likely_open",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T18:46:00Z",
-      "note": "Choueifat - Sahra road closed near Al-Souki station.",
-      "note_ar": "قطع طريق الشويفات - الصحراء قرب محطة السوقي.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/313517"
@@ -339,11 +410,7 @@
           33.813,
           35.492
         ]
-      ],
-      "checked": "2026-12-31T21:50:27Z",
-      "checks": 1,
-      "since": "2026-12-31T21:50:27Z",
-      "traffic_check": "none"
+      ]
     },
     {
       "id": "saint-therese-hadath-2026-12-31T1736",
@@ -351,14 +418,22 @@
       "name": "Saint Therese (Hadath)",
       "name_ar": "السان تيريز (الحدث)",
       "area": "Baabda",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T17:36:00Z",
-      "note": "Hadath - Saint Therese road closed by protesters.",
-      "note_ar": "محتجون يقطعون طريق الحدث - السان تيريز.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/313497"
@@ -377,8 +452,7 @@
           33.841,
           35.523
         ]
-      ],
-      "last": "2026-12-31T20:17:07Z"
+      ]
     },
     {
       "id": "martyrs-square-2026-12-31T1713",
@@ -386,14 +460,22 @@
       "name": "Martyrs' Square",
       "name_ar": "ساحة الشهداء",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T17:13:23Z",
-      "note": "Closed by protesters from Saifi to Martyrs' Square and near the An-Nahar building.",
-      "note_ar": "محتجون يقطعون الطريق من الصيفي إلى ساحة الشهداء وقرب مبنى النهار.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
@@ -420,8 +502,7 @@
           33.8935,
           35.5075
         ]
-      ],
-      "last": "2026-12-31T20:17:07Z"
+      ]
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-31T1713",
@@ -429,14 +510,22 @@
       "name": "Salim Salam road and tunnel",
       "name_ar": "سليم سلام",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T17:13:23Z",
-      "note": "Salim Salam road closed by protesters.",
-      "note_ar": "محتجون يقطعون طريق سليم سلام.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
@@ -467,8 +556,7 @@
           33.877,
           35.488
         ]
-      ],
-      "last": "2026-12-31T20:17:07Z"
+      ]
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-31T1713",
@@ -476,14 +564,22 @@
       "name": "Assad Highway (Bir Hassan - airport)",
       "name_ar": "أوتوستراد الأسد",
       "area": "Beirut southern suburbs",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T17:13:23Z",
-      "note": "Closed opposite Al-Ahed stadium and near the Sports City stadium.",
-      "note_ar": "الطريق مقطوعة مقابل ملعب العهد وقرب ملعب المدينة الرياضية.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
@@ -514,8 +610,7 @@
           33.847,
           35.4925
         ]
-      ],
-      "last": "2026-12-31T20:17:07Z"
+      ]
     },
     {
       "id": "bliss-street-hamra-2026-12-31T1702",
@@ -523,14 +618,22 @@
       "name": "Bliss Street (Hamra)",
       "name_ar": "شارع بليس (الحمرا)",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T17:02:00Z",
-      "note": "Closed by protesters near AUB, with clashes with the army.",
-      "note_ar": "محتجون يقطعون شارع بليس قرب الجامعة الأميركية وسط مواجهات مع الجيش.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/313489"
@@ -557,8 +660,7 @@
           33.8987,
           35.4855
         ]
-      ],
-      "last": "2026-12-31T20:17:07Z"
+      ]
     },
     {
       "id": "tayouneh-roundabout-2026-12-31T1636",
@@ -566,14 +668,22 @@
       "name": "Tayouneh roundabout",
       "name_ar": "الطيونة",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T16:36:01Z",
-      "note": "Closed by protesters at Tayouneh roundabout toward Badaro.",
-      "note_ar": "محتجون يقطعون الطريق عند دوار الطيونة باتجاه بدارو.",
+      "t": "2026-12-31T21:29:39Z",
+      "note": "Reopened after protesters left the blockade points.",
+      "note_ar": "أعيد فتح الطريق بعد مغادرة المتظاهرين نقاط القطع.",
       "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211126"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205488"
+        },
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211093"
@@ -604,8 +714,7 @@
           33.861,
           35.515
         ]
-      ],
-      "last": "2026-12-31T20:17:07Z"
+      ]
     }
   ]
 }
