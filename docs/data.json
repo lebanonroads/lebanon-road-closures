@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-31T09:04:35Z",
+  "generated_at": "2026-12-31T09:14:35Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "zahle-karak-2026-12-31T0840",
+      "spot": "Zahle / Karak",
+      "name": "Zahle / Karak",
+      "name_ar": "زحلة",
+      "area": "Bekaa",
+      "status": "reopened",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T08:40:57Z",
+      "note": "طريق ترشيش- زحلة سالكة حاليًا وطريق العاقورة- حدث بعلبك سالكة حتى الخامسة عصرًا - Elnashra. طريق ترشيش- زحلة سالكة حاليًا وطريق العاقورة- حدث بعلبك سالكة حتى الخامسة عصرًا  Elnashra",
+      "note_ar": "طريق ترشيش- زحلة سالكة حاليًا وطريق العاقورة- حدث بعلبك سالكة حتى الخامسة عصرًا - Elnashra. طريق ترشيش- زحلة سالكة حاليًا وطريق العاقورة- حدث بعلبك سالكة حتى الخامسة عصرًا  Elnashra",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPWnBsd2hKUEV1M1VZWnVhLVhLRVN3NnF4aGwtWS1wZlZ0bnc4RGFCNEFhcUk5dGlqajBHQ25ON0FDWDJWamJrSFotRjRUeERmTTFtRmRpV0ZEZTdYaEtLMlNOai1Jd3gzazFnUGgxbFB3UU94bU9VSFFFWHgzTUZVOXFzM0MtQWhTU2Rza0ZNa0lsQjV6ZHp0SE44UDFxRXJ6RFZZWml4UlRjcWROTjE5OW02NWx6Z2JGcHQ4QWNMQWlORVdnYkM0QW9vdW5MSkljRVlIaEtBd05Ra0FDNnRsSDdIQTd2bVBkSnp0YXVVZ2h6VFZBaXFOY1NoTk9ITTl6ZEwxaHNkd28zcnh0cm5Kamg4dDJYdTQweVljdHF0dTZqUk8xNHVzMzA1S2ExMVczOHppUGdtU2VCUERwM1F0T2QzcmpMUnlFOXFuRVFCekFkdEs4VC1KY2FoOGVxNGQzLURSc0Zyc1JBa1FMQ1lVQ1o2dTZPc0wyUDNKNVBvU3I5TmlSLVRsc1FkelFtbk5tYnVqZURZT0VZOUZjTVZLWGFmRQ?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.835,
+          35.895
+        ],
+        [
+          33.855,
+          35.91
+        ]
+      ]
+    },
     {
       "id": "banks-street-2026-12-31T0506",
       "spot": "Banks Street (Downtown)",
