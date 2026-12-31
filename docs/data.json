@@ -3,32 +3,66 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "hamra-st-central-bank-2026-12-31T1735",
-      "spot": "Hamra St / Central Bank",
-      "name": "Hamra St / Central Bank",
-      "name_ar": "مصرف لبنان",
-      "area": "Beirut",
+      "id": "airport-road-2026-12-31T1752",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T17:35:27Z",
-      "note": "الإحتجاجات تابع.. وضعية الطرقات المقطوعة  • ⁠طريق الصيفي - ساحة الشهداء. • ⁠ساحة الش..هداء - قرب مبنى \"جريدة النهار.\" • ⁠طريق سليم سلام. • ⁠دوار الطيونة. • ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. • ⁠طريق أوتوستراد الأسد - مقابل ملعب العهد.…",
-      "note_ar": "الإحتجاجات تابع.. وضعية الطرقات المقطوعة  • ⁠طريق الصيفي - ساحة الشهداء. • ⁠ساحة الش..هداء - قرب مبنى \"جريدة النهار.\" • ⁠طريق سليم سلام. • ⁠دوار الطيونة. • ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. • ⁠طريق أوتوستراد الأسد - مقابل ملعب العهد.…",
+      "t": "2026-12-31T17:52:00Z",
+      "note": "Closed by protesters with rubble and burning tyres.",
+      "note_ar": "محتجون يقطعون طريق المطار بالردميات والإطارات المشتعلة.",
       "sources": [
         {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205467"
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356981"
         }
       ],
       "path": [
         [
-          33.8962,
-          35.479
+          33.864,
+          35.497
         ],
         [
-          33.8965,
-          35.4855
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
+        ]
+      ]
+    },
+    {
+      "id": "saint-therese-hadath-2026-12-31T1736",
+      "spot": "Saint Therese (Hadath)",
+      "name": "Saint Therese (Hadath)",
+      "name_ar": "السان تيريز (الحدث)",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T17:36:00Z",
+      "note": "Hadath - Saint Therese road closed by protesters.",
+      "note_ar": "محتجون يقطعون طريق الحدث - السان تيريز.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313497"
+        }
+      ],
+      "path": [
+        [
+          33.8445,
+          35.52
+        ],
+        [
+          33.841,
+          35.523
         ]
       ]
     },
@@ -39,7 +73,7 @@
       "name_ar": "ساحة الشهداء",
       "area": "Beirut",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T17:13:23Z",
@@ -53,6 +87,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205467"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356978"
         }
       ],
       "path": [
@@ -74,7 +112,7 @@
       "name_ar": "سليم سلام",
       "area": "Beirut",
       "status": "closed",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T17:13:23Z",
@@ -88,6 +126,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205467"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356978"
         }
       ],
       "path": [
@@ -248,6 +290,36 @@
         [
           33.88,
           35.509
+        ]
+      ]
+    },
+    {
+      "id": "spears-street-2026-12-31T1712",
+      "spot": "Spears Street",
+      "name": "Spears Street",
+      "name_ar": "شارع سبيرز",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T17:12:00Z",
+      "note": "Spears Street closed by protesters.",
+      "note_ar": "محتجون يقطعون شارع سبيرز.",
+      "sources": [
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356978"
+        }
+      ],
+      "path": [
+        [
+          33.89452,
+          35.49107
+        ],
+        [
+          33.89468,
+          35.49418
         ]
       ]
     },
