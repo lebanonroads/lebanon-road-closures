@@ -1,7 +1,319 @@
 {
-  "generated_at": "2026-12-31T20:15:19Z",
+  "generated_at": "2026-12-31T20:20:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hamra-street-road-33-895-35-488-2026-12-31T2017",
+      "spot": "Hamra Street|road@33.895,35.488",
+      "name": "Hamra Street",
+      "name_ar": "شارع الحمرا",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "road",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.89529,
+          35.48761
+        ],
+        [
+          33.89539,
+          35.48438
+        ],
+        [
+          33.89581,
+          35.48107
+        ],
+        [
+          33.89623,
+          35.47843
+        ]
+      ]
+    },
+    {
+      "id": "hamra-st-central-bank-2026-12-31T2017",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "مصرف لبنان",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.479
+        ],
+        [
+          33.8965,
+          35.4855
+        ]
+      ]
+    },
+    {
+      "id": "hadath-2026-12-31T2017",
+      "spot": "Hadath",
+      "name": "Hadath",
+      "name_ar": "الحدث",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.838,
+          35.53
+        ],
+        [
+          33.834,
+          35.535
+        ]
+      ]
+    },
+    {
+      "id": "ring-bridge-fouad-chehab-2026-12-31T2017",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    },
+    {
+      "id": "phoenicia-tunnel-2026-12-31T2017",
+      "spot": "Phoenicia tunnel",
+      "name": "Phoenicia tunnel",
+      "name_ar": "نفق فينيسيا",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.9008,
+          35.4937
+        ],
+        [
+          33.9003,
+          35.4968
+        ]
+      ]
+    },
+    {
+      "id": "burj-al-murr-2026-12-31T2017",
+      "spot": "Burj al-Murr",
+      "name": "Burj al-Murr",
+      "name_ar": "برج المر",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.8975,
+          35.495
+        ],
+        [
+          33.898,
+          35.5005
+        ]
+      ]
+    },
+    {
+      "id": "bechara-el-khoury-2026-12-31T2017",
+      "spot": "Bechara el-Khoury",
+      "name": "Bechara el-Khoury",
+      "name_ar": "بشارة الخوري",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.889,
+          35.506
+        ],
+        [
+          33.88,
+          35.509
+        ]
+      ]
+    },
+    {
+      "id": "hazmieh-2026-12-31T2017",
+      "spot": "Hazmieh",
+      "name": "Hazmieh",
+      "name_ar": "الحازمية",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.858,
+          35.537
+        ],
+        [
+          33.854,
+          35.544
+        ]
+      ]
+    },
+    {
+      "id": "galerie-semaan-2026-12-31T2017",
+      "spot": "Galerie Semaan",
+      "name": "Galerie Semaan",
+      "name_ar": "غاليري سمعان",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.524
+        ],
+        [
+          33.862,
+          35.529
+        ]
+      ]
+    },
+    {
+      "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-31T2017",
+      "spot": "Camille Chamoun Boulevard (Galerie Semaan)",
+      "name": "Camille Chamoun Boulevard (Galerie Semaan)",
+      "name_ar": "بوليفار كميل شمعون",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T20:17:07Z",
+      "note": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "note_ar": "*وضعية الطرقات المقطوعة*\n*الخميس 31-12-2026 🎉| تحديث الساعة 22:00*\n\n• ⁠شارع الحمرا الرئيس، ومتفرعاته.\n• ⁠طريق الصيفي - ساحة الشهداء.\n• ⁠ساحة الشهداء - قرب مبنى \"جريدة النهار.\"\n• ⁠طريق سليم سلام.\n• ⁠دوار الطيونة.\n• ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. (كر وفر)",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
+        }
+      ],
+      "path": [
+        [
+          33.8638,
+          35.5265
+        ],
+        [
+          33.85501,
+          35.52735
+        ]
+      ]
+    },
     {
       "id": "choueifat-sahra-road-2026-12-31T1846",
       "spot": "Choueifat - Sahra road",
@@ -83,6 +395,10 @@
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/313497"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
         }
       ],
       "path": [
@@ -94,7 +410,8 @@
           33.841,
           35.523
         ]
-      ]
+      ],
+      "last": "2026-12-31T20:17:07Z"
     },
     {
       "id": "martyrs-square-2026-12-31T1713",
@@ -121,6 +438,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/356978"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
         }
       ],
       "path": [
@@ -133,7 +454,7 @@
           35.5075
         ]
       ],
-      "last": "2026-12-31T17:35:27Z"
+      "last": "2026-12-31T20:17:07Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-31T1713",
@@ -160,6 +481,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/356978"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
         }
       ],
       "path": [
@@ -176,7 +501,7 @@
           35.488
         ]
       ],
-      "last": "2026-12-31T17:35:27Z"
+      "last": "2026-12-31T20:17:07Z"
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-31T1713",
@@ -203,6 +528,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205467"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
         }
       ],
       "path": [
@@ -215,125 +544,7 @@
           35.4925
         ]
       ],
-      "last": "2026-12-31T17:35:27Z"
-    },
-    {
-      "id": "ring-bridge-fouad-chehab-2026-12-31T1713",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T17:13:23Z",
-      "note": "Ring Bridge closed by protesters.",
-      "note_ar": "محتجون يقطعون جسر الرينغ.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "burj-al-murr-2026-12-31T1713",
-      "spot": "Burj al-Murr",
-      "name": "Burj al-Murr",
-      "name_ar": "برج المر",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T17:13:23Z",
-      "note": "Burj al-Murr intersection closed by protesters.",
-      "note_ar": "محتجون يقطعون تقاطع برج المر.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        }
-      ],
-      "path": [
-        [
-          33.8975,
-          35.495
-        ],
-        [
-          33.898,
-          35.5005
-        ]
-      ],
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "bechara-el-khoury-2026-12-31T1713",
-      "spot": "Bechara el-Khoury",
-      "name": "Bechara el-Khoury",
-      "name_ar": "بشارة الخوري",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T17:13:23Z",
-      "note": "Intersection closed by protesters, including the Sahyoun and Malieh junctions.",
-      "note_ar": "محتجون يقطعون تقاطع بشارة الخوري عند نزلة صهيون وطلعة المالية.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        }
-      ],
-      "path": [
-        [
-          33.889,
-          35.506
-        ],
-        [
-          33.88,
-          35.509
-        ]
-      ],
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
+      "last": "2026-12-31T20:17:07Z"
     },
     {
       "id": "spears-street-2026-12-31T1712",
@@ -394,6 +605,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205467"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
         }
       ],
       "path": [
@@ -406,7 +621,7 @@
           35.4855
         ]
       ],
-      "last": "2026-12-31T17:35:27Z"
+      "last": "2026-12-31T20:17:07Z"
     },
     {
       "id": "ain-el-mreisseh-2026-12-31T1658",
@@ -476,6 +691,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205467"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211109"
         }
       ],
       "path": [
@@ -488,174 +707,7 @@
           35.515
         ]
       ],
-      "last": "2026-12-31T17:35:27Z"
-    },
-    {
-      "id": "hadath-2026-12-31T1627",
-      "spot": "Hadath",
-      "name": "Hadath",
-      "name_ar": "الحدث",
-      "area": "Baabda",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:27:00Z",
-      "note": "Hadath - Hazmieh road closed by protesters.",
-      "note_ar": "محتجون يقطعون طريق الحدث - الحازمية.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211091"
-        }
-      ],
-      "path": [
-        [
-          33.838,
-          35.53
-        ],
-        [
-          33.834,
-          35.535
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-211091.jpg",
-        "url": "https://t.me/nabatiehchannel/211091"
-      },
-      "checked": "2026-12-31T19:30:19Z",
-      "checks": 1,
-      "since": "2026-12-31T19:30:19Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "hazmieh-2026-12-31T1621",
-      "spot": "Hazmieh",
-      "name": "Hazmieh",
-      "name_ar": "الحازمية",
-      "area": "Baabda",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:21:03Z",
-      "note": "Closed by protesters at the end of the Hazmieh bridge near Marjouha cafe.",
-      "note_ar": "محتجون يقطعون الطريق عند نهاية جسر الحازمية قرب مقهى مرجوحة.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211089"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205458"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        }
-      ],
-      "path": [
-        [
-          33.858,
-          35.537
-        ],
-        [
-          33.854,
-          35.544
-        ]
-      ],
-      "last": "2026-12-31T17:13:23Z",
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-31T1621",
-      "spot": "Camille Chamoun Boulevard (Galerie Semaan)",
-      "name": "Camille Chamoun Boulevard (Galerie Semaan)",
-      "name_ar": "بوليفار كميل شمعون",
-      "area": "Baabda",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:21:03Z",
-      "note": "Boulevard closed by protesters near Kaakat Abou Arab.",
-      "note_ar": "محتجون يقطعون البوليفار قرب كعكة أبو عرب.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211089"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205458"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        }
-      ],
-      "path": [
-        [
-          33.8638,
-          35.5265
-        ],
-        [
-          33.85501,
-          35.52735
-        ]
-      ],
-      "last": "2026-12-31T17:13:23Z",
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "galerie-semaan-2026-12-31T1621",
-      "spot": "Galerie Semaan",
-      "name": "Galerie Semaan",
-      "name_ar": "غاليري سمعان",
-      "area": "Baabda",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:21:03Z",
-      "note": "Intersection closed by protesters with burning tyres.",
-      "note_ar": "محتجون يقطعون تقاطع غاليري سمعان بالإطارات المشتعلة.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211089"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205458"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.524
-        ],
-        [
-          33.862,
-          35.529
-        ]
-      ],
-      "last": "2026-12-31T17:13:23Z",
-      "checked": "2026-12-31T20:15:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:15:19Z",
-      "traffic_check": "none"
+      "last": "2026-12-31T20:17:07Z"
     }
   ]
 }
