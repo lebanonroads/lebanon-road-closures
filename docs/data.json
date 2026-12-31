@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-31T17:14:52Z",
+  "generated_at": "2026-12-31T17:39:51Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hamra-st-central-bank-2026-12-31T1735",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "مصرف لبنان",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T17:35:27Z",
+      "note": "الإحتجاجات تابع.. وضعية الطرقات المقطوعة  • ⁠طريق الصيفي - ساحة الشهداء. • ⁠ساحة الش..هداء - قرب مبنى \"جريدة النهار.\" • ⁠طريق سليم سلام. • ⁠دوار الطيونة. • ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. • ⁠طريق أوتوستراد الأسد - مقابل ملعب العهد.…",
+      "note_ar": "الإحتجاجات تابع.. وضعية الطرقات المقطوعة  • ⁠طريق الصيفي - ساحة الشهداء. • ⁠ساحة الش..هداء - قرب مبنى \"جريدة النهار.\" • ⁠طريق سليم سلام. • ⁠دوار الطيونة. • ⁠طريق الحمرا - شارع بليس، قرب الجامعة الأميركية في بيروت. • ⁠طريق أوتوستراد الأسد - مقابل ملعب العهد.…",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205467"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.479
+        ],
+        [
+          33.8965,
+          35.4855
+        ]
+      ]
+    },
     {
       "id": "martyrs-square-2026-12-31T1713",
       "spot": "Martyrs' Square",
@@ -19,6 +49,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205467"
         }
       ],
       "path": [
@@ -30,7 +64,8 @@
           33.8935,
           35.5075
         ]
-      ]
+      ],
+      "last": "2026-12-31T17:35:27Z"
     },
     {
       "id": "salim-salam-road-and-tunnel-2026-12-31T1713",
@@ -49,6 +84,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205467"
         }
       ],
       "path": [
@@ -64,7 +103,8 @@
           33.877,
           35.488
         ]
-      ]
+      ],
+      "last": "2026-12-31T17:35:27Z"
     },
     {
       "id": "assad-highway-bir-hassan-airport-2026-12-31T1713",
@@ -87,6 +127,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/356978"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205467"
         }
       ],
       "path": [
@@ -98,7 +142,8 @@
           33.847,
           35.4925
         ]
-      ]
+      ],
+      "last": "2026-12-31T17:35:27Z"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-31T1713",
@@ -207,6 +252,119 @@
       ]
     },
     {
+      "id": "bliss-street-hamra-2026-12-31T1702",
+      "spot": "Bliss Street (Hamra)",
+      "name": "Bliss Street (Hamra)",
+      "name_ar": "شارع بليس (الحمرا)",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T17:02:00Z",
+      "note": "Hamra - Bliss Street road closed by protesters near AUB.",
+      "note_ar": "محتجون يقطعون طريق الحمرا - شارع بليس قرب الجامعة الأميركية.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313489"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205464"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205467"
+        }
+      ],
+      "path": [
+        [
+          33.8995,
+          35.4785
+        ],
+        [
+          33.8987,
+          35.4855
+        ]
+      ],
+      "last": "2026-12-31T17:35:27Z"
+    },
+    {
+      "id": "ain-el-mreisseh-2026-12-31T1658",
+      "spot": "Ain el-Mreisseh",
+      "name": "Ain el-Mreisseh",
+      "name_ar": "عين المريسة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:58:00Z",
+      "note": "Ain el-Mreisseh road closed by protesters toward the Phoenicia tunnel.",
+      "note_ar": "محتجون يقطعون طريق عين المريسة باتجاه نفق فينيسيا.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313485"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356977"
+        }
+      ],
+      "path": [
+        [
+          33.9012,
+          35.487
+        ],
+        [
+          33.9008,
+          35.4945
+        ]
+      ],
+      "last": "2026-12-31T17:07:00Z"
+    },
+    {
+      "id": "phoenicia-tunnel-2026-12-31T1652",
+      "spot": "Phoenicia tunnel",
+      "name": "Phoenicia tunnel",
+      "name_ar": "نفق فينيسيا",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:52:00Z",
+      "note": "Road at the Phoenicia tunnel closed by protesters.",
+      "note_ar": "محتجون يقطعون الطريق عند نفق فينيسيا.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313481"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/356977"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205464"
+        }
+      ],
+      "path": [
+        [
+          33.9008,
+          35.4937
+        ],
+        [
+          33.9003,
+          35.4968
+        ]
+      ],
+      "last": "2026-12-31T17:13:23Z"
+    },
+    {
       "id": "tayouneh-roundabout-2026-12-31T1636",
       "spot": "Tayouneh roundabout",
       "name": "Tayouneh roundabout",
@@ -231,6 +389,10 @@
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205464"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205467"
         }
       ],
       "path": [
@@ -243,7 +405,7 @@
           35.515
         ]
       ],
-      "last": "2026-12-31T17:13:23Z"
+      "last": "2026-12-31T17:35:27Z"
     },
     {
       "id": "hadath-2026-12-31T1627",
@@ -395,115 +557,6 @@
         ]
       ],
       "last": "2026-12-31T17:13:23Z"
-    },
-    {
-      "id": "bliss-street-hamra-2026-12-31T1702",
-      "spot": "Bliss Street (Hamra)",
-      "name": "Bliss Street (Hamra)",
-      "name_ar": "شارع بليس (الحمرا)",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T17:02:00Z",
-      "note": "Hamra - Bliss Street road closed by protesters near AUB.",
-      "note_ar": "محتجون يقطعون طريق الحمرا - شارع بليس قرب الجامعة الأميركية.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313489"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        }
-      ],
-      "path": [
-        [
-          33.8995,
-          35.4785
-        ],
-        [
-          33.8987,
-          35.4855
-        ]
-      ],
-      "last": "2026-12-31T17:13:23Z"
-    },
-    {
-      "id": "phoenicia-tunnel-2026-12-31T1652",
-      "spot": "Phoenicia tunnel",
-      "name": "Phoenicia tunnel",
-      "name_ar": "نفق فينيسيا",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:52:00Z",
-      "note": "Road at the Phoenicia tunnel closed by protesters.",
-      "note_ar": "محتجون يقطعون الطريق عند نفق فينيسيا.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313481"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205464"
-        }
-      ],
-      "path": [
-        [
-          33.9008,
-          35.4937
-        ],
-        [
-          33.9003,
-          35.4968
-        ]
-      ],
-      "last": "2026-12-31T17:13:23Z"
-    },
-    {
-      "id": "ain-el-mreisseh-2026-12-31T1658",
-      "spot": "Ain el-Mreisseh",
-      "name": "Ain el-Mreisseh",
-      "name_ar": "عين المريسة",
-      "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:58:00Z",
-      "note": "Ain el-Mreisseh road closed by protesters toward the Phoenicia tunnel.",
-      "note_ar": "محتجون يقطعون طريق عين المريسة باتجاه نفق فينيسيا.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313485"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        }
-      ],
-      "path": [
-        [
-          33.9012,
-          35.487
-        ],
-        [
-          33.9008,
-          35.4945
-        ]
-      ],
-      "last": "2026-12-31T17:07:00Z"
     }
   ]
 }
