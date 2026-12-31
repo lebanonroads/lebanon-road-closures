@@ -3,41 +3,6 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "hadath-place-34-002-36-027-2026-12-31T1127",
-      "spot": "Hadath|place@34.002,36.027",
-      "name": "Hadath",
-      "name_ar": "الحدث",
-      "area": "",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2026-12-31T11:27:19Z",
-      "note": "Placed at the town centre; the exact road is not known. \"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا بسبب تكوّن طبقة من الجليد - VDL NEWS. \"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا ",
-      "note_ar": "\"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا بسبب تكوّن طبقة من الجليد - VDL NEWS. \"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا ",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zLURaUzM3blJWaHk4Q0I0TGlvN2pjbm1PVVZ5bjVhdVZrbWZLVW1hRElPRWtUWFZ1SURQdjZIUFViejFTZlBoR0xGYw?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQUVhzeVlGOGxqLXZ4c3pvMXNfWkhrdWY3ODNuM243U2JuaDAzeE01WV9hSVdaTUhxVFdSaFpCRFlDdVpzQktDTHh2c25zOVpCQ2lBVXdqYUJrNV9uVVBSRG8xYm1XZ1NlSXlfV2w1NndDREpkVmg3VXJBd1BuZWF1VHY2YU5TTE1NRWgyVi1SX3Z3bERkV2VRX3hrSjl5X1pocmViTlpJWW9wY2JYUF9FQnFFaW1DY01tUlpKSzFESm82Nk8ybHdiZUpodG5QcW53cVFVSTRTTDl3U2ZEcmNNem9FQld4bEV1YU4zQ1F6MEV0MW1PMklXVVdxQk0yS19mMEFkMXctaEpQd1RlS2xYMkozWnJrZW9WRWxGbmJYM3E1V0dvUjlDdmZJYXVCeVFUSTVMTU1LZGtiX0h4VWlFSEtSdTk4ZFZneDFEYy1WbFI1RzRQSXFGZzdYc21uU0ZrUGQ5STNtVUdrVkZOeFQ0UDJVX3dNaHhtSHFsaXhUaHNobHp2XzBLdzdCMlRCOUU1bW5WN2RmanNtNzFUXzhGQ204RTNRUkJiakR6b2ljbGFHRUluVG9hbko2NXkxSERMUWdic2ZsN2ZLRmZYWXpOMFp5SW9zOS0wZGJERGN1dXJUeU5hVnBLYU85RHBDdkdFcFFUSmZLeWROU3JlMjE2VnN5dkowbFJTcG9sMHp3a05UNkhmdWdEZjBHQ21JTlVGSG9vV2F2VFVmQ0dvel9KRjJsNUliMjhHVXp1ZU5VRzlrajZ4S2NJWXRpNDVEX2theXpLODJOUE0yek9DYlJlZ1A5UXlWSE1kdkdHcEVUQ29QLTZy?oc=5"
-        }
-      ],
-      "path": [
-        [
-          34.00222,
-          36.02688
-        ],
-        [
-          33.99982,
-          36.02928
-        ]
-      ],
-      "last": "2026-12-31T11:38:15Z"
-    },
-    {
       "id": "dbayeh-antelias-road-traffic-2026-12-31T1118",
       "spot": "Dbayeh - Antelias road#traffic",
       "name": "Dbayeh - Antelias road",
@@ -48,8 +13,8 @@
       "cause": "Traffic",
       "precision": "between towns",
       "t": "2026-12-31T11:18:11Z",
-      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا - VDL NEWS. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا  VDL NEWS",
-      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا - VDL NEWS. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا  VDL NEWS",
+      "note": "Heavy traffic on the Dbayeh highway towards Antelias, as far as Zalka.",
+      "note_ar": "حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً إلى الزلقا.",
       "sources": [
         {
           "name": "Google News",
