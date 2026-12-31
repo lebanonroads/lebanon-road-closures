@@ -3,6 +3,36 @@
   "window_hours": 12,
   "entries": [
     {
+      "id": "choueifat-sahra-road-2026-12-31T1846",
+      "spot": "Choueifat - Sahra road",
+      "name": "Choueifat - Sahra road",
+      "name_ar": "طريق الشويفات - الصحراء",
+      "area": "Aley",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T18:46:00Z",
+      "note": "Choueifat - Sahra road closed near Al-Souki station.",
+      "note_ar": "قطع طريق الشويفات - الصحراء قرب محطة السوقي.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313517"
+        }
+      ],
+      "path": [
+        [
+          33.8155,
+          35.503
+        ],
+        [
+          33.813,
+          35.492
+        ]
+      ]
+    },
+    {
       "id": "airport-road-2026-12-31T1752",
       "spot": "Airport road",
       "name": "Airport road",
@@ -403,14 +433,18 @@
       "name": "Phoenicia tunnel",
       "name_ar": "نفق فينيسيا",
       "area": "Beirut",
-      "status": "closed",
-      "confirmed": true,
+      "status": "reopened",
+      "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2026-12-31T16:52:00Z",
-      "note": "Road at the Phoenicia tunnel closed by protesters.",
-      "note_ar": "محتجون يقطعون الطريق عند نفق فينيسيا.",
+      "t": "2026-12-31T18:41:00Z",
+      "note": "The army forced the road open around the Phoenicia hotel.",
+      "note_ar": "الجيش يفتح الطريق بالقوة في محيط فندق فينيسيا.",
       "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313516"
+        },
         {
           "name": "Lebanon Debate (Telegram)",
           "url": "https://t.me/lebanondebate/313481"
@@ -433,8 +467,7 @@
           33.9003,
           35.4968
         ]
-      ],
-      "last": "2026-12-31T17:13:23Z"
+      ]
     },
     {
       "id": "tayouneh-roundabout-2026-12-31T1636",
