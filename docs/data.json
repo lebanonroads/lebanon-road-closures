@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:10:19Z",
+  "generated_at": "2026-12-31T20:15:19Z",
   "window_hours": 12,
   "entries": [
     {
@@ -223,7 +223,7 @@
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -253,7 +253,11 @@
           33.8925,
           35.509
         ]
-      ]
+      ],
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "burj-al-murr-2026-12-31T1713",
@@ -261,7 +265,7 @@
       "name": "Burj al-Murr",
       "name_ar": "برج المر",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -287,7 +291,11 @@
           33.898,
           35.5005
         ]
-      ]
+      ],
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "bechara-el-khoury-2026-12-31T1713",
@@ -295,7 +303,7 @@
       "name": "Bechara el-Khoury",
       "name_ar": "بشارة الخوري",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -321,7 +329,11 @@
           33.88,
           35.509
         ]
-      ]
+      ],
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "spears-street-2026-12-31T1712",
@@ -329,7 +341,7 @@
       "name": "Spears Street",
       "name_ar": "شارع سبيرز",
       "area": "Beirut",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -351,7 +363,11 @@
           33.89468,
           35.49418
         ]
-      ]
+      ],
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "bliss-street-hamra-2026-12-31T1702",
@@ -518,7 +534,7 @@
       "name": "Hazmieh",
       "name_ar": "الحازمية",
       "area": "Baabda",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -549,7 +565,11 @@
           35.544
         ]
       ],
-      "last": "2026-12-31T17:13:23Z"
+      "last": "2026-12-31T17:13:23Z",
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-31T1621",
@@ -557,7 +577,7 @@
       "name": "Camille Chamoun Boulevard (Galerie Semaan)",
       "name_ar": "بوليفار كميل شمعون",
       "area": "Baabda",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -588,7 +608,11 @@
           35.52735
         ]
       ],
-      "last": "2026-12-31T17:13:23Z"
+      "last": "2026-12-31T17:13:23Z",
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "galerie-semaan-2026-12-31T1621",
@@ -596,7 +620,7 @@
       "name": "Galerie Semaan",
       "name_ar": "غاليري سمعان",
       "area": "Baabda",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -627,7 +651,11 @@
           35.529
         ]
       ],
-      "last": "2026-12-31T17:13:23Z"
+      "last": "2026-12-31T17:13:23Z",
+      "checked": "2026-12-31T20:15:19Z",
+      "checks": 1,
+      "since": "2026-12-31T20:15:19Z",
+      "traffic_check": "none"
     }
   ]
 }
