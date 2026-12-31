@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-31T11:24:35Z",
+  "generated_at": "2026-12-31T11:29:35Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hadath-place-34-002-36-027-2026-12-31T1127",
+      "spot": "Hadath|place@34.002,36.027",
+      "name": "Hadath",
+      "name_ar": "الحدث",
+      "area": "",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-31T11:27:19Z",
+      "note": "Placed at the town centre; the exact road is not known. \"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا بسبب تكوّن طبقة من الجليد - VDL NEWS. \"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا ",
+      "note_ar": "\"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا بسبب تكوّن طبقة من الجليد - VDL NEWS. \"التحكم المروري\": طريق العاقورة - حدث بعلبك سالكة أمام السيارات ذات الدفع الرباعي لغاية الساعة الخامسة عصراً وتقطع ليلًا ",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zLURaUzM3blJWaHk4Q0I0TGlvN2pjbm1PVVZ5bjVhdVZrbWZLVW1hRElPRWtUWFZ1SURQdjZIUFViejFTZlBoR0xGYw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          34.00222,
+          36.02688
+        ],
+        [
+          33.99982,
+          36.02928
+        ]
+      ]
+    },
     {
       "id": "dbayeh-antelias-road-traffic-2026-12-31T1118",
       "spot": "Dbayeh - Antelias road#traffic",
