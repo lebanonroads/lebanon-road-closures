@@ -13,7 +13,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:36:08Z",
+      "last": "2026-12-31T06:31:00Z",
       "note": "Protesters have cut Banks Street at Riad al-Solh.",
       "note_ar": "المحتجون يقطعون شارع المصارف في رياض الصلح.",
       "sources": [
@@ -32,6 +32,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211066"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211069"
         }
       ],
       "path": [
@@ -56,7 +60,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:36:08Z",
+      "last": "2026-12-31T06:31:00Z",
       "note": "The Aresco Palace junction near the Central Bank is closed.",
       "note_ar": "تقاطع ارسكو بالاس قرب مصرف لبنان مقطوع.",
       "sources": [
@@ -71,6 +75,10 @@
         {
           "name": "Lebanon Debate",
           "url": "https://t.me/lebanondebate/313295"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211069"
         }
       ],
       "path": [
@@ -95,7 +103,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:37:00Z",
+      "last": "2026-12-31T06:31:00Z",
       "note": "The Wardieh station junction in Hamra is closed.",
       "note_ar": "تقاطع محطة الوردية في الحمرا مقطوع.",
       "sources": [
@@ -110,6 +118,10 @@
         {
           "name": "Lebanon Debate",
           "url": "https://t.me/lebanondebate/313297"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211069"
         }
       ],
       "path": [
@@ -204,9 +216,9 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:00:00Z",
-      "last": "2026-12-31T05:36:08Z",
-      "note": "Protesters have cut Hamra Street at the Central Bank and all roads leading to it.",
-      "note_ar": "المحتجون يقطعون شارع الحمرا أمام مصرف لبنان وجميع الطرقات المؤدية إليه.",
+      "last": "2026-12-31T07:03:00Z",
+      "note": "Protesters have cut Hamra Street from its main entrance (Hotel Etoile junction) to the Central Bank, and all roads leading to the bank.",
+      "note_ar": "المحتجون يقطعون شارع الحمرا من مدخله الرئيسي (تقاطع فندق الإتوال) حتى مصرف لبنان وجميع الطرقات المؤدية إليه.",
       "sources": [
         {
           "name": "Lebanon Debate",
@@ -223,6 +235,14 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211066"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211069"
+        },
+        {
+          "name": "Lebanon Debate",
+          "url": "https://t.me/lebanondebate/313314"
         }
       ],
       "path": [
