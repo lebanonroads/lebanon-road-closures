@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-31T16:29:52Z",
+  "generated_at": "2026-12-31T16:39:51Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "tayouneh-roundabout-2026-12-31T1636",
+      "spot": "Tayouneh roundabout",
+      "name": "Tayouneh roundabout",
+      "name_ar": "الطيونة",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:36:01Z",
+      "note": "قطع الطريق عند دوار الطيونة باتجاه بدارو",
+      "note_ar": "قطع الطريق عند دوار الطيونة باتجاه بدارو",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211093"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205463"
+        }
+      ],
+      "path": [
+        [
+          33.867,
+          35.512
+        ],
+        [
+          33.861,
+          35.515
+        ]
+      ],
+      "last": "2026-12-31T16:37:16Z"
+    },
+    {
+      "id": "banks-street-downtown-2026-12-31T1630",
+      "spot": "Banks Street (Downtown)",
+      "name": "Banks Street (Downtown)",
+      "name_ar": "شارع المصارف",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:30:00Z",
+      "note": "لليوم الـ31.. أنصار حزب الله يغلقون شارع المصارف ومحيط المركزي والجيش يفتح الطرق.. اليونيفيل تطوي 5 عقود بالجنوب وتبدأ إخلاء 48 موقعا بـ7500 جندي.. و4 مهام انتقالية وتحذيرات أممية من الفراغ الأمني - اليوم السابع. لليوم الـ31.. أنصار حزب الله يغلقون شارع المصارف ومحيط المركزي والج",
+      "note_ar": "لليوم الـ31.. أنصار حزب الله يغلقون شارع المصارف ومحيط المركزي والجيش يفتح الطرق.. اليونيفيل تطوي 5 عقود بالجنوب وتبدأ إخلاء 48 موقعا بـ7500 جندي.. و4 مهام انتقالية وتحذيرات أممية من الفراغ الأمني - اليوم السابع. لليوم الـ31.. أنصار حزب الله يغلقون شارع المصارف ومحيط المركزي والج",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOOE02OUFUNEtnU2ZiMDVXcDlzaGVyalRTWWhDV1l2VlZ6bng4T1UtMi1nQ29RS3lPS3I5cDNsMnQwMnRkbTk2X3RrTlVDd01FWnlTSlZtWUVnUVdDdnJJU3FsUFBxeGNVNnlpcVZUM2syLVM2TS0zeE50ZjcwVUFHQzBtYXlldjRxS2xlMWlEeks3eWNydlZkN1UzdExDWUJ2MEowSnJyVWdlSGRjUXRDNnJRaG01QVBsVVRWUW5ZaWl3V0dURnJnNEpFTndnbFM2cTFVVGt3NDVRTVdxYy1Ob2NSLWVqTVpkLWdYNVFKRHg2Z2trNjdsUWIyeFNmZ0lSY3l2Z2ZvbTBPRDFsU0YyWUl6bHM5QURJWGR2NXdicHRicTFhdkUyWnhZLU1Qc3FpUXRmREFtTVE1NUZMV21CbzBRZWwzaTUxUWYwWjc0UTdHVmxBczVlb21pNVZEc0w5UUhXc1pSZTdLRG1uTms4RV9Sb3hUUGVGVUlNc2UwNndaY3Y1Q2JKOGRCX08yTjFPT3ZGcXRGR2JqRmpZbXlnanJmUVZqTTFqdVo1clZKNXdia0g4cnlnVjVEMmNpdTdDRWNMRF83d1NRU20td0c1d0JULVZUSmxIaG01N2hXbWIzcV9DdkhFa1c5R1kwTzFMaGfSAewDQVVfeXFMTmZ3TWZXQUJIbVhXdVQyc193UjY4UUcybGt5dU1tWjk4NG10M0YwazJfcHN4UXFQNm8zSFhVMGRUSklxUmNSLUhhOHlZcThSV1pTVGNDbVdNZDZQY0JQUGlwaEdWdmxIbXQtbURKMm1oS2NxVzJFVDAtNUlrSmxKWWthdEMyWWp5ckdYbXM3aDhnUXU3RXBWREF6TnBmYU15NXFxRU52QjJMVktCUkNPdGhZUTVYMWlBUUxaY1FGMERlT0J1bDNRNzJYREtHZXo2WWthX0lnckJ1bjh0MlFmTjA3cEhwRUd2ZU9YN3VOSG5YZ3JmSVg5WEt1d19FZVZvRVhSYU9YQ21WMEZqTEhOR2NSX3l5d1V2clNiRmZ4dXBOemtZXzUzel9kdVZsN0pldjZBZlFMY19fU1RLNkQ2SUFDemUzMGE1QmVRMUJHekx0REhfMGk5S05vRjBsU1p4ZFREN09DcjcybDdoVkxFR3RqaE5RNWhfN1pXYU9OVGkxcnloSHkzTVhDdlVBOURab19tUzRiZldxN001bF82RWNldnlGdE5kY3hxMkZ5cEJiaXhGR0o5VE9qRHVOYTZTbkJPallOZW1ERi1YY0R1elNtT0pqYXFUaTFWNW9aZUZTckFsd2NYUU1PUmtR?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.89837,
+          35.50372
+        ],
+        [
+          33.89612,
+          35.50288
+        ]
+      ]
+    },
     {
       "id": "hadath-2026-12-31T1627",
       "spot": "Hadath",
