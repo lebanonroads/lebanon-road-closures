@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:54:35Z",
+  "generated_at": "2026-12-31T09:04:35Z",
   "window_hours": 12,
   "entries": [
     {
@@ -158,84 +158,6 @@
           35.4868
         ]
       ]
-    },
-    {
-      "id": "ring-bridge-2026-12-31T0502",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T05:02:00Z",
-      "last": "2026-12-31T05:02:00Z",
-      "note": "Protesters have cut the Ring Bridge, MTV reports.",
-      "note_ar": "المحتجون يقطعون جسر الرينغ، بحسب MTV.",
-      "sources": [
-        {
-          "name": "MTV Lebanon",
-          "url": "https://t.me/MTVLebanonNews/356918"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "checked": "2026-12-31T08:04:35Z",
-      "checks": 1,
-      "since": "2026-12-31T08:04:35Z",
-      "traffic_check": "none"
-    },
-    {
-      "id": "salim-salam-road-and-tunnel-2026-12-31T0502",
-      "spot": "Salim Salam road and tunnel",
-      "name": "Salim Salam road and tunnel",
-      "name_ar": "سليم سلام",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T05:02:00Z",
-      "last": "2026-12-31T05:02:00Z",
-      "note": "Protesters have cut the Salim Salam road, MTV reports.",
-      "note_ar": "المحتجون يقطعون طريق سليم سلام، بحسب MTV.",
-      "sources": [
-        {
-          "name": "MTV Lebanon",
-          "url": "https://t.me/MTVLebanonNews/356918"
-        }
-      ],
-      "path": [
-        [
-          33.893,
-          35.493
-        ],
-        [
-          33.884,
-          35.4905
-        ],
-        [
-          33.877,
-          35.488
-        ]
-      ],
-      "checked": "2026-12-31T08:04:35Z",
-      "checks": 1,
-      "since": "2026-12-31T08:04:35Z",
-      "traffic_check": "none"
     },
     {
       "id": "hamra-st-central-bank-2026-12-31T0500",
