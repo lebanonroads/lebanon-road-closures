@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-31T16:24:51Z",
+  "generated_at": "2026-12-31T16:29:52Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hadath-2026-12-31T1627",
+      "spot": "Hadath",
+      "name": "Hadath",
+      "name_ar": "الحدث",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:27:00Z",
+      "note": "🚨قطع طريق الحدث",
+      "note_ar": "🚨قطع طريق الحدث",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211091"
+        }
+      ],
+      "path": [
+        [
+          33.838,
+          35.53
+        ],
+        [
+          33.834,
+          35.535
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-211091.jpg",
+        "url": "https://t.me/nabatiehchannel/211091"
+      }
+    },
     {
       "id": "hazmieh-2026-12-31T1621",
       "spot": "Hazmieh",
