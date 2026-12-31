@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-31T20:30:19Z",
+  "generated_at": "2026-12-31T20:50:26Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2026-12-31T2047",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2026-12-31T20:47:09Z",
+      "note": "Placed at the town centre; the exact road is not known. رئيس المجلس الأعلى للجمارك العميد مصباح خليل يصل إلى مطار بيروت الدولي على متن دراجة نارية بسبب قطع الطرقات، ويتفقّد سير العمل وإجراءات التفتيش لتسهيل وصول المسافرين، ويعايد عسكريّي الجمارك وموظّفيها",
+      "note_ar": "رئيس المجلس الأعلى للجمارك العميد مصباح خليل يصل إلى مطار بيروت الدولي على متن دراجة نارية بسبب قطع الطرقات، ويتفقّد سير العمل وإجراءات التفتيش لتسهيل وصول المسافرين، ويعايد عسكريّي الجمارك وموظّفيها",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211116"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-211116.jpg",
+        "url": "https://t.me/nabatiehchannel/211116"
+      }
+    },
     {
       "id": "hamra-st-central-bank-2026-12-31T2017",
       "spot": "Hamra St / Central Bank",
