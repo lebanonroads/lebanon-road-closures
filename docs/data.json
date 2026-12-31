@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-31T10:59:35Z",
+  "generated_at": "2026-12-31T11:19:35Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "dbayeh-antelias-road-traffic-2026-12-31T1118",
+      "spot": "Dbayeh - Antelias road#traffic",
+      "name": "Dbayeh - Antelias road",
+      "name_ar": "الضبية - أنطلياس",
+      "area": "",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "between towns",
+      "t": "2026-12-31T11:18:11Z",
+      "note": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا - VDL NEWS. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا  VDL NEWS",
+      "note_ar": "\"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا - VDL NEWS. \"التحكم المروري\": حركة المرور كثيفة على أوتوستراد الضبية باتجاه أنطلياس وصولاً الى الزلقا  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1La05lZGlvWWNiRVdlbWxKcmdyMGJaRjV6TE1XV2pPZk5oX0hMSjZZZzgwR3M4WkwyeXo3NnRpSEM4MkRNYTFKTW1VRQ?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.94202,
+          35.59379
+        ],
+        [
+          33.91236,
+          35.59362
+        ]
+      ]
+    }
+  ]
 }
