@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-31T07:14:35Z",
+  "generated_at": "2026-12-31T07:34:35Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-31T0730",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T07:30:00Z",
+      "note": "الطرقات المقطوعة حتى الساعة\n• شارع الحمرا امام مصرف لبنان\nتقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف رياض الصلح\n\nجميع الطرقات المؤدية الى مصرف لبنان",
+      "note_ar": "الطرقات المقطوعة حتى الساعة\n• شارع الحمرا امام مصرف لبنان\nتقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف رياض الصلح\n\nجميع الطرقات المؤدية الى مصرف لبنان",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205410"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "banks-street-2026-12-31T0506",
       "spot": "Banks Street (Downtown)",
@@ -13,7 +43,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T06:31:00Z",
+      "last": "2026-12-31T07:30:00Z",
       "note": "Protesters have cut Banks Street at Riad al-Solh.",
       "note_ar": "المحتجون يقطعون شارع المصارف في رياض الصلح.",
       "sources": [
@@ -36,6 +66,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211069"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205410"
         }
       ],
       "path": [
@@ -60,7 +94,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T06:31:00Z",
+      "last": "2026-12-31T07:30:00Z",
       "note": "The Aresco Palace junction near the Central Bank is closed.",
       "note_ar": "تقاطع ارسكو بالاس قرب مصرف لبنان مقطوع.",
       "sources": [
@@ -79,6 +113,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211069"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205410"
         }
       ],
       "path": [
@@ -103,7 +141,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T06:31:00Z",
+      "last": "2026-12-31T07:30:00Z",
       "note": "The Wardieh station junction in Hamra is closed.",
       "note_ar": "تقاطع محطة الوردية في الحمرا مقطوع.",
       "sources": [
@@ -122,6 +160,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211069"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205410"
         }
       ],
       "path": [
@@ -216,7 +258,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:00:00Z",
-      "last": "2026-12-31T07:03:00Z",
+      "last": "2026-12-31T07:30:00Z",
       "note": "Protesters have cut Hamra Street from its main entrance (Hotel Etoile junction) to the Central Bank, and all roads leading to the bank.",
       "note_ar": "المحتجون يقطعون شارع الحمرا من مدخله الرئيسي (تقاطع فندق الإتوال) حتى مصرف لبنان وجميع الطرقات المؤدية إليه.",
       "sources": [
@@ -243,6 +285,10 @@
         {
           "name": "Lebanon Debate",
           "url": "https://t.me/lebanondebate/313314"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205410"
         }
       ],
       "path": [
