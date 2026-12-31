@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:20:19Z",
+  "generated_at": "2026-12-31T19:30:19Z",
   "window_hours": 12,
   "entries": [
     {
@@ -518,7 +518,7 @@
       "name": "Hadath",
       "name_ar": "الحدث",
       "area": "Baabda",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -544,7 +544,11 @@
       "photo": {
         "src": "photos/nabatiehchannel-211091.jpg",
         "url": "https://t.me/nabatiehchannel/211091"
-      }
+      },
+      "checked": "2026-12-31T19:30:19Z",
+      "checks": 1,
+      "since": "2026-12-31T19:30:19Z",
+      "traffic_check": "none"
     },
     {
       "id": "hazmieh-2026-12-31T1621",
