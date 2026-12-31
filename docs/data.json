@@ -1,5 +1,111 @@
 {
-  "generated_at": "2026-12-31T16:19:51Z",
+  "generated_at": "2026-12-31T16:24:51Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "hazmieh-2026-12-31T1621",
+      "spot": "Hazmieh",
+      "name": "Hazmieh",
+      "name_ar": "الحازمية",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:21:03Z",
+      "note": "🚨قطع الطريق عند نهاية جسر الحازمية قرب \"مرجوحة\"، وعلى بوليفار كميل شمعون قرب \"كعكة أبو عرب\"، وعند تقاطع غاليري سمعان",
+      "note_ar": "🚨قطع الطريق عند نهاية جسر الحازمية قرب \"مرجوحة\"، وعلى بوليفار كميل شمعون قرب \"كعكة أبو عرب\"، وعند تقاطع غاليري سمعان",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211089"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205458"
+        }
+      ],
+      "path": [
+        [
+          33.858,
+          35.537
+        ],
+        [
+          33.854,
+          35.544
+        ]
+      ],
+      "last": "2026-12-31T16:21:41Z"
+    },
+    {
+      "id": "camille-chamoun-boulevard-galerie-semaan-2026-12-31T1621",
+      "spot": "Camille Chamoun Boulevard (Galerie Semaan)",
+      "name": "Camille Chamoun Boulevard (Galerie Semaan)",
+      "name_ar": "بوليفار كميل شمعون",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:21:03Z",
+      "note": "🚨قطع الطريق عند نهاية جسر الحازمية قرب \"مرجوحة\"، وعلى بوليفار كميل شمعون قرب \"كعكة أبو عرب\"، وعند تقاطع غاليري سمعان",
+      "note_ar": "🚨قطع الطريق عند نهاية جسر الحازمية قرب \"مرجوحة\"، وعلى بوليفار كميل شمعون قرب \"كعكة أبو عرب\"، وعند تقاطع غاليري سمعان",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211089"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205458"
+        }
+      ],
+      "path": [
+        [
+          33.8638,
+          35.5265
+        ],
+        [
+          33.85501,
+          35.52735
+        ]
+      ],
+      "last": "2026-12-31T16:21:41Z"
+    },
+    {
+      "id": "galerie-semaan-2026-12-31T1621",
+      "spot": "Galerie Semaan",
+      "name": "Galerie Semaan",
+      "name_ar": "غاليري سمعان",
+      "area": "Baabda",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:21:03Z",
+      "note": "🚨قطع الطريق عند نهاية جسر الحازمية قرب \"مرجوحة\"، وعلى بوليفار كميل شمعون قرب \"كعكة أبو عرب\"، وعند تقاطع غاليري سمعان",
+      "note_ar": "🚨قطع الطريق عند نهاية جسر الحازمية قرب \"مرجوحة\"، وعلى بوليفار كميل شمعون قرب \"كعكة أبو عرب\"، وعند تقاطع غاليري سمعان",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211089"
+        },
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205458"
+        }
+      ],
+      "path": [
+        [
+          33.864,
+          35.524
+        ],
+        [
+          33.862,
+          35.529
+        ]
+      ],
+      "last": "2026-12-31T16:21:41Z"
+    }
+  ]
 }
