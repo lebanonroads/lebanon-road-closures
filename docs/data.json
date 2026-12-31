@@ -1,7 +1,75 @@
 {
-  "generated_at": "2026-12-31T05:34:18Z",
+  "generated_at": "2026-12-31T05:39:18Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "hamra-street-road-33-895-35-488-2026-12-31T0536",
+      "spot": "Hamra Street|road@33.895,35.488",
+      "name": "Hamra Street",
+      "name_ar": "شارع الحمرا",
+      "area": "",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "road",
+      "t": "2026-12-31T05:36:08Z",
+      "note": "*الطرقات المقطوعة بتاريخ 31-12-2026*\n\n• شارع الحمرا امام مصرف لبنان\n تقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف - رياض الصلح\n\n\n*الوضعية لا تشمل اجرا",
+      "note_ar": "*الطرقات المقطوعة بتاريخ 31-12-2026*\n\n• شارع الحمرا امام مصرف لبنان\n تقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف - رياض الصلح\n\n\n*الوضعية لا تشمل اجرا",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211066"
+        }
+      ],
+      "path": [
+        [
+          33.89529,
+          35.48761
+        ],
+        [
+          33.89539,
+          35.48438
+        ],
+        [
+          33.89581,
+          35.48107
+        ],
+        [
+          33.89623,
+          35.47843
+        ]
+      ]
+    },
+    {
+      "id": "grand-serail-riad-al-solh-2026-12-31T0536",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T05:36:08Z",
+      "note": "*الطرقات المقطوعة بتاريخ 31-12-2026*\n\n• شارع الحمرا امام مصرف لبنان\n تقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف - رياض الصلح\n\n\n*الوضعية لا تشمل اجرا",
+      "note_ar": "*الطرقات المقطوعة بتاريخ 31-12-2026*\n\n• شارع الحمرا امام مصرف لبنان\n تقاطع ارسكو بالاس (قبل المصرف)\n• تقاطع فندق الاتوال (اول شارع الحمرا الرئيسي)\n• تقاطع نزلة الارسكو بالاس (الطريق الخلفي المؤدي الى المصرف)\n• تقاطع محطة الوردية\n• شارع المصارف - رياض الصلح\n\n\n*الوضعية لا تشمل اجرا",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211066"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ]
+    },
     {
       "id": "banks-street-2026-12-31T0506",
       "spot": "Banks Street (Downtown)",
@@ -13,7 +81,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:06:00Z",
+      "last": "2026-12-31T05:36:08Z",
       "note": "Protesters have cut Banks Street at Riad al-Solh.",
       "note_ar": "المحتجون يقطعون شارع المصارف في رياض الصلح.",
       "sources": [
@@ -28,6 +96,10 @@
         {
           "name": "MTV Lebanon",
           "url": "https://t.me/MTVLebanonNews/356918"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211066"
         }
       ],
       "path": [
@@ -52,13 +124,17 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:06:00Z",
+      "last": "2026-12-31T05:36:08Z",
       "note": "The Aresco Palace junction near the Central Bank is closed.",
       "note_ar": "تقاطع ارسكو بالاس قرب مصرف لبنان مقطوع.",
       "sources": [
         {
           "name": "Bint Jbeil News",
           "url": "https://t.me/bintjbeilnews/205405"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211066"
         }
       ],
       "path": [
@@ -83,13 +159,17 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:06:00Z",
-      "last": "2026-12-31T05:06:00Z",
+      "last": "2026-12-31T05:36:08Z",
       "note": "The Wardieh station junction in Hamra is closed.",
       "note_ar": "تقاطع محطة الوردية في الحمرا مقطوع.",
       "sources": [
         {
           "name": "Bint Jbeil News",
           "url": "https://t.me/bintjbeilnews/205405"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211066"
         }
       ],
       "path": [
@@ -184,7 +264,7 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2026-12-31T05:00:00Z",
-      "last": "2026-12-31T05:06:00Z",
+      "last": "2026-12-31T05:36:08Z",
       "note": "Protesters have cut Hamra Street at the Central Bank and all roads leading to it.",
       "note_ar": "المحتجون يقطعون شارع الحمرا أمام مصرف لبنان وجميع الطرقات المؤدية إليه.",
       "sources": [
@@ -199,6 +279,10 @@
         {
           "name": "MTV Lebanon",
           "url": "https://t.me/MTVLebanonNews/356919"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211066"
         }
       ],
       "path": [
