@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:20:18Z",
+  "generated_at": "2026-12-31T20:25:19Z",
   "window_hours": 12,
   "entries": [
     {
@@ -31,44 +31,6 @@
           35.4855
         ]
       ]
-    },
-    {
-      "id": "hadath-2026-12-31T1627",
-      "spot": "Hadath",
-      "name": "Hadath",
-      "name_ar": "الحدث",
-      "area": "Baabda",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:27:00Z",
-      "note": "Hadath - Hazmieh road closed by protesters.",
-      "note_ar": "محتجون يقطعون طريق الحدث - الحازمية.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211091"
-        }
-      ],
-      "path": [
-        [
-          33.838,
-          35.53
-        ],
-        [
-          33.834,
-          35.535
-        ]
-      ],
-      "photo": {
-        "src": "photos/nabatiehchannel-211091.jpg",
-        "url": "https://t.me/nabatiehchannel/211091"
-      },
-      "checked": "2026-12-31T19:30:19Z",
-      "checks": 1,
-      "since": "2026-12-31T19:30:19Z",
-      "traffic_check": "none"
     },
     {
       "id": "ring-bridge-fouad-chehab-2026-12-31T2017",
@@ -562,6 +524,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211109"
+        },
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNWp1b3RXVk9JUHV6Y0dKMDFuLTlROHJCclcxS3Y1bnJxaWtBaGV4b1dpNDl0UHdDdFplZy0tLTFCNmJNby1KandQZGl3YXhTR21wZFotQjRWY01PSlA0?oc=5"
         }
       ],
       "path": [
@@ -738,6 +704,44 @@
         ]
       ],
       "last": "2026-12-31T20:17:07Z"
+    },
+    {
+      "id": "hadath-2026-12-31T1627",
+      "spot": "Hadath",
+      "name": "Hadath",
+      "name_ar": "الحدث",
+      "area": "Baabda",
+      "status": "likely_open",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2026-12-31T16:27:00Z",
+      "note": "Hadath - Hazmieh road closed by protesters.",
+      "note_ar": "محتجون يقطعون طريق الحدث - الحازمية.",
+      "sources": [
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211091"
+        }
+      ],
+      "path": [
+        [
+          33.838,
+          35.53
+        ],
+        [
+          33.834,
+          35.535
+        ]
+      ],
+      "photo": {
+        "src": "photos/nabatiehchannel-211091.jpg",
+        "url": "https://t.me/nabatiehchannel/211091"
+      },
+      "checked": "2026-12-31T19:30:19Z",
+      "checks": 1,
+      "since": "2026-12-31T19:30:19Z",
+      "traffic_check": "none"
     }
   ]
 }
