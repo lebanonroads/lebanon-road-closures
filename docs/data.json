@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:55:24Z",
+  "generated_at": "2026-12-31T21:10:27Z",
   "window_hours": 12,
   "entries": [
     {
@@ -656,45 +656,6 @@
         ]
       ],
       "last": "2026-12-31T20:17:07Z"
-    },
-    {
-      "id": "ain-el-mreisseh-2026-12-31T1658",
-      "spot": "Ain el-Mreisseh",
-      "name": "Ain el-Mreisseh",
-      "name_ar": "عين المريسة",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2026-12-31T16:58:00Z",
-      "note": "Ain el-Mreisseh road closed by protesters toward the Phoenicia tunnel.",
-      "note_ar": "محتجون يقطعون طريق عين المريسة باتجاه نفق فينيسيا.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313485"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/356977"
-        }
-      ],
-      "path": [
-        [
-          33.9012,
-          35.487
-        ],
-        [
-          33.9008,
-          35.4945
-        ]
-      ],
-      "last": "2026-12-31T17:07:00Z",
-      "checked": "2026-12-31T20:10:19Z",
-      "checks": 1,
-      "since": "2026-12-31T20:10:19Z",
-      "traffic_check": "none"
     },
     {
       "id": "tayouneh-roundabout-2026-12-31T1636",
