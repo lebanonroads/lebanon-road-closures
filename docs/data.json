@@ -1,7 +1,37 @@
 {
-  "generated_at": "2027-01-01T18:06:14Z",
+  "generated_at": "2027-01-01T18:26:14Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "assad-highway-bir-hassan-airport-2027-01-01T1823",
+      "spot": "Assad Highway (Bir Hassan - airport)",
+      "name": "Assad Highway (Bir Hassan - airport)",
+      "name_ar": "أوتوستراد الأسد",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-01T18:23:17Z",
+      "note": "قطع اوتوستراد الأسد مقابل مدرسة المهدي",
+      "note_ar": "قطع اوتوستراد الأسد مقابل مدرسة المهدي",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205569"
+        }
+      ],
+      "path": [
+        [
+          33.862,
+          35.491
+        ],
+        [
+          33.847,
+          35.4925
+        ]
+      ]
+    },
     {
       "id": "taalabaya-jalala-2027-01-01T1704",
       "spot": "Taalabaya / Jalala",
