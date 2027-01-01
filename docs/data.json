@@ -1,5 +1,40 @@
 {
-  "generated_at": "2027-01-01T00:15:30Z",
+  "generated_at": "2027-01-01T00:30:30Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "grand-serail-riad-al-solh-2027-01-01T0026",
+      "spot": "Grand Serail / Riad al-Solh",
+      "name": "Grand Serail / Riad al-Solh",
+      "name_ar": "السراي",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Rally",
+      "precision": "spot",
+      "t": "2027-01-01T00:26:11Z",
+      "note": "Rally here; roads into the square are likely closed. صفحات تنعى الشه.. الشاب هاشم أبو الحسن الذي قضى متأثراً بجراحه التي اصيب بها خلال مشاركته في التظاهرة التي شهدها محيط السراي الحكومي",
+      "note_ar": "صفحات تنعى الشه.. الشاب هاشم أبو الحسن الذي قضى متأثراً بجراحه التي اصيب بها خلال مشاركته في التظاهرة التي شهدها محيط السراي الحكومي",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205501"
+        }
+      ],
+      "path": [
+        [
+          33.897,
+          35.501
+        ],
+        [
+          33.8955,
+          35.505
+        ]
+      ],
+      "photo": {
+        "src": "photos/bintjbeilnews-205501.jpg",
+        "url": "https://t.me/bintjbeilnews/205501"
+      }
+    }
+  ]
 }
