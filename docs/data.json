@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T18:31:14Z",
+  "generated_at": "2027-01-01T18:41:14Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "assad-highway-bir-hassan-airport-2027-01-01T1823",
+      "id": "assad-highway-bir-hassan-airport-2027-01-01T1837",
       "spot": "Assad Highway (Bir Hassan - airport)",
       "name": "Assad Highway (Bir Hassan - airport)",
       "name_ar": "أوتوستراد الأسد",
@@ -12,17 +12,13 @@
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2027-01-01T18:23:17Z",
+      "t": "2027-01-01T18:37:55Z",
       "note": "قطع اوتوستراد الأسد مقابل مدرسة المهدي",
       "note_ar": "قطع اوتوستراد الأسد مقابل مدرسة المهدي",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205569"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211171"
+          "url": "https://t.me/bintjbeilnews/205571"
         }
       ],
       "path": [
@@ -34,8 +30,7 @@
           33.847,
           35.4925
         ]
-      ],
-      "last": "2027-01-01T18:25:17Z"
+      ]
     },
     {
       "id": "taalabaya-jalala-2027-01-01T1704",
