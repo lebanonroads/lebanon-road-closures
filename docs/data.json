@@ -1,80 +1,37 @@
 {
-  "generated_at": "2027-01-01T17:16:15Z",
+  "generated_at": "2027-01-01T17:26:14Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "manara-corniche-traffic-2027-01-01T1522",
-      "spot": "Manara / Corniche#traffic",
-      "name": "Manara / Corniche",
-      "name_ar": "المنارة",
-      "area": "Beirut",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
+      "id": "taalabaya-jalala-2027-01-01T1704",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا - جلالا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
       "precision": "spot",
-      "t": "2027-01-01T15:22:24Z",
-      "note": "Heavy traffic on the seafront from Manara to Raouche (traffic control room).",
-      "note_ar": "حركة المرور كثيفة على الواجهة البحرية من المنارة إلى الروشة (التحكم المروري).",
+      "t": "2027-01-01T17:04:00Z",
+      "note": "Taalabaya-Jalala road closed in both directions, a reporter says; no reason was given.",
+      "note_ar": "قطع طريق تعلبايا - جلالا بالاتجاهين بحسب مراسل، ولم يُذكر السبب.",
       "sources": [
         {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00SGU2VlJtLVpNQVRyUUNiXzdpc09sRFl5VUUzNXUxay1YZ1RFdDFpNk5sY2RFRUlQbEtfUTU1MWRnX1JfVXlKdlNKcw?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPLUlvbXphVzktNDY0TS1HTjN6N0FDdVRnWTQ4dTdOQmdGSWN6d1hOcUx3Zk9XLW9nMWVUaS1kdWY4eWYzTzV4cWxyV2U1MWJUaE5RREFpdmdSRDN3RnlKeHlmN21UUDhrOFB4X1dlQmdzb1JiVzJjSDZHdlJjR2s2V0RwQzl1b0plR1l2LU12aENBWndNekxhN2hSc3VwODNlaFhQUHc0eEg5WVJiT2l5ZzJzNVlNZnFzeFUtOXE3NTZoUVJtcWVoXzhGUUYyZE1GSVFXeXJMdWZmaG9kUDFocGdoRzMtelJ2NmpUWUUyMlg2VXJ1bUszSzVqMGlUZHpWNy1naHZHY1JoYkJqSUo5RFVkQTliTTI1NXdvV1pqQ3JkaWRjQTZtUTBmQUw3QTc5V0Z6R0FCT3Vudkh0bjM3cy1JemJQX3V6WEhtdG0xUmtuZmdrYXpLYjRxTmotWmxMUmk2VzRjWnFFcGczNHFiZkd0OXJGSTZCSFlpSXZSUzdIbGZEd0IzbnBMMGNyN29TMVJfRVBLQXZtRjliNWM1UExpekZFNlVhaVhTMlF1Q3k2UDdrZV9VUXRmcjJaSWd5WUhEejFoekdIc3J2c09ZU1VHb0Y4LV9LM05zVXJfMk9ocDBOOFRfaXZJUm1IM2xnS2s5dGZFeW1ybU5vRXBoVEx5NC1FMThlSS1TZy1JbTVDalprQWs0UDN6M2EzdWxELWdBVlBCb2RLWTZHQU5EVHJaLTlVeVNEUHBUV210c0w3ZUxkM0VBVERKUHBoZw?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNNjc2QmFTZlRGYVFSWnFNdHBzRFFkWnE4QmFNVkk5WlR0YmxKWEFOYUczcTFDTlpJMlVXbjhuQkxCUzdCOEtCY1BzWi0yU0JvSFVfRXNXcGxnZVlHWmNUS1YwRFlFc3dfc3o4NDV6MWh0aWtlVThUN0ZHWHRnbUc5WE50STdiT0h1dVZHUW54TmIwSWl4MTlWenJaOE1pVlo5cEtqOVNZcjVkeHA0bjdPeFJVdzBNT1pKMmJLbmtMUlFMbzlrblZKR1FrVkhhWC16eDhPZVNjemExT2dPUkFiTFA5WkdxNGFrUkRfd3ZxNVVPZlI2ZXY1NVlqYWRnVk1zOTVOcHlic0h4NDRJQ1lDenlVVzY1QW1rNzAwbGt2Y1RpX1dWZG40dGUyeU9BZzZHekVEbzVERlVuLUFDX05BM21QUEdqbFVpMkVCdWh3UXFtS2hhakkxaFhCcWZOa0xSUUwydjV3ektNR1RnblNKNTRaQXlmN2tYeUNITjdTSzBGV2FLNWxsdDJZLTVxb3FFRjBnMl9pd0tqWGpUQTZGUHFFazM4SjRRak93bEcyMzAwTU1BWmpSZElqaGhqekhKVWpsVEtabVN6Mjk3amlvMFlieWpDV05qcUNZa3FkRmFnZ0J5OWJKdkR2VGt6X1RWTmc0a3M3ejFjV3Q1YjZrYS1Gc0I5RjhQcEs5R0NiQkE1OEdMYTZUYVlDcTFUUzAzbF8zdXNfQkJzTFloSm9ZY2s3T1NSS01Fc29mRFpTc2VNSVZqeG5zRWRTMEo5VVVhRk9zcTEwMGp6MFZZbEdJbHRVX25Fdng0WWk5dVFVUlIwRkVVWWV0NnFoZ2F0RVNGc196UDFaV0g?oc=5"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313721"
         }
       ],
       "path": [
         [
-          33.899,
-          35.472
+          33.813,
+          35.865
         ],
         [
-          33.896,
-          35.479
+          33.818,
+          35.89
         ]
       ],
-      "last": "2027-01-01T15:27:40Z"
-    },
-    {
-      "id": "raouche-traffic-2027-01-01T1522",
-      "spot": "Raouche#traffic",
-      "name": "Raouche",
-      "name_ar": "الروشة",
-      "area": "Beirut",
-      "status": "traffic",
-      "confirmed": true,
-      "cause": "Traffic",
-      "precision": "spot",
-      "t": "2027-01-01T15:22:24Z",
-      "note": "Heavy traffic on the seafront from Manara to Raouche (traffic control room).",
-      "note_ar": "حركة المرور كثيفة على الواجهة البحرية من المنارة إلى الروشة (التحكم المروري).",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00SGU2VlJtLVpNQVRyUUNiXzdpc09sRFl5VUUzNXUxay1YZ1RFdDFpNk5sY2RFRUlQbEtfUTU1MWRnX1JfVXlKdlNKcw?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNNjc2QmFTZlRGYVFSWnFNdHBzRFFkWnE4QmFNVkk5WlR0YmxKWEFOYUczcTFDTlpJMlVXbjhuQkxCUzdCOEtCY1BzWi0yU0JvSFVfRXNXcGxnZVlHWmNUS1YwRFlFc3dfc3o4NDV6MWh0aWtlVThUN0ZHWHRnbUc5WE50STdiT0h1dVZHUW54TmIwSWl4MTlWenJaOE1pVlo5cEtqOVNZcjVkeHA0bjdPeFJVdzBNT1pKMmJLbmtMUlFMbzlrblZKR1FrVkhhWC16eDhPZVNjemExT2dPUkFiTFA5WkdxNGFrUkRfd3ZxNVVPZlI2ZXY1NVlqYWRnVk1zOTVOcHlic0h4NDRJQ1lDenlVVzY1QW1rNzAwbGt2Y1RpX1dWZG40dGUyeU9BZzZHekVEbzVERlVuLUFDX05BM21QUEdqbFVpMkVCdWh3UXFtS2hhakkxaFhCcWZOa0xSUUwydjV3ektNR1RnblNKNTRaQXlmN2tYeUNITjdTSzBGV2FLNWxsdDJZLTVxb3FFRjBnMl9pd0tqWGpUQTZGUHFFazM4SjRRak93bEcyMzAwTU1BWmpSZElqaGhqekhKVWpsVEtabVN6Mjk3amlvMFlieWpDV05qcUNZa3FkRmFnZ0J5OWJKdkR2VGt6X1RWTmc0a3M3ejFjV3Q1YjZrYS1Gc0I5RjhQcEs5R0NiQkE1OEdMYTZUYVlDcTFUUzAzbF8zdXNfQkJzTFloSm9ZY2s3T1NSS01Fc29mRFpTc2VNSVZqeG5zRWRTMEo5VVVhRk9zcTEwMGp6MFZZbEdJbHRVX25Fdng0WWk5dVFVUlIwRkVVWWV0NnFoZ2F0RVNGc196UDFaV0g?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8905,
-          35.4725
-        ],
-        [
-          33.8865,
-          35.4725
-        ]
-      ],
-      "last": "2027-01-01T15:27:40Z"
+      "last": "2027-01-01T17:04:00Z"
     },
     {
       "id": "sainiq-ghazieh-sea-road-2027-01-01T1648",
@@ -106,37 +63,6 @@
         ]
       ],
       "last": "2027-01-01T16:48:00Z"
-    },
-    {
-      "id": "taalabaya-jalala-2027-01-01T1704",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا - جلالا",
-      "area": "Bekaa",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T17:04:00Z",
-      "note": "Taalabaya-Jalala road closed in both directions, a reporter says; no reason was given.",
-      "note_ar": "قطع طريق تعلبايا - جلالا بالاتجاهين بحسب مراسل، ولم يُذكر السبب.",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313721"
-        }
-      ],
-      "path": [
-        [
-          33.813,
-          35.865
-        ],
-        [
-          33.818,
-          35.89
-        ]
-      ],
-      "last": "2027-01-01T17:04:00Z"
     }
   ]
 }
