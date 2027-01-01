@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:16:14Z",
+  "generated_at": "2027-01-01T19:36:14Z",
   "window_hours": 12,
   "entries": [
     {
@@ -87,53 +87,6 @@
         ]
       ],
       "last": "2027-01-01T18:37:55Z"
-    },
-    {
-      "id": "taalabaya-jalala-2027-01-01T1704",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا - جلالا",
-      "area": "Bekaa",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T18:36:00Z",
-      "note": "Security forces reopened the Jalala road in both directions (NNA).",
-      "note_ar": "القوى الأمنية أعادت فتح طريق جلالا بالاتجاهين (الوكالة الوطنية).",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313721"
-        },
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205564"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/357092"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313741"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/357104"
-        }
-      ],
-      "path": [
-        [
-          33.813,
-          35.865
-        ],
-        [
-          33.818,
-          35.89
-        ]
-      ],
-      "last": "2027-01-01T18:36:00Z"
     },
     {
       "id": "sainiq-ghazieh-sea-road-2027-01-01T1648",
