@@ -1,40 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:10:47Z",
+  "generated_at": "2027-01-01T11:20:47Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "mhamra-highway-2027-01-01T0718",
-      "spot": "Mhamra highway",
-      "name": "Mhamra highway",
-      "name_ar": "أوتوستراد المحمرة",
-      "area": "Akkar",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T07:18:41Z",
-      "note": "Partly closed towards Halba, per the traffic control centre; cause not stated.",
-      "note_ar": "قطع جزئي للسير باتجاه حلبا بحسب التحكم المروري، والسبب غير مذكور.",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxOcE4xVDJ5TUhPTGpKTXl6Y0toZlN6M2FhT0o1bDc0dHNsVXRuRnpNdEhqaHYwMk5Ldm9RdzQxM3NERDhyNzhKdGxCMnV6c2t1QXl4Tlg3WFVwaV82bFpCRzdpSU9QNzNScWpYTU16ZEY5TG9sdXVnbGl6WU1wN3pJem56Z3k0ekN2N0hna2s2Ym03dW5JeXpmYm1tdFFnc3lWdnRMQjBTakFXbXBHemZFMklMU051TnhxbnU0RGpyYzllaEtVbHBkRTJOems4cW9iUXRTX181a0lmZi1ucGY5MUlLTEN2REh0cFJwUGlTWnF4eGJ1OWUtWDQydDJpOFhFaGwteVNfcTRZVHo3dklsa1hvdkdFM1pwVmFIb0RxTTBJWUxHWWNDN0wyUmd0VkJNYlN0ZlYydGl4aEdlUkZFREs3aU53cnpnTG9xMjBmMEV6ME54bktiOGJ5TUNKcjRzMkFJOWZRSDBEQ3NUSjA4UkNzUkVrQVdwT2RLS1NibTY0Z3BoQ1NyX1JWTzVQNkg5UktpeXdNTHNaa1Q2b1NrMW9QZDJfLVQwRG84X0ZhcklZNjE2LWJiWWpZWi14dEF5Njk3bHYxaFpEVDltVzlidmZYdUtiZXdtUFlOeFBpc05wTURlU2VrOWdkSUdIN2drc0VPUTJ3TmxtWmZhSTlvUWFhZmJPcEp2bHYtOUZaTVBOcm9KNk9MSTdlODg4VkhOX3hEQ1dwWmNtYTdDVVFlX1g1R1NGWko2VnNjWWM5aXM3TUdLa1RkOVZ3OWJwMHRpTWFvd3d4OUU2aXU3eURZV2s1ZFpUclVFOHV2aElwa1ktVHNld2dLaE9wSHhIcW5sdUlpckdtNE1UdWQwREJNNWxZSDVqclAtNkdEempNb0haTDlzVjBIZERYMU1MaWJtalZQcnd3UzZmV3p1WWZ0NTZjWXhFMFJnMlhOS0t2bFNUZ0hUUWk3aQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          34.5044,
-          35.9646
-        ],
-        [
-          34.5129,
-          35.9746
-        ]
-      ],
-      "checked": "2027-01-01T10:20:47Z",
-      "checks": 1,
-      "since": "2027-01-01T10:20:47Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
