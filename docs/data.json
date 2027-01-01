@@ -1,7 +1,41 @@
 {
-  "generated_at": "2027-01-01T19:06:14Z",
+  "generated_at": "2027-01-01T19:11:15Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "ring-bridge-fouad-chehab-2027-01-01T1904",
+      "spot": "Ring Bridge (Fouad Chehab)",
+      "name": "Ring Bridge (Fouad Chehab)",
+      "name_ar": "جسر الرينغ",
+      "area": "Beirut",
+      "status": "closed",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-01T19:04:57Z",
+      "note": "التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين - LBCI Lebanon. التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين  LBCI Lebanon",
+      "note_ar": "التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين - LBCI Lebanon. التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين  LBCI Lebanon",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNSEdLQkxfOXJJWG1Ta05BdEJaRUZCbjhvS1NGTjJvM2FrdG5NbWJIRkpCeXFydmRBLXM5MnQxb1hnNmxFOVh5UmNNOFhVcUR5aU5hUlFaRzUwbVVDVFJ3VV9IaHVKM244WU9ZNTFRVjRjMmdSZDBsdzA5bUFXYkVGdWh4SWdjcy1RUFFzMUw5TW1QODVkN1FWZDQ2WFU4djB3MHQ2dThYc1BDc0NJOFRvV3JqUGg0R2VLc0tHVzkzN0lzMDltZXk3WnRGZU9YYXphM1dPdXBvRFkyaTZuSHRualctbkRwaTJ6b0xYM1ZYWXRLbVA3UWdaRzRLRDRsd21Ud19tTkV5dGZwSzlHcTlYSkFFV0ZnX1VpeHlzQmRqNGdsMGRERWJYbm05Ny03VFhTQk52aEtTaVJadU5ETWxKODZLa2NXd2Y2QzBWNFpxUGVPWXpad3VldUVId1prRFp2X1RRRE53YzhoaVlINDVjXzdDVGRuajZZTjZwblI4S3hONUM1QXAxNHZfSkVyeVBwVFMxa3dBSnczSHdqbFc4VjhZUnhPQlZXVGxyRnNidGc1Vk1pcGR3YWJGUk1FcTdjUl9odDNKTW1tcFdoczhCdENUQ01PVFQyQVJXM2FYSVprVlNucXRyNzAzRnN0YlN5bmtTSWVNRnZ1cWlJdWtNNEkyR21MZUpySEw2LU1iWUtSYXRZUl94UUU3R2ozNDNNYi13bTN4TFpvVHFLZDB0b2trNmdObUNMSEFmVGZFQk4?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8955,
+          35.4975
+        ],
+        [
+          33.8945,
+          35.504
+        ],
+        [
+          33.8925,
+          35.509
+        ]
+      ]
+    },
     {
       "id": "assad-highway-bir-hassan-airport-2027-01-01T1837",
       "spot": "Assad Highway (Bir Hassan - airport)",
