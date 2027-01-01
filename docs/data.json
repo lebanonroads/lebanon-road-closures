@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:21:04Z",
+  "generated_at": "2027-01-01T16:46:03Z",
   "window_hours": 12,
   "entries": [
     {
@@ -66,6 +66,40 @@
           35.4725
         ]
       ]
+    },
+    {
+      "id": "beirut-place-33-897-35-477-2027-01-01T0620",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "likely_open",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2027-01-01T06:20:30Z",
+      "note": "Placed at the town centre; the exact road is not known. «حزب الله» يقطع طرقاً رئيسة في بيروت - الاتحاد للأخبار. «حزب الله» يقطع طرقاً رئيسة في بيروت  الاتحاد للأخبار",
+      "note_ar": "«حزب الله» يقطع طرقاً رئيسة في بيروت - الاتحاد للأخبار. «حزب الله» يقطع طرقاً رئيسة في بيروت  الاتحاد للأخبار",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNVjhXbG9WMHBXbUNyWF9wY1dEN2YyVUhyek5ub01OWVA2MldLczlzTlpadHpLVUp4aWJwNDlHZ2RMTDl5MmltMjhEQWthSnRzV1puSzc3QUEtWnR6cjQxTGt1OGl5QXZoN3pKcEJhUTVXVy1kNGdXMHNvVTlkS1Bfcl9Malc4UXhNNjBZd1RMQUNHMk92ZUxjTk9vRjlLU3VRRndwdm5INlMxdTFkNzhQU3BDbFEwZDZxRE0wUnVZNGg2QzBGYTdPaXhScTFFZXdydDgwc3p0ZXRKbHBuRzJsbDdOX2Y3dmRfRVJzWWhvcmtPaUQ5QTFMMjlRWlZZLUJJdmZvWWlRNmZIR3BPZHBkT2F5ZFJIbkd1UDh0clpHWW9aNnVCaWFrVmQ3dW5VZzhXWFBaRXZiQ0kxdnloUlZieThkOXVZb294QTJyVWFvMFN4LWZCZVhCa1RGYnJRWnFBVDgxMWw5U0dSNk1oM0thb3BhVnNpLWlhdmMw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ],
+      "checked": "2027-01-01T16:46:03Z",
+      "checks": 1,
+      "since": "2027-01-01T16:46:03Z",
+      "traffic_check": "none"
     }
   ]
 }
