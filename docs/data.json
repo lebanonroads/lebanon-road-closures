@@ -12,10 +12,14 @@
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2027-01-01T20:02:21Z",
-      "note": "إعادة فتح أوتوستراد زياد الرحباني - Lebanon ON. إعادة فتح أوتوستراد زياد الرحباني  Lebanon ON",
-      "note_ar": "إعادة فتح أوتوستراد زياد الرحباني - Lebanon ON. إعادة فتح أوتوستراد زياد الرحباني  Lebanon ON",
+      "t": "2027-01-01T19:52:00Z",
+      "note": "Assad (Ziad Rahbani) Highway reopened after a second brief closure.",
+      "note_ar": "إعادة فتح أوتوستراد زياد الرحباني بعد قطعه لفترة وجيزة للمرة الثانية.",
       "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313754"
+        },
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wX1NEQmpxYkZkYWJRUGRRT09SLWhaMWZCd25XaFMySEc5N1hveEVhSnlneGt6Z3BoMUNEb1lQaEVIZzBXRVVLU2Z6cUJzdw?oc=5"
