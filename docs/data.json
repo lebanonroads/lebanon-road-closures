@@ -1,7 +1,37 @@
 {
-  "generated_at": "2027-01-01T20:56:16Z",
+  "generated_at": "2027-01-01T21:26:15Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "beirut-place-33-897-35-477-2027-01-01T2051",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
+      "status": "reopened",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "town",
+      "t": "2027-01-01T20:51:45Z",
+      "note": "Placed at the town centre; the exact road is not known. التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا - Lebanon Debate. التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا  Lebanon Debate",
+      "note_ar": "التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا - Lebanon Debate. التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا  Lebanon Debate",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNSlYwNVRNTm11cEtNVWl4dkp5UkVWdm5TNUV1cTBrQnRvQlFYNFVGZDRVR1hFZ1ZCRWNhdTJtck9xUi1ZeXE4UmsxQ2FPZGtVQXRjM2t3MkJDRDNwZ3VmSFpTcVZscXNJN0Z6YWFaTkVCNWRkeWdrLXg0VU5KRHJCTVdpZHJXdWdtbDRYelIwdkEyckpWTmw4bkFXOEZ6elBqYm1QakpreEVOQzNYc1pKRVdPdkhSZmQxcnh4NmJ6YnhxNmxtY3JPM1cyY3JMa1k4WVNSd0NHa3NUVi1Hc2RQS2VxTU0wZS1TN01WVlBfbXRjcUFKVmNpVGlvYkdxUTdHWDcxNEdEbU9YaGN4ZER0bHpMZEFIV2VGR3VqTWFVV0Y3Q1lpLWtKVFNrNnJBWXkySllMbkViNXRkZy1FS0lqZjE5ZGU2N3E5Ym04Skxud1pzU1d3THFBY1d2cXZNTU1wU2c1TGNsWFc4VXVoRkZ0WVNVMjlEREFfSWE1dzJOVWhsR2JTc1R4OXhYWnhBbGd0d2xJVUpTOTBKdW1CX1VBNVoyTEFqU0tSd2gzajU1cEc0Sm05MXk3endCYU9xUEg4QkhtSXZKOXlqVmZjR1A4cVUxMzRfWFQ4Z0IzZ1lUTnRLOWhHSTNOLWFSMG5BR0lYckNuOEVscWMtd01Oc3c?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.89712,
+          35.47723
+        ],
+        [
+          33.89472,
+          35.47963
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2027-01-01T1904",
       "spot": "Ring Bridge (Fouad Chehab)",
