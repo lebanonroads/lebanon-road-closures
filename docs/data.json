@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:36:14Z",
+  "generated_at": "2027-01-01T19:41:14Z",
   "window_hours": 12,
   "entries": [
     {
@@ -48,45 +48,6 @@
         ]
       ],
       "last": "2027-01-01T19:14:59Z"
-    },
-    {
-      "id": "assad-highway-bir-hassan-airport-2027-01-01T1837",
-      "spot": "Assad Highway (Bir Hassan - airport)",
-      "name": "Assad Highway (Bir Hassan - airport)",
-      "name_ar": "أوتوستراد الأسد",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T18:37:55Z",
-      "note": "Assad Highway (Ziad Rahbani) reopened after a short closure opposite Al-Mahdi school.",
-      "note_ar": "إعادة فتح أوتوستراد زياد الرحباني (الأسد) بعد إقفاله لدقائق مقابل مدرسة المهدي.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205571"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313740"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/357106"
-        }
-      ],
-      "path": [
-        [
-          33.862,
-          35.491
-        ],
-        [
-          33.847,
-          35.4925
-        ]
-      ],
-      "last": "2027-01-01T18:37:55Z"
     },
     {
       "id": "sainiq-ghazieh-sea-road-2027-01-01T1648",
