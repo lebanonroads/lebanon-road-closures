@@ -77,38 +77,66 @@
       "last": "2027-01-01T15:27:40Z"
     },
     {
-      "id": "beirut-place-33-897-35-477-2027-01-01T0620",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "likely_open",
-      "confirmed": false,
+      "id": "sainiq-ghazieh-sea-road-2027-01-01T1648",
+      "spot": "Sainiq - Ghazieh sea road",
+      "name": "Sainiq - Ghazieh sea road",
+      "name_ar": "الطريق البحرية سينيق - الغازية",
+      "area": "Sidon",
+      "status": "closed",
+      "confirmed": true,
       "cause": "Protest",
-      "precision": "town",
-      "t": "2027-01-01T06:20:30Z",
-      "note": "Placed at the town centre; the exact road is not known. «حزب الله» يقطع طرقاً رئيسة في بيروت - الاتحاد للأخبار. «حزب الله» يقطع طرقاً رئيسة في بيروت  الاتحاد للأخبار",
-      "note_ar": "«حزب الله» يقطع طرقاً رئيسة في بيروت - الاتحاد للأخبار. «حزب الله» يقطع طرقاً رئيسة في بيروت  الاتحاد للأخبار",
+      "precision": "spot",
+      "t": "2027-01-01T16:48:00Z",
+      "note": "Sea road between Sainiq and Ghazieh closed by a sit-in called by Hezbollah (NNA).",
+      "note_ar": "قطع الطريق البحرية بين سينيق والغازية بسبب وقفة احتجاجية دعا إليها حزب الله (الوكالة الوطنية).",
       "sources": [
         {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNVjhXbG9WMHBXbUNyWF9wY1dEN2YyVUhyek5ub01OWVA2MldLczlzTlpadHpLVUp4aWJwNDlHZ2RMTDl5MmltMjhEQWthSnRzV1puSzc3QUEtWnR6cjQxTGt1OGl5QXZoN3pKcEJhUTVXVy1kNGdXMHNvVTlkS1Bfcl9Malc4UXhNNjBZd1RMQUNHMk92ZUxjTk9vRjlLU3VRRndwdm5INlMxdTFkNzhQU3BDbFEwZDZxRE0wUnVZNGg2QzBGYTdPaXhScTFFZXdydDgwc3p0ZXRKbHBuRzJsbDdOX2Y3dmRfRVJzWWhvcmtPaUQ5QTFMMjlRWlZZLUJJdmZvWWlRNmZIR3BPZHBkT2F5ZFJIbkd1UDh0clpHWW9aNnVCaWFrVmQ3dW5VZzhXWFBaRXZiQ0kxdnloUlZieThkOXVZb294QTJyVWFvMFN4LWZCZVhCa1RGYnJRWnFBVDgxMWw5U0dSNk1oM0thb3BhVnNpLWlhdmMw?oc=5"
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313717"
         }
       ],
       "path": [
         [
-          33.89712,
-          35.47723
+          33.538,
+          35.364
         ],
         [
-          33.89472,
-          35.47963
+          33.524,
+          35.359
         ]
       ],
-      "checked": "2027-01-01T16:46:03Z",
-      "checks": 1,
-      "since": "2027-01-01T16:46:03Z",
-      "traffic_check": "none"
+      "last": "2027-01-01T16:48:00Z"
+    },
+    {
+      "id": "taalabaya-jalala-2027-01-01T1704",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا - جلالا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-01T17:04:00Z",
+      "note": "Taalabaya-Jalala road closed in both directions, a reporter says; no reason was given.",
+      "note_ar": "قطع طريق تعلبايا - جلالا بالاتجاهين بحسب مراسل، ولم يُذكر السبب.",
+      "sources": [
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313721"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ],
+      "last": "2027-01-01T17:04:00Z"
     }
   ]
 }
