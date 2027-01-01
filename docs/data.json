@@ -13,8 +13,8 @@
       "cause": "Protest",
       "precision": "spot",
       "t": "2027-01-01T19:04:57Z",
-      "note": "التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين - LBCI Lebanon. التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين  LBCI Lebanon",
-      "note_ar": "التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين - LBCI Lebanon. التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين  LBCI Lebanon",
+      "note": "Protesters blocked the Ring Bridge towards Phoenicia (traffic control).",
+      "note_ar": "محتجّون قطعوا السير على جسر الرينغ باتجاه فينيسيا (التحكم المروري).",
       "sources": [
         {
           "name": "Google News",
@@ -23,6 +23,14 @@
         {
           "name": "Google News",
           "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxNUXlFeDRWSUo2MWZ5LVNub1FRWkItLVV6SElYUzVHUE5YWnFoUXBvM0MyREZjMFQwWTI0T0IxUzN0c2wwX2RqdmtlYnY0Rm9SUmxWWlBQYjJwMWNOMDZaYmpHaEtLUnZxTUZMWE5jbExEUWVtdGUxRHhrd1dRbHhtVnVvNGtUeGZFYVR3c2hxRVczR0ZVQThlM0ZINjZfVGZHbUxEb0JGT2FfMlpxb3lMWEw5QmEtMkc5S2xXcGNlS2YybG1hSFI5d3BFUmU0RzkzR096cDJsaFJwM1hkMGFNQVhVWHBWeV90c2padzkzeFFERGpsV2FlZV9TZnBPVnBVYk8xcUJoZmwxTkkwakk5bnB1WVhpVmhBY3dnWU0zcnQ4WUNkZWZtcDlNQXdoWjdYaUx4ZXY4ZUFGVllXZUVWZDNmZDd1TklKajVwMEg5bEctTGN6ZmJiU0FuQ3NFMmxILS0xeG1UZU0xc1U2YkZHellqVi1pdVlWaEZ2NUxhckV0eFl2a2l1eUd1YlhRU3RDMVJUQ1lQX3N5R1RubHhqNFpDUnNHcVpySWFEaEdRTVdsQUJGYlNKMzBsNHkwTVViV3E1b0NScV9OOW15Ylk4aXVUa0w0LXJqVjBJT0g3M1NlMDg5WHpCVEdVa3g5cHFYMEpZMVAxblh0azVoRWh1Y3hhUjVDRlBFYjZJcmxaVnpfSS1RWE02WmVOMk1ISmp5MmFIZk1QYnludjgtNnVUSUZreGFEYWFQdkFKV28yM3BRLUV5VTZQcHhCMTlKcFlERjJJS0EyRnIwWGdiTWpPbDRuMjk?oc=5"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313745"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/357110"
         }
       ],
       "path": [
@@ -47,17 +55,25 @@
       "name": "Assad Highway (Bir Hassan - airport)",
       "name_ar": "أوتوستراد الأسد",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2027-01-01T18:37:55Z",
-      "note": "قطع اوتوستراد الأسد مقابل مدرسة المهدي",
-      "note_ar": "قطع اوتوستراد الأسد مقابل مدرسة المهدي",
+      "note": "Assad Highway (Ziad Rahbani) reopened after a short closure opposite Al-Mahdi school.",
+      "note_ar": "إعادة فتح أوتوستراد زياد الرحباني (الأسد) بعد إقفاله لدقائق مقابل مدرسة المهدي.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
           "url": "https://t.me/bintjbeilnews/205571"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313740"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/357106"
         }
       ],
       "path": [
@@ -69,7 +85,8 @@
           33.847,
           35.4925
         ]
-      ]
+      ],
+      "last": "2027-01-01T18:37:55Z"
     },
     {
       "id": "taalabaya-jalala-2027-01-01T1704",
@@ -77,13 +94,13 @@
       "name": "Taalabaya / Jalala",
       "name_ar": "تعلبايا - جلالا",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2027-01-01T17:04:00Z",
-      "note": "Taalabaya-Jalala road closed in both directions (NNA); no reason was given.",
-      "note_ar": "قطع طريق تعلبايا - جلالا بالاتجاهين (الوكالة الوطنية)، ولم يُذكر السبب.",
+      "t": "2027-01-01T18:36:00Z",
+      "note": "Security forces reopened the Jalala road in both directions (NNA).",
+      "note_ar": "القوى الأمنية أعادت فتح طريق جلالا بالاتجاهين (الوكالة الوطنية).",
       "sources": [
         {
           "name": "Lebanon Debate (Telegram)",
@@ -96,6 +113,14 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/357092"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313741"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/357104"
         }
       ],
       "path": [
@@ -108,7 +133,7 @@
           35.89
         ]
       ],
-      "last": "2027-01-01T17:39:58Z"
+      "last": "2027-01-01T18:36:00Z"
     },
     {
       "id": "sainiq-ghazieh-sea-road-2027-01-01T1648",
