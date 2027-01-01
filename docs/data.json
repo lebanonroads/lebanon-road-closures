@@ -1,38 +1,34 @@
 {
-  "generated_at": "2027-01-01T20:51:15Z",
+  "generated_at": "2027-01-01T20:56:16Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "assad-highway-bir-hassan-airport-2027-01-01T2002",
-      "spot": "Assad Highway (Bir Hassan - airport)",
-      "name": "Assad Highway (Bir Hassan - airport)",
-      "name_ar": "أوتوستراد الأسد",
-      "area": "Beirut southern suburbs",
+      "id": "beirut-place-33-897-35-477-2027-01-01T2053",
+      "spot": "Beirut|place@33.897,35.477",
+      "name": "Beirut",
+      "name_ar": "بيروت",
+      "area": "",
       "status": "reopened",
-      "confirmed": false,
+      "confirmed": true,
       "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T19:52:00Z",
-      "note": "Assad (Ziad Rahbani) Highway reopened after a second brief closure.",
-      "note_ar": "إعادة فتح أوتوستراد زياد الرحباني بعد قطعه لفترة وجيزة للمرة الثانية.",
+      "precision": "town",
+      "t": "2027-01-01T20:53:38Z",
+      "note": "Placed at the town centre; the exact road is not known. 🚨 التحكم المروري: جميع الطرقات والتقاطعات سالكة حالياً في مدينة بيروت",
+      "note_ar": "🚨 التحكم المروري: جميع الطرقات والتقاطعات سالكة حالياً في مدينة بيروت",
       "sources": [
         {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313754"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wX1NEQmpxYkZkYWJRUGRRT09SLWhaMWZCd25XaFMySEc5N1hveEVhSnlneGt6Z3BoMUNEb1lQaEVIZzBXRVVLU2Z6cUJzdw?oc=5"
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211184"
         }
       ],
       "path": [
         [
-          33.862,
-          35.491
+          33.89712,
+          35.47723
         ],
         [
-          33.847,
-          35.4925
+          33.89472,
+          35.47963
         ]
       ]
     },
