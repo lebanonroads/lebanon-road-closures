@@ -3,48 +3,18 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "beirut-place-33-897-35-477-2027-01-01T2053",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2027-01-01T20:53:38Z",
-      "note": "Placed at the town centre; the exact road is not known. 🚨 التحكم المروري: جميع الطرقات والتقاطعات سالكة حالياً في مدينة بيروت",
-      "note_ar": "🚨 التحكم المروري: جميع الطرقات والتقاطعات سالكة حالياً في مدينة بيروت",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211184"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ]
-    },
-    {
       "id": "ring-bridge-fouad-chehab-2027-01-01T1904",
       "spot": "Ring Bridge (Fouad Chehab)",
       "name": "Ring Bridge (Fouad Chehab)",
       "name_ar": "جسر الرينغ",
       "area": "Beirut",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2027-01-01T19:04:57Z",
-      "note": "Protesters blocked the Ring Bridge towards Phoenicia (traffic control).",
-      "note_ar": "محتجّون قطعوا السير على جسر الرينغ باتجاه فينيسيا (التحكم المروري).",
+      "t": "2027-01-01T20:44:00Z",
+      "note": "The Ring Bridge is open again: the traffic room says all Beirut roads are clear.",
+      "note_ar": "جسر الرينغ سالك مجدداً: التحكم المروري يؤكد أن جميع طرقات بيروت سالكة.",
       "sources": [
         {
           "name": "Google News",
@@ -61,6 +31,10 @@
         {
           "name": "MTV Lebanon (Telegram)",
           "url": "https://t.me/MTVLebanonNews/357110"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/313763"
         }
       ],
       "path": [
@@ -76,8 +50,7 @@
           33.8925,
           35.509
         ]
-      ],
-      "last": "2027-01-01T19:14:59Z"
+      ]
     }
   ]
 }
