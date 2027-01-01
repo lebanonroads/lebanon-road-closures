@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T19:51:14Z",
+  "generated_at": "2027-01-01T20:16:14Z",
   "window_hours": 12,
   "entries": [
     {
-      "id": "assad-highway-bir-hassan-airport-2027-01-01T1942",
+      "id": "assad-highway-bir-hassan-airport-2027-01-01T2002",
       "spot": "Assad Highway (Bir Hassan - airport)",
       "name": "Assad Highway (Bir Hassan - airport)",
       "name_ar": "أوتوستراد الأسد",
       "area": "Beirut southern suburbs",
-      "status": "closed",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
-      "t": "2027-01-01T19:42:21Z",
-      "note": "قطع الطريق عند أوتوستراد زياد الرحباني - Lebanon ON. قطع الطريق عند أوتوستراد زياد الرحباني  Lebanon ON",
-      "note_ar": "قطع الطريق عند أوتوستراد زياد الرحباني - Lebanon ON. قطع الطريق عند أوتوستراد زياد الرحباني  Lebanon ON",
+      "t": "2027-01-01T20:02:21Z",
+      "note": "إعادة فتح أوتوستراد زياد الرحباني - Lebanon ON. إعادة فتح أوتوستراد زياد الرحباني  Lebanon ON",
+      "note_ar": "إعادة فتح أوتوستراد زياد الرحباني - Lebanon ON. إعادة فتح أوتوستراد زياد الرحباني  Lebanon ON",
       "sources": [
         {
           "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xZ2pfSFB4RGtGa3RodWlQb29rOUx5QXBPTkxZcWxMMXRRY3hLWjVOOHVpcy1qWVFYMjdMaV9XSFAzdVh0X1hWV1E5VjhNZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wX1NEQmpxYkZkYWJRUGRRT09SLWhaMWZCd25XaFMySEc5N1hveEVhSnlneGt6Z3BoMUNEb1lQaEVIZzBXRVVLU2Z6cUJzdw?oc=5"
         }
       ],
       "path": [
