@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:41:15Z",
+  "generated_at": "2027-01-01T20:51:15Z",
   "window_hours": 12,
   "entries": [
     {
@@ -82,41 +82,6 @@
         ]
       ],
       "last": "2027-01-01T19:14:59Z"
-    },
-    {
-      "id": "sainiq-ghazieh-sea-road-2027-01-01T1648",
-      "spot": "Sainiq - Ghazieh sea road",
-      "name": "Sainiq - Ghazieh sea road",
-      "name_ar": "الطريق البحرية سينيق - الغازية",
-      "area": "Sidon",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T16:48:00Z",
-      "note": "Sea road between Sainiq and Ghazieh closed by a sit-in called by Hezbollah (NNA).",
-      "note_ar": "قطع الطريق البحرية بين سينيق والغازية بسبب وقفة احتجاجية دعا إليها حزب الله (الوكالة الوطنية).",
-      "sources": [
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/313717"
-        }
-      ],
-      "path": [
-        [
-          33.538,
-          35.364
-        ],
-        [
-          33.524,
-          35.359
-        ]
-      ],
-      "last": "2027-01-01T16:48:00Z",
-      "checked": "2027-01-01T19:51:14Z",
-      "checks": 1,
-      "since": "2027-01-01T19:51:14Z",
-      "traffic_check": "none"
     }
   ]
 }
