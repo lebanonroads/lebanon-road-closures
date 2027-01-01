@@ -1,5 +1,66 @@
 {
-  "generated_at": "2027-01-01T15:06:04Z",
+  "generated_at": "2027-01-01T15:26:03Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "manara-corniche-traffic-2027-01-01T1522",
+      "spot": "Manara / Corniche#traffic",
+      "name": "Manara / Corniche",
+      "name_ar": "المنارة",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2027-01-01T15:22:24Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة - VDL NEWS. التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة  VDL NEWS",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة - VDL NEWS. التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00SGU2VlJtLVpNQVRyUUNiXzdpc09sRFl5VUUzNXUxay1YZ1RFdDFpNk5sY2RFRUlQbEtfUTU1MWRnX1JfVXlKdlNKcw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.899,
+          35.472
+        ],
+        [
+          33.896,
+          35.479
+        ]
+      ]
+    },
+    {
+      "id": "raouche-traffic-2027-01-01T1522",
+      "spot": "Raouche#traffic",
+      "name": "Raouche",
+      "name_ar": "الروشة",
+      "area": "Beirut",
+      "status": "traffic",
+      "confirmed": true,
+      "cause": "Traffic",
+      "precision": "spot",
+      "t": "2027-01-01T15:22:24Z",
+      "note": "التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة - VDL NEWS. التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة  VDL NEWS",
+      "note_ar": "التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة - VDL NEWS. التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة  VDL NEWS",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00SGU2VlJtLVpNQVRyUUNiXzdpc09sRFl5VUUzNXUxay1YZ1RFdDFpNk5sY2RFRUlQbEtfUTU1MWRnX1JfVXlKdlNKcw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8905,
+          35.4725
+        ],
+        [
+          33.8865,
+          35.4725
+        ]
+      ]
+    }
+  ]
 }
