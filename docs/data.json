@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:00:47Z",
+  "generated_at": "2027-01-01T10:20:47Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Mhamra highway",
       "name_ar": "أوتوستراد المحمرة",
       "area": "Akkar",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -30,7 +30,11 @@
           34.5129,
           35.9746
         ]
-      ]
+      ],
+      "checked": "2027-01-01T10:20:47Z",
+      "checks": 1,
+      "since": "2027-01-01T10:20:47Z",
+      "traffic_check": "none"
     }
   ]
 }
