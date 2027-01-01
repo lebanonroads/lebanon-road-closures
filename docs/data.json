@@ -1,7 +1,37 @@
 {
-  "generated_at": "2027-01-01T19:41:14Z",
+  "generated_at": "2027-01-01T19:51:14Z",
   "window_hours": 12,
   "entries": [
+    {
+      "id": "assad-highway-bir-hassan-airport-2027-01-01T1942",
+      "spot": "Assad Highway (Bir Hassan - airport)",
+      "name": "Assad Highway (Bir Hassan - airport)",
+      "name_ar": "أوتوستراد الأسد",
+      "area": "Beirut southern suburbs",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-01T19:42:21Z",
+      "note": "قطع الطريق عند أوتوستراد زياد الرحباني - Lebanon ON. قطع الطريق عند أوتوستراد زياد الرحباني  Lebanon ON",
+      "note_ar": "قطع الطريق عند أوتوستراد زياد الرحباني - Lebanon ON. قطع الطريق عند أوتوستراد زياد الرحباني  Lebanon ON",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xZ2pfSFB4RGtGa3RodWlQb29rOUx5QXBPTkxZcWxMMXRRY3hLWjVOOHVpcy1qWVFYMjdMaV9XSFAzdVh0X1hWV1E5VjhNZw?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.862,
+          35.491
+        ],
+        [
+          33.847,
+          35.4925
+        ]
+      ]
+    },
     {
       "id": "ring-bridge-fouad-chehab-2027-01-01T1904",
       "spot": "Ring Bridge (Fouad Chehab)",
@@ -55,7 +85,7 @@
       "name": "Sainiq - Ghazieh sea road",
       "name_ar": "الطريق البحرية سينيق - الغازية",
       "area": "Sidon",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": true,
       "cause": "Protest",
       "precision": "spot",
@@ -78,7 +108,11 @@
           35.359
         ]
       ],
-      "last": "2027-01-01T16:48:00Z"
+      "last": "2027-01-01T16:48:00Z",
+      "checked": "2027-01-01T19:51:14Z",
+      "checks": 1,
+      "since": "2027-01-01T19:51:14Z",
+      "traffic_check": "none"
     }
   ]
 }
