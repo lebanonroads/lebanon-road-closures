@@ -1,41 +1,5 @@
 {
   "generated_at": "2027-01-01T06:15:47Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "beirut-place-33-897-35-477-2027-01-01T0542",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "reopened",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "town",
-      "t": "2027-01-01T05:42:21Z",
-      "note": "Placed at the town centre; the exact road is not known. التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا - Lebanon ON. التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا  Lebanon ON",
-      "note_ar": "التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا - Lebanon ON. التحكم المروري: جميع الطرقات والتقاطعات في بيروت سالكة حاليًا  Lebanon ON",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHMXZRVG1EdFFtazNQcUNtZHczOVRTb0U3TW5rNW9PUHBkMXY1UnJaTFZiTnQtVjNQZ0R4Q2RHOVdvVS15NzVKaTF1TUtaZw?oc=5"
-        },
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOS3d5ZTlnMTlBYUV0ME42YmZmRzN4TmF5M0NxZzhkMTBzcFUtSFNTak1JLWVhcC1wUlVVZ0lNUVdvdF9sZG1vNGtHWHlOTVNxM1lzY3RfSm1PczlFVlJXM0FaUnZNLTJhVEdtS3JidWVQQ19lVkxKbU0wWXliVkM5WHJNcHlEZS0tczcyY0tENk9Nd1kzQU83Z0VMWUVkTWMtYlJ0OEVmWFFTX0ZqQWZ1SDk2ems5MUF5aHZSaHlPT09fRkNKRTZpbEV4Y29kakhQU1gwb2F3dTc3RTBEZ0dHaHpxdDlzSFRrN1MtVHJaSFZuOVZBOHNOOHVfYU1TOGUtSUwwYjNZT1dFSmtDbVFIZ1otcnNpN1p0UEtxcWlyQXFlck1zejdSZGxMWjV2eUVjNGVWX1YwODhFQy1rNm9DdXRUd2NqTUQ3TTV6cjQ2YldlcnV1SXhwelRiZExHdHNuSTRCMGI2YjZXS3VQcmNIcjJ0UjJFUFlxZGlCV002WTlBTEJSaHI0YjFwRVZRM2JMd2JBM2ZOT0czdXZBVlZVR2RlbHNRWGNOMXRXNDNnYjlYd293MjJwQm5VWU5IaFZ1V0otTmgxMFBFOGtaSl8yZ2MzZlpKa1dQazd4TGZ3bEFEYUJMUk1PVmt6RGRxQ0NJNllONUo1V25mUzdlTWxNREh6b2llODRZenVFV2prXzJmU3FELXJKQ2RPUVo1X0JKR3BSbUF3V0lzV1BWeUIzaWJ1MHdpaGNmSlg1QlJoZHRkbV9XOFE?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.89712,
-          35.47723
-        ],
-        [
-          33.89472,
-          35.47963
-        ]
-      ],
-      "last": "2027-01-01T05:44:04Z"
-    }
-  ]
+  "entries": []
 }
