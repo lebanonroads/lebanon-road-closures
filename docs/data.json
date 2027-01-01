@@ -3,18 +3,18 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "halba-place-34-546-36-077-2027-01-01T0718",
-      "spot": "Halba|place@34.546,36.077",
-      "name": "Halba",
-      "name_ar": "حلبا",
-      "area": "",
+      "id": "mhamra-highway-2027-01-01T0718",
+      "spot": "Mhamra highway",
+      "name": "Mhamra highway",
+      "name_ar": "أوتوستراد المحمرة",
+      "area": "Akkar",
       "status": "closed",
       "confirmed": true,
       "cause": "Protest",
-      "precision": "town",
+      "precision": "spot",
       "t": "2027-01-01T07:18:41Z",
-      "note": "Placed at the town centre; the exact road is not known. التحكم المروري: قطع السير بشكل جزئي على اوتوسترادالمحمرة باتجاه حلبا - الوكالة الوطنية للإعلام. التحكم المروري: قطع السير بشكل جزئي على اوتوسترادالمحمرة باتجاه حلبا  الوكالة الوطنية للإعلام",
-      "note_ar": "التحكم المروري: قطع السير بشكل جزئي على اوتوسترادالمحمرة باتجاه حلبا - الوكالة الوطنية للإعلام. التحكم المروري: قطع السير بشكل جزئي على اوتوسترادالمحمرة باتجاه حلبا  الوكالة الوطنية للإعلام",
+      "note": "Partly closed towards Halba, per the traffic control centre; cause not stated.",
+      "note_ar": "قطع جزئي للسير باتجاه حلبا بحسب التحكم المروري، والسبب غير مذكور.",
       "sources": [
         {
           "name": "Google News",
@@ -23,12 +23,12 @@
       ],
       "path": [
         [
-          34.54622,
-          36.07675
+          34.5044,
+          35.9646
         ],
         [
-          34.54382,
-          36.07915
+          34.5129,
+          35.9746
         ]
       ]
     }
