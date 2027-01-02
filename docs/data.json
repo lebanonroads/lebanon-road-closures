@@ -1,5 +1,76 @@
 {
-  "generated_at": "2027-01-02T16:06:53Z",
+  "generated_at": "2027-01-02T16:32:03Z",
   "window_hours": 12,
-  "entries": []
+  "entries": [
+    {
+      "id": "taalabaya-jalala-2027-01-02T1628",
+      "spot": "Taalabaya / Jalala",
+      "name": "Taalabaya / Jalala",
+      "name_ar": "تعلبايا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-02T16:28:16Z",
+      "note": "قطع السير على جسر جلالا - شتورا",
+      "note_ar": "قطع السير على جسر جلالا - شتورا",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205969"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211657"
+        }
+      ],
+      "path": [
+        [
+          33.813,
+          35.865
+        ],
+        [
+          33.818,
+          35.89
+        ]
+      ],
+      "last": "2027-01-02T16:29:50Z"
+    },
+    {
+      "id": "chtaura-2027-01-02T1628",
+      "spot": "Chtaura",
+      "name": "Chtaura",
+      "name_ar": "شتورا",
+      "area": "Bekaa",
+      "status": "closed",
+      "confirmed": false,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-02T16:28:16Z",
+      "note": "قطع السير على جسر جلالا - شتورا",
+      "note_ar": "قطع السير على جسر جلالا - شتورا",
+      "sources": [
+        {
+          "name": "Bint Jbeil News (Telegram)",
+          "url": "https://t.me/bintjbeilnews/205969"
+        },
+        {
+          "name": "Nabatieh Online (Telegram)",
+          "url": "https://t.me/nabatiehchannel/211657"
+        }
+      ],
+      "path": [
+        [
+          33.818,
+          35.84
+        ],
+        [
+          33.813,
+          35.865
+        ]
+      ],
+      "last": "2027-01-02T16:29:50Z"
+    }
+  ]
 }
