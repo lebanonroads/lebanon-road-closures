@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T20:17:03Z",
+  "generated_at": "2027-01-02T20:32:03Z",
   "window_hours": 12,
   "entries": [
     {
@@ -39,49 +39,6 @@
           35.491
         ]
       ]
-    },
-    {
-      "id": "taalabaya-jalala-2027-01-02T1628",
-      "spot": "Taalabaya / Jalala",
-      "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا / جلالا",
-      "area": "Bekaa",
-      "status": "likely_open",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-02T16:28:16Z",
-      "note": "Hezbollah supporters blocked the road at Jalala bridge, near Chtaura.",
-      "note_ar": "مناصرو حزب الله يقطعون السير على جسر جلالا - شتورا.",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205969"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211657"
-        },
-        {
-          "name": "Lebanon Debate (Telegram)",
-          "url": "https://t.me/lebanondebate/314156"
-        }
-      ],
-      "path": [
-        [
-          33.813,
-          35.865
-        ],
-        [
-          33.818,
-          35.89
-        ]
-      ],
-      "last": "2027-01-02T16:32:00Z",
-      "checked": "2027-01-02T19:32:03Z",
-      "checks": 1,
-      "since": "2027-01-02T19:32:03Z",
-      "traffic_check": "none"
     }
   ]
 }
