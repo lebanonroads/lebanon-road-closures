@@ -1,44 +1,5 @@
 {
-  "generated_at": "2027-01-02T20:57:03Z",
+  "generated_at": "2027-01-02T21:17:04Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "airport-road-2027-01-02T2017",
-      "spot": "Airport road",
-      "name": "Airport road",
-      "name_ar": "طريق المطار",
-      "area": "Beirut southern suburbs",
-      "status": "reopened",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-02T20:17:00Z",
-      "note": "The airport road was blocked with burning tyres for a while, then reopened.",
-      "note_ar": "قُطع طريق المطار بالإطارات المشتعلة لبعض الوقت ثم أُعيد فتحه.",
-      "sources": [
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211741"
-        },
-        {
-          "name": "MTV Lebanon (Telegram)",
-          "url": "https://t.me/MTVLebanonNews/357510"
-        }
-      ],
-      "path": [
-        [
-          33.864,
-          35.497
-        ],
-        [
-          33.846,
-          35.494
-        ],
-        [
-          33.83,
-          35.491
-        ]
-      ]
-    }
-  ]
+  "entries": []
 }
