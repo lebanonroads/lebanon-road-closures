@@ -1,44 +1,5 @@
 {
   "generated_at": "2027-01-02T02:11:27Z",
   "window_hours": 12,
-  "entries": [
-    {
-      "id": "ring-bridge-fouad-chehab-2027-01-01T1927",
-      "spot": "Ring Bridge (Fouad Chehab)",
-      "name": "Ring Bridge (Fouad Chehab)",
-      "name_ar": "جسر الرينغ",
-      "area": "Beirut",
-      "status": "likely_open",
-      "confirmed": true,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-01T19:27:21Z",
-      "note": "التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين - Lebanon ON. التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين  Lebanon ON",
-      "note_ar": "التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين - Lebanon ON. التحكم المروري: قطع السير على جسر الرينغ باتّجاه فينيسيا من قبل بعض المحتجّين  Lebanon ON",
-      "sources": [
-        {
-          "name": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GZE9zTTBneDhmeEtBT0tseDBMZG12cWRfM0kzR0dRR3ViaFAzcGZydU53Nnc0QzlJSUVid09admhQV2REd3JWNVJMdE80QQ?oc=5"
-        }
-      ],
-      "path": [
-        [
-          33.8955,
-          35.4975
-        ],
-        [
-          33.8945,
-          35.504
-        ],
-        [
-          33.8925,
-          35.509
-        ]
-      ],
-      "checked": "2027-01-02T01:46:27Z",
-      "checks": 1,
-      "since": "2027-01-02T01:46:27Z",
-      "traffic_check": "none"
-    }
-  ]
+  "entries": []
 }
