@@ -3,32 +3,40 @@
   "window_hours": 12,
   "entries": [
     {
-      "id": "beirut-place-33-897-35-477-2027-01-02T2012",
-      "spot": "Beirut|place@33.897,35.477",
-      "name": "Beirut",
-      "name_ar": "بيروت",
-      "area": "",
-      "status": "closed",
+      "id": "airport-road-2027-01-02T2017",
+      "spot": "Airport road",
+      "name": "Airport road",
+      "name_ar": "طريق المطار",
+      "area": "Beirut southern suburbs",
+      "status": "reopened",
       "confirmed": false,
       "cause": "Protest",
-      "precision": "town",
-      "t": "2027-01-02T20:12:32Z",
-      "note": "Placed at the town centre; the exact road is not known. 🚨قطع طريق مطار بيروت بالاطارات المشتعلة (النهار)",
-      "note_ar": "🚨قطع طريق مطار بيروت بالاطارات المشتعلة (النهار)",
+      "precision": "spot",
+      "t": "2027-01-02T20:17:00Z",
+      "note": "The airport road was blocked with burning tyres for a while, then reopened.",
+      "note_ar": "قُطع طريق المطار بالإطارات المشتعلة لبعض الوقت ثم أُعيد فتحه.",
       "sources": [
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211741"
+        },
+        {
+          "name": "MTV Lebanon (Telegram)",
+          "url": "https://t.me/MTVLebanonNews/357510"
         }
       ],
       "path": [
         [
-          33.89712,
-          35.47723
+          33.864,
+          35.497
         ],
         [
-          33.89472,
-          35.47963
+          33.846,
+          35.494
+        ],
+        [
+          33.83,
+          35.491
         ]
       ]
     },
