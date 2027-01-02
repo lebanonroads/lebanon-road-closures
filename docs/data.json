@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T19:27:03Z",
+  "generated_at": "2027-01-02T19:32:03Z",
   "window_hours": 12,
   "entries": [
     {
@@ -8,7 +8,7 @@
       "name": "Taalabaya / Jalala",
       "name_ar": "تعلبايا / جلالا",
       "area": "Bekaa",
-      "status": "closed",
+      "status": "likely_open",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
@@ -39,7 +39,11 @@
           35.89
         ]
       ],
-      "last": "2027-01-02T16:32:00Z"
+      "last": "2027-01-02T16:32:00Z",
+      "checked": "2027-01-02T19:32:03Z",
+      "checks": 1,
+      "since": "2027-01-02T19:32:03Z",
+      "traffic_check": "none"
     }
   ]
 }
