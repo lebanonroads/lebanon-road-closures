@@ -1,7 +1,7 @@
 {
   "telegram": {
     "bintjbeilnews": 205801,
-    "nabatiehchannel": 211419
+    "nabatiehchannel": 211420
   },
   "rss": [
     "https://www.lbcgroup.tv/news/world-news/972658/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
@@ -893,7 +893,8 @@
     "CBMiO0FVX3lxTE5nWGNqUTdtMTdLbWlQaWZkWURjdDhKWnp0MjRzM1Y1dEUzc00xNXVnYUR1ZGxtd3FLUm5v",
     "CBMiO0FVX3lxTE44WWdOY2NFakswRjFXMVNlWFpiSzNCZm1oazdjMWx1VzhsT0hCLVh6b21IWHFLcm9FYk1r",
     "CBMiO0FVX3lxTE84NzU1SGdnNjRjdXBYNnRnY013NEx4R2hJWEkwaDI5bkJyRmdRcHJQWHJOV2lfSUJiNHVZ",
-    "CBMiO0FVX3lxTFBlWXZDS3E5ZTZlRmNEYmY3LUFnNHVIRkl3amdSY2tMRjlRRXp3X1RBZ1hVcHZxWDkxMVE4"
+    "CBMiO0FVX3lxTFBlWXZDS3E5ZTZlRmNEYmY3LUFnNHVIRkl3amdSY2tMRjlRRXp3X1RBZ1hVcHZxWDkxMVE4",
+    "CBMiO0FVX3lxTFBDS1NiaDFDQXlxSEhXUUJMY3BrdlBpQnNPeS1ENUFTNkFQNmgwVG0zOW9ha0RURGJBZmpv"
   ],
   "errors": {
     "LBCI ar": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/ar",
