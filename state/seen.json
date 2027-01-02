@@ -1,7 +1,7 @@
 {
   "telegram": {
-    "bintjbeilnews": 205808,
-    "nabatiehchannel": 211432
+    "bintjbeilnews": 205809,
+    "nabatiehchannel": 211436
   },
   "rss": [
     "https://www.lbcgroup.tv/news/world-news/972658/title/en?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
@@ -894,7 +894,10 @@
     "CBMiO0FVX3lxTE44WWdOY2NFakswRjFXMVNlWFpiSzNCZm1oazdjMWx1VzhsT0hCLVh6b21IWHFLcm9FYk1r",
     "CBMiO0FVX3lxTE84NzU1SGdnNjRjdXBYNnRnY013NEx4R2hJWEkwaDI5bkJyRmdRcHJQWHJOV2lfSUJiNHVZ",
     "CBMiO0FVX3lxTFBlWXZDS3E5ZTZlRmNEYmY3LUFnNHVIRkl3amdSY2tMRjlRRXp3X1RBZ1hVcHZxWDkxMVE4",
-    "CBMiO0FVX3lxTFBDS1NiaDFDQXlxSEhXUUJMY3BrdlBpQnNPeS1ENUFTNkFQNmgwVG0zOW9ha0RURGJBZmpv"
+    "CBMiO0FVX3lxTFBDS1NiaDFDQXlxSEhXUUJMY3BrdlBpQnNPeS1ENUFTNkFQNmgwVG0zOW9ha0RURGJBZmpv",
+    "CBMiS0FVX3lxTE11cWJyS2NWVmMxNzZWSjgwQkp2TmZiVWJ3clQyV3Y4Mk0yTUJrb0NWOEN3NG5zOUxBMEUzRjQzYWswQ3ZZR0NEV0hOOA",
+    "CBMijwJBVV95cUxQX2pjazJ2d3dNb0tTMHREaDRkSWh6bElSelpiV2FpT1NqVlRzMkp1NlpObTZaXzhwdnN3cU4tS2stcEN1bjJzX1JBUkVuTzhXOGFhTTNWRW1zU1F2TE80VjJmeXk0Ylg2bXJvTUttMUN6SDBVdHJpN1N4aEx6dzBOWVF0MHV2OHZUb0FycTViZFFZX1BGUjREOUFwYzIydHBNbENoWmh0aWQtNm5uNXlpZFFCc1hBTE45TGdCb0k5QXFySEZXbGVuWDZWbWdPaV9SdHlHXzlCdEdaZzI5azhlUWZWT0lZQTNxNWo4T3hlTmZNdkZUSWJBeVFLdlByX29nS2hfcFEtVy1pYkJsS3hv",
+    "CBMiS0FVX3lxTFBzX2RpSndqMGZkR3hJU05xLXJ4bGFIMjdIZnlOZ2cxQ1RHSWlUV0RTM1E3LTZlUEItaEtfS1BXMWxjWWtpS1NqaGZJOA"
   ],
   "errors": {
     "LBCI ar": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/ar",
