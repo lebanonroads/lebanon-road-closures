@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:42:03Z",
+  "generated_at": "2027-01-02T19:02:03Z",
   "window_hours": 12,
   "entries": [
     {
@@ -40,6 +40,40 @@
         ]
       ],
       "last": "2027-01-02T16:32:00Z"
+    },
+    {
+      "id": "hamra-st-central-bank-2027-01-02T1436",
+      "spot": "Hamra St / Central Bank",
+      "name": "Hamra St / Central Bank",
+      "name_ar": "مصرف لبنان",
+      "area": "Beirut",
+      "status": "likely_open",
+      "confirmed": true,
+      "cause": "Protest",
+      "precision": "spot",
+      "t": "2027-01-02T14:36:56Z",
+      "note": "التحكم المروري: قطع السير امام مصرف لبنان في الحمرا - الوكالة الوطنية للإعلام. التحكم المروري: قطع السير امام مصرف لبنان في الحمرا  الوكالة الوطنية للإعلام",
+      "note_ar": "التحكم المروري: قطع السير امام مصرف لبنان في الحمرا - الوكالة الوطنية للإعلام. التحكم المروري: قطع السير امام مصرف لبنان في الحمرا  الوكالة الوطنية للإعلام",
+      "sources": [
+        {
+          "name": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPWjBjalhvcHFmVFBJdnJiQkdMcTJBTGs1NDJoOTBaSzNCQUlqUXVkSWUwbmxCWG1yWGVtRFM1UlpTeHZJN2otamRlU0drTGlmRnpEbFJ3eWtodW80Ylo1UXc1T1RiM0ZSQ3VmcERYSTR0SklTT042MUdnNEE0ZFJFanFRb1lQQ0hBakR6Zjktb2U0eWhYNnVfT1dNNXF6bHJGMHhTV2ExS0dKbUFpaWI3THJjMEQ3X1lOSWpSV2NoT3hNRnBFTWhiV1l5U2xFZjN1UVpMYXJ4eWtqME5IWWhxU0lHT3BybDR2TGxCWDNwcWZsZGRacjFZb3Z0Um1lLXJkT05XMGFnNVJLU2lVN1VKSGJvaUJKZFhMQ3A0c3FFYVM4eTFOLUNKUlMwSmxaUjJKMzVJVjNLSnFwWmVhVDR0MVdHbm9TSEUzX0JLMjdGM0pDYXIxVThFMzh1Rk0yb0Q5V1VSNmNJbHlZUEVpenJfajZYWjI5WVFqRW1kQUlrQmQ1NjI3cU9uNDJUN3BrUGU3a1p2X0dZdnE2MTJRWS1jZVo5azVGdmh4WVRDcElqM1IxTFJONzE4?oc=5"
+        }
+      ],
+      "path": [
+        [
+          33.8962,
+          35.479
+        ],
+        [
+          33.8965,
+          35.4855
+        ]
+      ],
+      "checked": "2027-01-02T19:02:03Z",
+      "checks": 1,
+      "since": "2027-01-02T19:02:03Z",
+      "traffic_check": "none"
     }
   ]
 }
