@@ -1,6 +1,6 @@
 {
   "telegram": {
-    "bintjbeilnews": 205782,
+    "bintjbeilnews": 205783,
     "nabatiehchannel": 211379
   },
   "rss": [
@@ -883,7 +883,8 @@
     "CBMiTkFVX3lxTE5Zd2pCTzJ1T2lkNDBZTTRxeXpSVzI0WDN4Nk1wTS1Fem96NUJIcXN0eVY1dHZRcDNKRHFqLTlSNXIzMmZ4UkFEYnVPUXNmZw",
     "CBMiTkFVX3lxTE1jZHZsamR3dTBKWERIUXZWY0pwZEFMX2xnUURLVXZuSlJBemZIMlk0ZjQtNm1yclBXc0xjOVdJQ2dFdzZmUzZOdDJOb1AwUQ",
     "CBMiTkFVX3lxTE15bG1NY1B0QjJ4N0RQc3pKcjRMNlVub1BfRnZuaUJONEJfWVBKV1lLbWttOVpINGhaZGtkMTFDTUljck5pdG80X2ZyMjBVUQ",
-    "CBMiTkFVX3lxTE5OY2RIRXhTdEpsSlVRSHVKNF9yVTFURzhFMnE0eTJHaXp2cmV3R1ZtVXJhaDR1Sk90NldiS0REQ1Y4WjFNOWhpaEdMdjVJZw"
+    "CBMiTkFVX3lxTE5OY2RIRXhTdEpsSlVRSHVKNF9yVTFURzhFMnE0eTJHaXp2cmV3R1ZtVXJhaDR1Sk90NldiS0REQ1Y4WjFNOWhpaEdMdjVJZw",
+    "CBMiTkFVX3lxTE96YzZoaHhZSWZvZ095SEVSdnVONlJmUzV1c1dxQ2dwYTVEZjBJVkNiQVl0eUQ4TENtVzdrNXQwcWcxazJwM0NJdHYxRklGUQ"
   ],
   "errors": {
     "LBCI ar": "403 Client Error: Forbidden for url: https://www.lbcgroup.tv/Rss/latest-news/ar",
