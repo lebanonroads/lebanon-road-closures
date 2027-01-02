@@ -6,15 +6,15 @@
       "id": "taalabaya-jalala-2027-01-02T1628",
       "spot": "Taalabaya / Jalala",
       "name": "Taalabaya / Jalala",
-      "name_ar": "تعلبايا",
+      "name_ar": "تعلبايا / جلالا",
       "area": "Bekaa",
       "status": "closed",
       "confirmed": false,
       "cause": "Protest",
       "precision": "spot",
       "t": "2027-01-02T16:28:16Z",
-      "note": "قطع السير على جسر جلالا - شتورا",
-      "note_ar": "قطع السير على جسر جلالا - شتورا",
+      "note": "Hezbollah supporters blocked the road at Jalala bridge, near Chtaura.",
+      "note_ar": "مناصرو حزب الله يقطعون السير على جسر جلالا - شتورا.",
       "sources": [
         {
           "name": "Bint Jbeil News (Telegram)",
@@ -23,6 +23,10 @@
         {
           "name": "Nabatieh Online (Telegram)",
           "url": "https://t.me/nabatiehchannel/211657"
+        },
+        {
+          "name": "Lebanon Debate (Telegram)",
+          "url": "https://t.me/lebanondebate/314156"
         }
       ],
       "path": [
@@ -35,42 +39,7 @@
           35.89
         ]
       ],
-      "last": "2027-01-02T16:29:50Z"
-    },
-    {
-      "id": "chtaura-2027-01-02T1628",
-      "spot": "Chtaura",
-      "name": "Chtaura",
-      "name_ar": "شتورا",
-      "area": "Bekaa",
-      "status": "closed",
-      "confirmed": false,
-      "cause": "Protest",
-      "precision": "spot",
-      "t": "2027-01-02T16:28:16Z",
-      "note": "قطع السير على جسر جلالا - شتورا",
-      "note_ar": "قطع السير على جسر جلالا - شتورا",
-      "sources": [
-        {
-          "name": "Bint Jbeil News (Telegram)",
-          "url": "https://t.me/bintjbeilnews/205969"
-        },
-        {
-          "name": "Nabatieh Online (Telegram)",
-          "url": "https://t.me/nabatiehchannel/211657"
-        }
-      ],
-      "path": [
-        [
-          33.818,
-          35.84
-        ],
-        [
-          33.813,
-          35.865
-        ]
-      ],
-      "last": "2027-01-02T16:29:50Z"
+      "last": "2027-01-02T16:32:00Z"
     }
   ]
 }
